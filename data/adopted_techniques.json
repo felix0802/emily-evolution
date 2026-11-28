@@ -6548,6 +6548,21 @@
         ],
         "decided_at": "2026-11-27T23:47:51.581065"
       }
+    },
+    {
+      "id": "llm-时间延迟嵌入-(time-delay-embedding)",
+      "name": "时间延迟嵌入 (Time-Delay Embedding)",
+      "adopted_at": "2026-11-28T14:39:27.120334",
+      "decision": {
+        "tech_id": "llm-时间延迟嵌入-(time-delay-embedding)",
+        "tech_name": "时间延迟嵌入 (Time-Delay Embedding)",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-11-28T14:39:27.116798"
+      }
     }
   ],
   "history": [
@@ -9166,6 +9181,12 @@
       "tech_id": "llm-假设驱动架构发现",
       "tech_name": "假设驱动架构发现",
       "timestamp": "2026-11-27T23:47:51.584299"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-时间延迟嵌入-(time-delay-embedding)",
+      "tech_name": "时间延迟嵌入 (Time-Delay Embedding)",
+      "timestamp": "2026-11-28T14:39:27.120338"
     }
   ]
 }

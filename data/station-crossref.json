@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T05:13:37.589677",
+  "timestamp": "2026-11-28T14:39:27.152131",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,16 +10,16 @@
       ],
       "shared_paper_concepts": [
         "attention",
-        "erasure",
-        "exact",
-        "gated",
         "inference",
         "learning",
         "mamba",
-        "models"
+        "models",
+        "recurrent",
+        "space",
+        "state"
       ],
-      "strength": 17,
-      "discovered_at": "2026-11-28T05:13:37.589520"
+      "strength": 14,
+      "discovered_at": "2026-11-28T14:39:27.151972"
     },
     {
       "seed_a": "HTM",
@@ -36,7 +36,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-11-28T05:13:37.589585"
+      "discovered_at": "2026-11-28T14:39:27.152021"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -53,23 +53,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-11-28T05:13:37.589609"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "efficient",
-        "framework",
-        "learning",
-        "tracking",
-        "vision",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-11-28T05:13:37.589515"
+      "discovered_at": "2026-11-28T14:39:27.152049"
     },
     {
       "seed_a": "HTM",
@@ -85,7 +69,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-28T05:13:37.589589"
+      "discovered_at": "2026-11-28T14:39:27.152026"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -101,7 +85,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-28T05:13:37.589624"
+      "discovered_at": "2026-11-28T14:39:27.152067"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -117,22 +101,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-28T05:13:37.589652"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "based",
-        "efficient",
-        "learning",
-        "models",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-11-28T05:13:37.589510"
+      "discovered_at": "2026-11-28T14:39:27.152100"
     },
     {
       "seed_a": "HTM",
@@ -147,7 +116,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-28T05:13:37.589605"
+      "discovered_at": "2026-11-28T14:39:27.152045"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -162,7 +131,35 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-28T05:13:37.589640"
+      "discovered_at": "2026-11-28T14:39:27.152087"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "based",
+        "learning",
+        "models",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-28T14:39:27.151962"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "framework",
+        "learning",
+        "tracking",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-28T14:39:27.151967"
     }
   ],
   "total_seeds": 10
