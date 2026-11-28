@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-10-30T01:28:49.455831",
-      "arxiv_papers_count": 5,
-      "arxiv_top_keywords": [
-        "learning",
-        "hexagonal",
-        "efficient",
-        "their",
-        "primitives",
-        "scene",
-        "action",
-        "thinkworld",
-        "world",
-        "imagination"
-      ],
-      "arxiv_strategies": [
-        "cs.AI (fallback)",
-        "cs.AI (fallback)",
-        "cs.AI (fallback)"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 14,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "",
-        "papers_found": 0
-      }
-    },
-    {
       "timestamp": "2026-10-30T07:49:58.813686",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4699,12 +4652,59 @@
         "seed_name": "Mamba (SSM)",
         "papers_found": 6
       }
+    },
+    {
+      "timestamp": "2026-11-28T22:16:39.933102",
+      "arxiv_papers_count": 17,
+      "arxiv_top_keywords": [
+        "context",
+        "attention",
+        "graph",
+        "speculative",
+        "decoding",
+        "looped",
+        "language",
+        "cache",
+        "long",
+        "neural"
+      ],
+      "arxiv_strategies": [
+        "搜索: kv cache LLM",
+        "搜索: graph neural network recent",
+        "搜索: speculative decoding"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "time-series-forecasting",
+        "text-ranking",
+        "feature-extraction"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Liquid Networks",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-11-28T14:39:27.133141",
+  "last_updated": "2026-11-28T22:16:39.933118",
   "evolution_summary": {
-    "total_adopted": 437,
+    "total_adopted": 438,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5142,7 +5142,8 @@
       "梯度 TD(λ)",
       "条件计算/动态路由",
       "假设驱动架构发现",
-      "时间延迟嵌入 (Time-Delay Embedding)"
+      "时间延迟嵌入 (Time-Delay Embedding)",
+      "Self-Speculative Decoding"
     ],
     "seeds": {
       "mamba": {
@@ -5152,8 +5153,8 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "watering": 97,
-        "papers": 144
+        "watering": 98,
+        "papers": 145
       },
       "htm": {
         "name": "HTM",
@@ -5239,16 +5240,16 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "new_papers": 139,
+        "new_papers": 140,
         "keywords_matched": [
           "ode",
+          "liquid time",
           "ltc",
           "liquid neural",
-          "liquid time",
           "continuous-time"
         ],
         "high_relevance_total": 49,
-        "avg_relevance_latest": 1.33,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 2
       },
       "htm": {
@@ -5343,6 +5344,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-11-28T14:39:27.137644"
+    "last_evolution": "2026-11-28T22:16:39.936274"
   }
 }

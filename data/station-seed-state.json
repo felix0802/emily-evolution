@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 939,
+  "_rotation_idx": 940,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -882,26 +882,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 144,
-    "watering_count": 97,
+    "total_papers_found": 145,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-21T06:22:50.637839",
-        "papers_found": 1,
-        "duplicates": 6,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "The Forward-Backward Disconnect: State Dynamics, Credit Assignment, and Biological Grounding in Neural Computation",
-            "summary": "A recurring pattern in neural computation is the reintroduction of dynamical and biological structure into models originally simplified for scalable optimization. Early feedforward networks reduced biological neurons to threshold or rate-like summation units, an abstraction compatible with global-gr",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19995v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-22T02:44:07.273662",
         "papers_found": 0,
@@ -1797,6 +1780,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-11-28T22:16:35.625137",
+        "papers_found": 1,
+        "duplicates": 5,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows",
+            "summary": "Without data, physics-informed neural networks (PINNs) in continuous time have so far failed to develop vortex shedding past a circular cylinder in a domain symmetric about the wake centerline: the training converges to the steady symmetric solution. We obtain shedding at Re=100 with a continuous-ti",
+            "published": "2026-11-24",
+            "url": "http://arxiv.org/abs/2611.33489v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1806,7 +1806,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-11-25T20:46:00.666246"
+    "last_watered": "2026-11-28T22:16:35.625133"
   },
   "htm": {
     "name": "HTM",

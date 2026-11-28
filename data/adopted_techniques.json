@@ -6563,6 +6563,21 @@
         ],
         "decided_at": "2026-11-28T14:39:27.116798"
       }
+    },
+    {
+      "id": "llm-self-speculative-decoding",
+      "name": "Self-Speculative Decoding",
+      "adopted_at": "2026-11-28T22:16:39.923952",
+      "decision": {
+        "tech_id": "llm-self-speculative-decoding",
+        "tech_name": "Self-Speculative Decoding",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-11-28T22:16:39.921454"
+      }
     }
   ],
   "history": [
@@ -9187,6 +9202,12 @@
       "tech_id": "llm-时间延迟嵌入-(time-delay-embedding)",
       "tech_name": "时间延迟嵌入 (Time-Delay Embedding)",
       "timestamp": "2026-11-28T14:39:27.120338"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-self-speculative-decoding",
+      "tech_name": "Self-Speculative Decoding",
+      "timestamp": "2026-11-28T22:16:39.923960"
     }
   ]
 }
