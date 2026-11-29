@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T22:16:39.947106",
+  "timestamp": "2026-11-29T04:14:45.626856",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,24 +19,7 @@
         "state"
       ],
       "strength": 14,
-      "discovered_at": "2026-11-28T22:16:39.946986"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "efficient",
-        "hybrid",
-        "learning",
-        "multi",
-        "test",
-        "time",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-11-28T22:16:39.947021"
+      "discovered_at": "2026-11-29T04:14:45.626725"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -53,23 +36,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-11-28T22:16:39.947043"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "hybrid",
-        "learning",
-        "models",
-        "series",
-        "system",
-        "time",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-11-28T22:16:39.947025"
+      "discovered_at": "2026-11-29T04:14:45.626787"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -85,7 +52,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-28T22:16:39.947056"
+      "discovered_at": "2026-11-29T04:14:45.626802"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -101,22 +68,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-28T22:16:39.947082"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "based",
-        "learning",
-        "prediction",
-        "when",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-11-28T22:16:39.947039"
+      "discovered_at": "2026-11-29T04:14:45.626830"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -131,21 +83,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-28T22:16:39.947071"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "based",
-        "learning",
-        "models",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-28T22:16:39.946979"
+      "discovered_at": "2026-11-29T04:14:45.626818"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -159,7 +97,63 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-28T22:16:39.946982"
+      "discovered_at": "2026-11-29T04:14:45.626720"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "aware",
+        "based",
+        "learning",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T04:14:45.626739"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "networks",
+        "neural",
+        "policy",
+        "time"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T04:14:45.626748"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "data",
+        "free",
+        "from",
+        "learning",
+        "networks"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T04:14:45.626751"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "data",
+        "discrete",
+        "learning",
+        "networks",
+        "neural"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T04:14:45.626760"
     }
   ],
   "total_seeds": 10

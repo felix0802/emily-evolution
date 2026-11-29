@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 940,
+  "_rotation_idx": 941,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -1811,39 +1811,8 @@
   "htm": {
     "name": "HTM",
     "total_papers_found": 177,
-    "watering_count": 97,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-21T08:24:11.202227",
-        "papers_found": 4,
-        "duplicates": 0,
-        "irrelevant_filtered": 6,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "From Noise to Signal: Improving Security Log Anomaly Detection Using LLMs with Endpoint-Specific Logs",
-            "summary": "Existing approaches to anomalous behaviour log detection, such as Wazuh rely primarily on predefined detection rules, while statistical anomaly detection approaches such as OpenSearch identify deviations from previously observed behavioural patterns. Recent research has investigated LLMs for log ano",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19938v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Online Test-Time Adaptation for Generalizable Dynamic Graph Anomaly Detection",
-            "summary": "Generalizable dynamic graph anomaly detection (DGAD) enables pretrained detectors to identify anomalies in unseen target domains without costly retraining. However, existing methods often fail for two reasons. First, they mainly rely on domain-agnostic patterns and miss domain-specific patterns that",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19858v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Unsupervised Anomaly Detection Using Flow Matching on Tabular Data",
-            "summary": "Financial anomaly detection often relies on large unlabeled transaction logs, where anomalous samples may already be present during training. Such training-set contamination violates the clean-normal data assumption underlying many anomaly detection methods. Although flow matching has demonstrated s",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19801v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-22T04:20:34.306456",
         "papers_found": 0,
@@ -2838,6 +2807,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-11-29T04:14:41.204368",
+        "papers_found": 0,
+        "duplicates": 4,
+        "irrelevant_filtered": 6,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -2852,7 +2830,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-11-26T03:49:23.769151"
+    "last_watered": "2026-11-29T04:14:41.204362"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
