@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-10-30T20:14:49.649683",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "time",
-        "multivariate",
-        "detection",
-        "series",
-        "learning",
-        "anomaly",
-        "training",
-        "energy",
-        "gradientshap",
-        "wind"
-      ],
-      "arxiv_strategies": [
-        "搜索: time series forecasting",
-        "搜索: anomaly detection",
-        "搜索: mixture of experts"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 14,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "HTM",
-        "papers_found": 2
-      }
-    },
-    {
       "timestamp": "2026-10-31T01:09:51.680092",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4699,12 +4652,59 @@
         "seed_name": "Spiking Neural Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-11-29T22:19:18.142415",
+      "arxiv_papers_count": 19,
+      "arxiv_top_keywords": [
+        "image",
+        "video",
+        "object",
+        "generation",
+        "point",
+        "real",
+        "time",
+        "camera",
+        "anycam",
+        "vision"
+      ],
+      "arxiv_strategies": [
+        "cs.CV 最新",
+        "cs.AI+cs.LG 混合",
+        "cs.CL+cs.CV 混合"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "time-series-forecasting",
+        "text-ranking",
+        "feature-extraction"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Graph Neural Networks",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-11-29T14:40:05.025505",
+  "last_updated": "2026-11-29T22:19:18.142432",
   "evolution_summary": {
-    "total_adopted": 440,
+    "total_adopted": 441,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5145,7 +5145,8 @@
       "时间延迟嵌入 (Time-Delay Embedding)",
       "Self-Speculative Decoding",
       "迁移学习",
-      "自编码器端到端学习"
+      "自编码器端到端学习",
+      "AnyCam"
     ],
     "seeds": {
       "mamba": {
@@ -5195,8 +5196,8 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "watering": 91,
-        "papers": 179
+        "watering": 92,
+        "papers": 180
       }
     },
     "seed_metrics": {
@@ -5303,18 +5304,18 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "new_papers": 179,
+        "new_papers": 180,
         "keywords_matched": [
-          "graph transformer",
           "graph attention",
-          "gnn",
+          "graph neural",
           "geometric",
-          "node embedding",
+          "gnn",
           "message passing",
-          "graph neural"
+          "graph transformer",
+          "node embedding"
         ],
         "high_relevance_total": 83,
-        "avg_relevance_latest": 1.5,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 10
       },
       "moe": {
@@ -5346,6 +5347,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-11-29T14:40:05.030278"
+    "last_evolution": "2026-11-29T22:19:18.146902"
   }
 }

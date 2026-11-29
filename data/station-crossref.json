@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:40:05.044251",
+  "timestamp": "2026-11-29T22:19:18.161277",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "state"
       ],
       "strength": 14,
-      "discovered_at": "2026-11-29T14:40:05.044097"
+      "discovered_at": "2026-11-29T22:19:18.161128"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -35,23 +35,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-29T14:40:05.044170"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "learning",
-        "level",
-        "networks",
-        "neural",
-        "representation",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-11-29T14:40:05.044184"
+      "discovered_at": "2026-11-29T22:19:18.161199"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -61,42 +45,12 @@
         "data",
         "diffusion",
         "generation",
-        "learning",
         "networks",
         "prediction",
         "with"
       ],
-      "strength": 7,
-      "discovered_at": "2026-11-29T14:40:05.044219"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "fields",
-        "learning",
-        "networks",
-        "neural",
-        "with"
-      ],
       "strength": 6,
-      "discovered_at": "2026-11-29T14:40:05.044204"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "aware",
-        "based",
-        "learning",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-29T14:40:05.044115"
+      "discovered_at": "2026-11-29T22:19:18.161247"
     },
     {
       "seed_a": "Liquid Networks",
@@ -110,7 +64,7 @@
         "time"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T14:40:05.044126"
+      "discovered_at": "2026-11-29T22:19:18.161156"
     },
     {
       "seed_a": "Liquid Networks",
@@ -124,21 +78,7 @@
         "networks"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T14:40:05.044130"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "data",
-        "discrete",
-        "learning",
-        "networks",
-        "neural"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-29T14:40:05.044141"
+      "discovered_at": "2026-11-29T22:19:18.161160"
     },
     {
       "seed_a": "HTM",
@@ -152,7 +92,61 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T14:40:05.044149"
+      "discovered_at": "2026-11-29T22:19:18.161178"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "matching",
+        "models",
+        "self",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T22:19:18.161228"
+    },
+    {
+      "seed_a": "Mixture of Experts",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "language",
+        "looped",
+        "models",
+        "under"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T22:19:18.161261"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "learning",
+        "models",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-11-29T22:19:18.161119"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "framework",
+        "learning",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-11-29T22:19:18.161123"
     }
   ],
   "total_seeds": 10
