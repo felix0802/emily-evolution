@@ -6578,6 +6578,36 @@
         ],
         "decided_at": "2026-11-28T22:16:39.921454"
       }
+    },
+    {
+      "id": "llm-迁移学习",
+      "name": "迁移学习",
+      "adopted_at": "2026-11-29T14:40:02.618962",
+      "decision": {
+        "tech_id": "llm-迁移学习",
+        "tech_name": "迁移学习",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-11-29T14:40:02.614667"
+      }
+    },
+    {
+      "id": "llm-自编码器端到端学习",
+      "name": "自编码器端到端学习",
+      "adopted_at": "2026-11-29T14:40:02.619002",
+      "decision": {
+        "tech_id": "llm-自编码器端到端学习",
+        "tech_name": "自编码器端到端学习",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-11-29T14:40:02.614928"
+      }
     }
   ],
   "history": [
@@ -9208,6 +9238,18 @@
       "tech_id": "llm-self-speculative-decoding",
       "tech_name": "Self-Speculative Decoding",
       "timestamp": "2026-11-28T22:16:39.923960"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-迁移学习",
+      "tech_name": "迁移学习",
+      "timestamp": "2026-11-29T14:40:02.618969"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-自编码器端到端学习",
+      "tech_name": "自编码器端到端学习",
+      "timestamp": "2026-11-29T14:40:02.619004"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T04:14:45.626856",
+  "timestamp": "2026-11-29T14:40:05.044251",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,14 +19,13 @@
         "state"
       ],
       "strength": 14,
-      "discovered_at": "2026-11-29T04:14:45.626725"
+      "discovered_at": "2026-11-29T14:40:05.044097"
     },
     {
       "seed_a": "Spiking Neural Networks",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "driven",
         "hardware",
         "hybrid",
         "learning",
@@ -35,8 +34,8 @@
         "time",
         "with"
       ],
-      "strength": 8,
-      "discovered_at": "2026-11-29T04:14:45.626787"
+      "strength": 7,
+      "discovered_at": "2026-11-29T14:40:05.044170"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -52,7 +51,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-29T04:14:45.626802"
+      "discovered_at": "2026-11-29T14:40:05.044184"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -68,7 +67,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-11-29T04:14:45.626830"
+      "discovered_at": "2026-11-29T14:40:05.044219"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -83,21 +82,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-29T04:14:45.626818"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "framework",
-        "learning",
-        "tracking",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-29T04:14:45.626720"
+      "discovered_at": "2026-11-29T14:40:05.044204"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -111,7 +96,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T04:14:45.626739"
+      "discovered_at": "2026-11-29T14:40:05.044115"
     },
     {
       "seed_a": "Liquid Networks",
@@ -125,7 +110,7 @@
         "time"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T04:14:45.626748"
+      "discovered_at": "2026-11-29T14:40:05.044126"
     },
     {
       "seed_a": "Liquid Networks",
@@ -139,7 +124,7 @@
         "networks"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T04:14:45.626751"
+      "discovered_at": "2026-11-29T14:40:05.044130"
     },
     {
       "seed_a": "Liquid Networks",
@@ -153,7 +138,21 @@
         "neural"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T04:14:45.626760"
+      "discovered_at": "2026-11-29T14:40:05.044141"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "hybrid",
+        "learning",
+        "models",
+        "system",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-29T14:40:05.044149"
     }
   ],
   "total_seeds": 10
