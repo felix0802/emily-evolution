@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 943,
+  "_rotation_idx": 944,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -3660,18 +3660,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 97,
-    "watering_count": 97,
+    "total_papers_found": 100,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-21T12:20:35.165344",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-22T08:14:54.342607",
         "papers_found": 0,
@@ -4587,6 +4578,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-11-30T04:48:02.891209",
+        "papers_found": 3,
+        "duplicates": 5,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.67,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+            "summary": "Linear attention replaces the softmax attention of Transformers with a fixed-size recurrent state, so that the runtime of prefill grows linearly rather than quadratically with the sequence length and the runtime of every decode step is constant in it. Many recent models have adopted a hybrid archite",
+            "published": "2026-11-26",
+            "url": "http://arxiv.org/abs/2611.36424v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval",
+            "summary": "Linear-time sequence models and fast-weight associative memories (Linear Attention, RetNet, Mamba-2, Gated DeltaNet) compress sequence history into a fixed 2D matrix state to achieve O(1) per-token inference, but degree-1 dot-product kernels suffer distractor bleed-through and sharp capacity collaps",
+            "published": "2026-11-26",
+            "url": "http://arxiv.org/abs/2611.36196v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation",
+            "summary": "Accurate prediction of fertiliser-induced nitrous oxide (N2O) emissions is crucial for optimising sustainable fertiliser strategies that reduce greenhouse gas (GHG) emissions while maintaining crop yields. However, most existing studies struggle to effectively capture long-range temporal dependencie",
+            "published": "2026-11-26",
+            "url": "http://arxiv.org/abs/2611.35357v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4599,7 +4621,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-11-26T22:40:00.237339"
+    "last_watered": "2026-11-30T04:48:02.891203"
   },
   "few-shot": {
     "name": "Few-Shot Learning",

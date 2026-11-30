@@ -6623,6 +6623,21 @@
         ],
         "decided_at": "2026-11-29T22:19:18.124828"
       }
+    },
+    {
+      "id": "llm-递归策略-工具进化",
+      "name": "递归策略-工具进化",
+      "adopted_at": "2026-11-30T04:48:09.425913",
+      "decision": {
+        "tech_id": "llm-递归策略-工具进化",
+        "tech_name": "递归策略-工具进化",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-11-30T04:48:09.423169"
+      }
     }
   ],
   "history": [
@@ -9271,6 +9286,12 @@
       "tech_id": "llm-anycam",
       "tech_name": "AnyCam",
       "timestamp": "2026-11-29T22:19:18.128681"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-递归策略-工具进化",
+      "tech_name": "递归策略-工具进化",
+      "timestamp": "2026-11-30T04:48:09.425917"
     }
   ]
 }

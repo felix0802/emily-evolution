@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-10-31T01:09:51.680092",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "graph",
-        "cache",
-        "neural",
-        "networks",
-        "efficient",
-        "decoding",
-        "keys",
-        "attention",
-        "draft",
-        "free"
-      ],
-      "arxiv_strategies": [
-        "搜索: kv cache LLM",
-        "搜索: graph neural network recent",
-        "搜索: speculative decoding"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 17,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Spiking Neural Networks",
-        "papers_found": 10
-      }
-    },
-    {
       "timestamp": "2026-10-31T07:38:30.810626",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4699,12 +4652,59 @@
         "seed_name": "Graph Neural Networks",
         "papers_found": 6
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:48:09.436423",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "policy",
+        "diffusion",
+        "fine",
+        "training",
+        "language",
+        "llm",
+        "image",
+        "learning",
+        "memory",
+        "harness"
+      ],
+      "arxiv_strategies": [
+        "搜索: reinforcement learning",
+        "搜索: large language model",
+        "搜索: diffusion model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "time-series-forecasting",
+        "text-ranking",
+        "feature-extraction"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 19,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Non-Transformer Arch",
+        "papers_found": 8
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-11-29T22:19:18.142432",
+  "last_updated": "2026-11-30T04:48:09.436436",
   "evolution_summary": {
-    "total_adopted": 441,
+    "total_adopted": 442,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5146,7 +5146,8 @@
       "Self-Speculative Decoding",
       "迁移学习",
       "自编码器端到端学习",
-      "AnyCam"
+      "AnyCam",
+      "递归策略-工具进化"
     ],
     "seeds": {
       "mamba": {
@@ -5171,8 +5172,8 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "watering": 97,
-        "papers": 97
+        "watering": 98,
+        "papers": 100
       },
       "few-shot": {
         "name": "Few-Shot Learning",
@@ -5273,19 +5274,19 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "new_papers": 97,
+        "new_papers": 100,
         "keywords_matched": [
-          "linear attention",
-          "sub-quadratic",
-          "mamba",
-          "rwkv",
-          "state space",
           "gated linear",
-          "efficient transformer",
-          "linear recurrent"
+          "linear recurrent",
+          "rwkv",
+          "linear attention",
+          "mamba",
+          "state space",
+          "sub-quadratic",
+          "efficient transformer"
         ],
-        "high_relevance_total": 13,
-        "avg_relevance_latest": 1.0,
+        "high_relevance_total": 15,
+        "avg_relevance_latest": 1.67,
         "best_papers_count": 0
       },
       "continual-learning": {
@@ -5347,6 +5348,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-11-29T22:19:18.146902"
+    "last_evolution": "2026-11-30T04:48:09.439764"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T22:19:18.161277",
+  "timestamp": "2026-11-30T04:48:09.451457",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,32 +10,61 @@
       ],
       "shared_paper_concepts": [
         "attention",
-        "inference",
+        "aware",
+        "fast",
         "learning",
         "mamba",
-        "models",
         "recurrent",
         "space",
         "state"
       ],
       "strength": 14,
-      "discovered_at": "2026-11-29T22:19:18.161128"
+      "discovered_at": "2026-11-30T04:48:09.451339"
     },
     {
       "seed_a": "Spiking Neural Networks",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "hardware",
-        "hybrid",
         "learning",
         "networks",
         "neural",
         "time",
+        "weight",
         "with"
       ],
-      "strength": 7,
-      "discovered_at": "2026-11-29T22:19:18.161199"
+      "strength": 6,
+      "discovered_at": "2026-11-30T04:48:09.451395"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "data",
+        "gated",
+        "learning",
+        "memory",
+        "networks",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-11-30T04:48:09.451409"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "fast",
+        "gpus",
+        "kernels",
+        "self",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-11-30T04:48:09.451417"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -50,21 +79,21 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-29T22:19:18.161247"
+      "discovered_at": "2026-11-30T04:48:09.451432"
     },
     {
       "seed_a": "Liquid Networks",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
+        "data",
         "learning",
         "networks",
         "neural",
-        "policy",
         "time"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T22:19:18.161156"
+      "discovered_at": "2026-11-30T04:48:09.451362"
     },
     {
       "seed_a": "Liquid Networks",
@@ -78,35 +107,21 @@
         "networks"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T22:19:18.161160"
+      "discovered_at": "2026-11-30T04:48:09.451365"
     },
     {
       "seed_a": "HTM",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "hybrid",
+        "aware",
         "learning",
-        "models",
-        "system",
+        "memory",
+        "multi",
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T22:19:18.161178"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "matching",
-        "models",
-        "self",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-29T22:19:18.161228"
+      "discovered_at": "2026-11-30T04:48:09.451379"
     },
     {
       "seed_a": "Mixture of Experts",
@@ -120,7 +135,7 @@
         "under"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-29T22:19:18.161261"
+      "discovered_at": "2026-11-30T04:48:09.451443"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -133,20 +148,7 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-11-29T22:19:18.161119"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "framework",
-        "learning",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-11-29T22:19:18.161123"
+      "discovered_at": "2026-11-30T04:48:09.451331"
     }
   ],
   "total_seeds": 10
