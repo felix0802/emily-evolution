@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T04:48:09.451457",
+  "timestamp": "2026-11-30T17:36:18.092877",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "state"
       ],
       "strength": 14,
-      "discovered_at": "2026-11-30T04:48:09.451339"
+      "discovered_at": "2026-11-30T17:36:18.092740"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -34,22 +34,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-30T04:48:09.451395"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "data",
-        "gated",
-        "learning",
-        "memory",
-        "networks",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-11-30T04:48:09.451409"
+      "discovered_at": "2026-11-30T17:36:18.092808"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -64,22 +49,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-11-30T04:48:09.451417"
-    },
-    {
-      "seed_a": "Few-Shot Learning",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "data",
-        "diffusion",
-        "generation",
-        "networks",
-        "prediction",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-11-30T04:48:09.451432"
+      "discovered_at": "2026-11-30T17:36:18.092834"
     },
     {
       "seed_a": "Liquid Networks",
@@ -93,21 +63,7 @@
         "time"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-30T04:48:09.451362"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "data",
-        "free",
-        "from",
-        "learning",
-        "networks"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-11-30T04:48:09.451365"
+      "discovered_at": "2026-11-30T17:36:18.092768"
     },
     {
       "seed_a": "HTM",
@@ -121,7 +77,21 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-30T04:48:09.451379"
+      "discovered_at": "2026-11-30T17:36:18.092789"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "gated",
+        "learning",
+        "memory",
+        "networks",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-11-30T17:36:18.092825"
     },
     {
       "seed_a": "Mixture of Experts",
@@ -135,7 +105,7 @@
         "under"
       ],
       "strength": 5,
-      "discovered_at": "2026-11-30T04:48:09.451443"
+      "discovered_at": "2026-11-30T17:36:18.092862"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -148,7 +118,33 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-11-30T04:48:09.451331"
+      "discovered_at": "2026-11-30T17:36:18.092731"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "framework",
+        "learning",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-11-30T17:36:18.092736"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "guided",
+        "learning",
+        "model",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-11-30T17:36:18.092748"
     }
   ],
   "total_seeds": 10

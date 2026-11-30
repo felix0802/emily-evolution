@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-10-31T07:38:30.810626",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "distillation",
-        "retrieval",
-        "compression",
-        "learning",
-        "machine",
-        "knowledge",
-        "armed",
-        "recommendation",
-        "clinical",
-        "adaptive"
-      ],
-      "arxiv_strategies": [
-        "搜索: multi-query attention",
-        "搜索: geometric deep learning",
-        "搜索: knowledge distillation"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 24,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Non-Transformer Arch",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-10-31T13:57:48.155927",
       "arxiv_papers_count": 20,
       "arxiv_top_keywords": [
@@ -4699,12 +4652,59 @@
         "seed_name": "Non-Transformer Arch",
         "papers_found": 8
       }
+    },
+    {
+      "timestamp": "2026-11-30T17:36:18.073402",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "agent",
+        "multi",
+        "architecture",
+        "neural",
+        "point",
+        "learning",
+        "cross",
+        "processing",
+        "scope",
+        "subnetwork"
+      ],
+      "arxiv_strategies": [
+        "搜索: neural architecture",
+        "搜索: self-supervised learning",
+        "搜索: multi-agent system"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "time-series-forecasting",
+        "text-ranking",
+        "feature-extraction"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 15,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Few-Shot Learning",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-11-30T04:48:09.436436",
+  "last_updated": "2026-11-30T17:36:18.073421",
   "evolution_summary": {
-    "total_adopted": 442,
+    "total_adopted": 443,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5147,7 +5147,8 @@
       "迁移学习",
       "自编码器端到端学习",
       "AnyCam",
-      "递归策略-工具进化"
+      "递归策略-工具进化",
+      "条件计算"
     ],
     "seeds": {
       "mamba": {
@@ -5177,7 +5178,7 @@
       },
       "few-shot": {
         "name": "Few-Shot Learning",
-        "watering": 96,
+        "watering": 97,
         "papers": 60
       },
       "continual-learning": {
@@ -5219,14 +5220,14 @@
         "name": "Few-Shot Learning",
         "new_papers": 55,
         "keywords_matched": [
-          "maml",
           "prototypical",
           "meta-learning",
-          "few-shot",
-          "in-context"
+          "maml",
+          "in-context",
+          "few-shot"
         ],
         "high_relevance_total": 10,
-        "avg_relevance_latest": 1.33,
+        "avg_relevance_latest": 0.0,
         "best_papers_count": 0
       },
       "mamba": {
@@ -5348,6 +5349,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-11-30T04:48:09.439764"
+    "last_evolution": "2026-11-30T17:36:18.077836"
   }
 }
