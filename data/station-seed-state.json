@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 945,
+  "_rotation_idx": 946,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -5325,33 +5325,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 181,
-    "watering_count": 95,
+    "total_papers_found": 189,
+    "watering_count": 96,
     "history": [
-      {
-        "timestamp": "2026-08-21T16:17:38.967649",
-        "papers_found": 2,
-        "duplicates": 5,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "An Inclusive and Lightweight Approach to Federated Continual Learning for Cultural Heritage",
-            "summary": "Artificial intelligence can support cultural heritage and digital humanities through large-scale retrieval and analysis of digitized collections. However, cultural heritage data are often distributed across institutions, constrained by ownership and access restrictions, and continuously evolving ove",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.20038v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "In Two Minds about Lifelong Learning: Exploring Hemispheric Redundancy and Specialisation in Neural Models",
-            "summary": "Persistent intelligent systems require the ability to learn continually, but current machine learning approaches face significant challenges in this area compared to biological learning systems. Machine learning algorithms typically trade off retention of previously learned information and adaptatio",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19514v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-22T12:14:16.324862",
         "papers_found": 0,
@@ -6316,6 +6292,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-01T07:59:46.890608",
+        "papers_found": 8,
+        "duplicates": 0,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.12,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+            "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously lea",
+            "published": "2026-11-30",
+            "url": "http://arxiv.org/abs/2611.41224v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Asymmetric Activations Keep Sinking Preactivations: A Mechanism of Plasticity Loss in MLPs and CNNs, with the kunekune Activation",
+            "summary": "Three phenomena known in continual learning (the negative shift of preactivations, the decline of activation derivatives, and the linearization of units) are connected by a single mechanism. Each time a task is learned, the readout aligns with the current task, and at the next switch this alignment ",
+            "published": "2026-11-30",
+            "url": "http://arxiv.org/abs/2611.40882v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "OPUS: Selective reuse in continual learning of scientific field operators",
+            "summary": "We introduce OPUS (Operator Primitives for Unified Simulation), a modular unrolled operator library trained sequentially on heterogeneous field pairs. Using source-removal interventions, in which we disable one prior source at a time and refit on identical support fields without target physics label",
+            "published": "2026-11-29",
+            "url": "http://arxiv.org/abs/2611.39817v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6325,7 +6332,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-11-27T15:43:15.321077"
+    "last_watered": "2026-12-01T07:59:46.890604"
   },
   "moe": {
     "name": "Mixture of Experts",

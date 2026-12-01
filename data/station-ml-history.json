@@ -111,14 +111,8 @@
       "timestamp": "2026-07-07T08:54:37.763781"
     }
   },
-  "evolution_count": 576,
+  "evolution_count": 577,
   "history": [
-    {
-      "evolution": 527,
-      "timestamp": "2026-11-14T08:13:32.695346",
-      "total_tests": 22,
-      "improvements": []
-    },
     {
       "evolution": 528,
       "timestamp": "2026-11-14T16:12:00.747501",
@@ -410,6 +404,12 @@
     {
       "evolution": 576,
       "timestamp": "2026-11-30T17:36:11.649144",
+      "total_tests": 22,
+      "improvements": []
+    },
+    {
+      "evolution": 577,
+      "timestamp": "2026-12-01T07:59:46.408934",
       "total_tests": 22,
       "improvements": []
     }

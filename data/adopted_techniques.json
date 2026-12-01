@@ -6653,6 +6653,36 @@
         ],
         "decided_at": "2026-11-30T17:36:18.056731"
       }
+    },
+    {
+      "id": "llm-几何图神经算子",
+      "name": "几何图神经算子",
+      "adopted_at": "2026-12-01T07:59:55.056179",
+      "decision": {
+        "tech_id": "llm-几何图神经算子",
+        "tech_name": "几何图神经算子",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-01T07:59:55.054028"
+      }
+    },
+    {
+      "id": "llm-壁纸群等变图神经网络",
+      "name": "壁纸群等变图神经网络",
+      "adopted_at": "2026-12-01T07:59:55.056198",
+      "decision": {
+        "tech_id": "llm-壁纸群等变图神经网络",
+        "tech_name": "壁纸群等变图神经网络",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-01T07:59:55.054249"
+      }
     }
   ],
   "history": [
@@ -9313,6 +9343,18 @@
       "tech_id": "llm-条件计算",
       "tech_name": "条件计算",
       "timestamp": "2026-11-30T17:36:18.060376"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-几何图神经算子",
+      "tech_name": "几何图神经算子",
+      "timestamp": "2026-12-01T07:59:55.056182"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-壁纸群等变图神经网络",
+      "tech_name": "壁纸群等变图神经网络",
+      "timestamp": "2026-12-01T07:59:55.056199"
     }
   ]
 }
