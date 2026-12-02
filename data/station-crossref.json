@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T07:59:59.924271",
+  "timestamp": "2026-12-02T05:25:53.109731",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,16 +10,16 @@
       ],
       "shared_paper_concepts": [
         "attention",
-        "aware",
         "fast",
         "learning",
         "mamba",
         "recurrent",
         "space",
-        "state"
+        "state",
+        "token"
       ],
-      "strength": 14,
-      "discovered_at": "2026-12-01T07:59:59.924141"
+      "strength": 13,
+      "discovered_at": "2026-12-02T05:25:53.109617"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -34,7 +34,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-01T07:59:59.924206"
+      "discovered_at": "2026-12-02T05:25:53.109673"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -49,7 +49,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-01T07:59:59.924230"
+      "discovered_at": "2026-12-02T05:25:53.109695"
     },
     {
       "seed_a": "Liquid Networks",
@@ -63,7 +63,7 @@
         "time"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-01T07:59:59.924168"
+      "discovered_at": "2026-12-02T05:25:53.109640"
     },
     {
       "seed_a": "HTM",
@@ -77,7 +77,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-01T07:59:59.924187"
+      "discovered_at": "2026-12-02T05:25:53.109657"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -91,7 +91,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-01T07:59:59.924220"
+      "discovered_at": "2026-12-02T05:25:53.109687"
     },
     {
       "seed_a": "Mixture of Experts",
@@ -105,33 +105,7 @@
         "under"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-01T07:59:59.924256"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "learning",
-        "models",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-01T07:59:59.924132"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "framework",
-        "learning",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-01T07:59:59.924137"
+      "discovered_at": "2026-12-02T05:25:53.109718"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -144,7 +118,33 @@
         "what"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-01T07:59:59.924152"
+      "discovered_at": "2026-12-02T05:25:53.109626"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "fast",
+        "models",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-02T05:25:53.109628"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "networks",
+        "neural",
+        "time"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-02T05:25:53.109636"
     }
   ],
   "total_seeds": 10
