@@ -6683,6 +6683,36 @@
         ],
         "decided_at": "2026-12-01T07:59:55.054249"
       }
+    },
+    {
+      "id": "llm-权重共享的循环/叠加计算",
+      "name": "权重共享的循环/叠加计算",
+      "adopted_at": "2026-12-03T05:46:38.497809",
+      "decision": {
+        "tech_id": "llm-权重共享的循环/叠加计算",
+        "tech_name": "权重共享的循环/叠加计算",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-03T05:46:38.494345"
+      }
+    },
+    {
+      "id": "llm-序列长度压缩",
+      "name": "序列长度压缩",
+      "adopted_at": "2026-12-03T05:46:38.497843",
+      "decision": {
+        "tech_id": "llm-序列长度压缩",
+        "tech_name": "序列长度压缩",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-03T05:46:38.494608"
+      }
     }
   ],
   "history": [
@@ -9355,6 +9385,18 @@
       "tech_id": "llm-壁纸群等变图神经网络",
       "tech_name": "壁纸群等变图神经网络",
       "timestamp": "2026-12-01T07:59:55.056199"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-权重共享的循环/叠加计算",
+      "tech_name": "权重共享的循环/叠加计算",
+      "timestamp": "2026-12-03T05:46:38.497814"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-序列长度压缩",
+      "tech_name": "序列长度压缩",
+      "timestamp": "2026-12-03T05:46:38.497845"
     }
   ]
 }

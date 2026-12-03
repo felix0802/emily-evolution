@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 947,
+  "_rotation_idx": 948,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -882,18 +882,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 145,
-    "watering_count": 98,
+    "total_papers_found": 155,
+    "watering_count": 99,
     "history": [
-      {
-        "timestamp": "2026-08-22T02:44:07.273662",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-22T22:08:59.617228",
         "papers_found": 0,
@@ -1797,6 +1788,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-03T05:46:32.170519",
+        "papers_found": 10,
+        "duplicates": 0,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 1.3,
+        "high_relevance": 3,
+        "papers": [
+          {
+            "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
+            "summary": "Probabilistic time series forecasting, essential in domains like healthcare and neuroscience, requires models capable of capturing uncertainty and intricate temporal dependencies. While deep learning has advanced forecasting, generating calibrated probability distributions over continuous future val",
+            "published": "2026-12-02",
+            "url": "http://arxiv.org/abs/2612.03658v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "A Comprehensive Analysis of Learning-Based Control Policies for Stochastic Continuous-Time Systems",
+            "summary": "While learning-based policies for linear control systems received a lot of attentions in recent literature, a unified policy-design with a full analysis is not currently available. This paper integrates the design components of adaptive stabilization, instability monitoring, and efficient regulation",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.02657v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+            "summary": "Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference exp",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.02281v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1806,7 +1828,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-11-28T22:16:35.625133"
+    "last_watered": "2026-12-03T05:46:32.170512"
   },
   "htm": {
     "name": "HTM",

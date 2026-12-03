@@ -86790,7 +86790,440 @@
         "protocol"
       ],
       "first_seen_round": 577
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.03907v1",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "arxiv_id": "2612.03907",
+      "tokens": [
+        "depth",
+        "recurloop",
+        "superposition",
+        "tokens",
+        "transformer"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.02368v1",
+      "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "arxiv_id": "2612.02368",
+      "tokens": [
+        "compression",
+        "faster",
+        "inference",
+        "length",
+        "llm",
+        "primitive",
+        "sequence",
+        "sequences",
+        "shorter",
+        "stackable",
+        "training"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01233v1",
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "arxiv_id": "2612.01233",
+      "tokens": [
+        "allocation",
+        "attention",
+        "attnex",
+        "head",
+        "indexing",
+        "layer",
+        "per",
+        "sparse",
+        "streaming",
+        "top"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.00909v1",
+      "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+      "arxiv_id": "2612.00909",
+      "tokens": [
+        "agents",
+        "cache",
+        "effect",
+        "evaluating",
+        "eviction",
+        "llm",
+        "policies",
+        "prompt",
+        "shared"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.00550v1",
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "arxiv_id": "2612.00550",
+      "tokens": [
+        "attention",
+        "attention",
+        "compressed",
+        "compression",
+        "native",
+        "non",
+        "trainable",
+        "uniform"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2611.41862v1",
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "arxiv_id": "2611.41862",
+      "tokens": [
+        "reinforcement",
+        "replay",
+        "rewards",
+        "sampler",
+        "sampler",
+        "train",
+        "trainer",
+        "verifiable"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.03404v1",
+      "title": "TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics",
+      "arxiv_id": "2612.03404",
+      "tokens": [
+        "adaptive",
+        "dynamics",
+        "gnn",
+        "graph",
+        "kernel",
+        "neural",
+        "scientific",
+        "task",
+        "taskkernel"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.03207v1",
+      "title": "Consensus-Based Distributed Learning of Graph Neural Networks",
+      "arxiv_id": "2612.03207",
+      "tokens": [
+        "consensus",
+        "distributed",
+        "graph",
+        "neural"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.02147v1",
+      "title": "Logic Gate Graph Neural Networks with Exact Count-Preserving Rules",
+      "arxiv_id": "2612.02147",
+      "tokens": [
+        "count",
+        "exact",
+        "gate",
+        "graph",
+        "logic",
+        "neural",
+        "preserving",
+        "rules"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01844v1",
+      "title": "A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs",
+      "arxiv_id": "2612.01844",
+      "tokens": [
+        "equivariant",
+        "geometric",
+        "graphs",
+        "hybrid",
+        "message",
+        "molecular",
+        "passing",
+        "scalar"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01472v1",
+      "title": "Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs",
+      "arxiv_id": "2612.01472",
+      "tokens": [
+        "explaining",
+        "gnns",
+        "graphs",
+        "heterogeneous",
+        "knowledge",
+        "scene",
+        "semantic",
+        "utilization"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.00581v1",
+      "title": "What sets the depth of a graph neural network on a power grid: topology, line weights and their arrangement",
+      "arxiv_id": "2612.00581",
+      "tokens": [
+        "arrangement",
+        "depth",
+        "graph",
+        "grid",
+        "line",
+        "neural",
+        "power",
+        "sets",
+        "topology",
+        "weights"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.04294v1",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "arxiv_id": "2612.04294",
+      "tokens": [
+        "cadence",
+        "externality",
+        "llm",
+        "regulating",
+        "serving",
+        "speculation"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.03576v1",
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "arxiv_id": "2612.03576",
+      "tokens": [
+        "context",
+        "decoding",
+        "far",
+        "limits",
+        "long",
+        "long",
+        "speculative"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01605v1",
+      "title": "Prompt-Based Speculative Decoding for Grammatical Error Correction",
+      "arxiv_id": "2612.01605",
+      "tokens": [
+        "correction",
+        "decoding",
+        "error",
+        "grammatical",
+        "prompt",
+        "speculative"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01575v1",
+      "title": "Xing-Audio4.0-ASR Technical Report",
+      "arxiv_id": "2612.01575",
+      "tokens": [
+        "asr",
+        "audio4",
+        "report",
+        "technical",
+        "xing"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2611.38735v1",
+      "title": "Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters",
+      "arxiv_id": "2611.38735",
+      "tokens": [
+        "arbora",
+        "aware",
+        "block",
+        "candidate",
+        "diffusion",
+        "drafters",
+        "mixture",
+        "speculators"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2611.35534v1",
+      "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+      "arxiv_id": "2611.35534",
+      "tokens": [
+        "caches",
+        "compressed",
+        "drafter",
+        "hidden",
+        "speculative",
+        "speczip",
+        "state",
+        "training"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.03658v1",
+      "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
+      "arxiv_id": "2612.03658",
+      "tokens": [
+        "adaptive",
+        "flow",
+        "generative",
+        "prediction",
+        "probabilistic",
+        "quantization",
+        "sequential"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.02657v1",
+      "title": "A Comprehensive Analysis of Learning-Based Control Policies for Stochastic Continuous-Time Systems",
+      "arxiv_id": "2612.02657",
+      "tokens": [
+        "comprehensive",
+        "continuous",
+        "control",
+        "policies",
+        "stochastic",
+        "time"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.02281v1",
+      "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "arxiv_id": "2612.02281",
+      "tokens": [
+        "calibrated",
+        "coupling",
+        "flow",
+        "flows",
+        "forecasting",
+        "gnn",
+        "intervals",
+        "relational",
+        "traffic"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.02035v1",
+      "title": "Deep Hilbert--Galerkin Methods for Partially Observed Stochastic Control",
+      "arxiv_id": "2612.02035",
+      "tokens": [
+        "control",
+        "galerkin",
+        "hilbert",
+        "observed",
+        "partially",
+        "stochastic"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01711v1",
+      "title": "Noise Effects of CD-1 Training near the Mode-Learning Transition in Restricted Boltzmann Machines",
+      "arxiv_id": "2612.01711",
+      "tokens": [
+        "boltzmann",
+        "effects",
+        "machines",
+        "mode",
+        "near",
+        "noise",
+        "restricted",
+        "training",
+        "transition"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01701v1",
+      "title": "On the Statistical Convergence of Discrete Diffusion Models",
+      "arxiv_id": "2612.01701",
+      "tokens": [
+        "convergence",
+        "diffusion",
+        "discrete",
+        "statistical"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01280v1",
+      "title": "Accelerating Dynamical Systems Simulation via Modified-Equation-Aware Learning",
+      "arxiv_id": "2612.01280",
+      "tokens": [
+        "accelerating",
+        "aware",
+        "dynamical",
+        "equation",
+        "modified",
+        "simulation"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.01265v1",
+      "title": "Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks",
+      "arxiv_id": "2612.01265",
+      "tokens": [
+        "beamtracking",
+        "empowered",
+        "liquid",
+        "reinforcement",
+        "ris",
+        "wireless"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.00951v1",
+      "title": "If You Catch My Drift: Understanding Temporal Shift in Neural Risk Prediction",
+      "arxiv_id": "2612.00951",
+      "tokens": [
+        "catch",
+        "drift",
+        "neural",
+        "prediction",
+        "risk",
+        "shift",
+        "temporal",
+        "understanding"
+      ],
+      "first_seen_round": 579
+    },
+    {
+      "url": "http://arxiv.org/abs/2611.40422v1",
+      "title": "Nonparametric Continuous-Time Neural Hazard Estimation under Heterogeneous Cluster Specific Effects",
+      "arxiv_id": "2611.40422",
+      "tokens": [
+        "cluster",
+        "continuous",
+        "effects",
+        "estimation",
+        "hazard",
+        "heterogeneous",
+        "neural",
+        "nonparametric",
+        "specific",
+        "time"
+      ],
+      "first_seen_round": 579
     }
   ],
-  "total_unique": 5448
+  "total_unique": 5476
 }
