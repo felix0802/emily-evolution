@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 949,
+  "_rotation_idx": 950,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -2878,18 +2878,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 80,
-    "watering_count": 97,
+    "total_papers_found": 88,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-22T06:18:07.113105",
-        "papers_found": 0,
-        "duplicates": 9,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T02:52:42.834821",
         "papers_found": 0,
@@ -3692,6 +3683,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-04T16:29:51.311610",
+        "papers_found": 8,
+        "duplicates": 2,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 2.0,
+        "high_relevance": 6,
+        "papers": [
+          {
+            "title": "NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition",
+            "summary": "Static-input Spiking Neural Networks (SNNs) commonly create temporal dynamics by repeating the same image over multiple timesteps. For handwritten text recognition, however, this convention is input-redundant: the image contains no native event stream, while recognition depends on faint stroke fragm",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.01648v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks",
+            "summary": "Spiking Neural Networks (SNNs) promise energy-efficient inference, but adapting large pre-trained SNNs to new tasks is expensive because BPTT memory and runtime scale with the number of simulation steps T. We observe that weights in pre-trained SNNs are strongly concentrated near zero, and under thr",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.01617v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
+            "summary": "Quantum spiking neurons keep state information between time steps: QLIF [1] neurons store memory in the measured qubit, while SQS [2] neurons use dedicated unmeasured qubits. This note introduces an SQS ansatz that adds a read gate per memory qubit, demonstrating long-term recall.",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.02535v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3700,7 +3722,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-11-29T14:39:57.678350"
+    "last_watered": "2026-12-04T16:29:51.311606"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
