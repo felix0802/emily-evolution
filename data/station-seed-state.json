@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 948,
+  "_rotation_idx": 949,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 119,
@@ -1832,18 +1832,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 177,
-    "watering_count": 98,
+    "total_papers_found": 180,
+    "watering_count": 99,
     "history": [
-      {
-        "timestamp": "2026-08-22T04:20:34.306456",
-        "papers_found": 0,
-        "duplicates": 4,
-        "irrelevant_filtered": 6,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T00:32:58.330165",
         "papers_found": 0,
@@ -2838,6 +2829,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-04T06:28:30.986728",
+        "papers_found": 3,
+        "duplicates": 0,
+        "irrelevant_filtered": 7,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Beyond the Decision Boundary: Explaining Anomaly Detectors through Counterfactuals",
+            "summary": "Counterfactual explanations for anomaly detection aim to identify changes that make an anomalous instance acceptable to a detector. However, crossing the decision boundary does not necessarily produce a counterfactual consistent with normal data. To this end, we propose Normal-Anchored Chart Reconst",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05739v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection",
+            "summary": "Multivariate time series anomaly detection (MTSAD) is essential for the reliable monitoring of complex systems. Although diffusion models have shown strong potential in modeling complex temporal patterns, existing diffusion-based methods still derive anomaly scores mainly from final or aggregated re",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05681v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+            "summary": "Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve user-defined goals. While bringing unprecedented automation, they also introduce new security risks. Cu",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05593v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -2852,7 +2874,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-11-29T04:14:41.204362"
+    "last_watered": "2026-12-04T06:28:30.986723"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
