@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-01T17:19:04.829010",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "time",
-        "multivariate",
-        "detection",
-        "series",
-        "learning",
-        "anomaly",
-        "training",
-        "energy",
-        "gradientshap",
-        "wind"
-      ],
-      "arxiv_strategies": [
-        "搜索: time series forecasting",
-        "搜索: anomaly detection",
-        "搜索: mixture of experts"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 14,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Mamba (SSM)",
-        "papers_found": 7
-      }
-    },
-    {
       "timestamp": "2026-11-01T21:26:12.154653",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Spiking Neural Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-12-05T00:19:18.871215",
+      "arxiv_papers_count": 19,
+      "arxiv_top_keywords": [
+        "diffusion",
+        "generation",
+        "video",
+        "visual",
+        "features",
+        "image",
+        "learning",
+        "their",
+        "geometric",
+        "perception"
+      ],
+      "arxiv_strategies": [
+        "cs.CV 最新",
+        "cs.AI+cs.LG 混合",
+        "cs.CL+cs.CV 混合"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "time-series-forecasting",
+        "text-ranking"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 21,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Non-Transformer Arch",
+        "papers_found": 10
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-04T16:29:55.349118",
+  "last_updated": "2026-12-05T00:19:18.871233",
   "evolution_summary": {
     "total_adopted": 447,
     "adopted_list": [
@@ -5166,8 +5166,8 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "watering": 98,
-        "papers": 100
+        "watering": 99,
+        "papers": 110
       },
       "few-shot": {
         "name": "Few-Shot Learning",
@@ -5268,19 +5268,19 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "new_papers": 100,
+        "new_papers": 110,
         "keywords_matched": [
-          "gated linear",
           "linear recurrent",
-          "rwkv",
-          "linear attention",
-          "mamba",
-          "state space",
           "sub-quadratic",
-          "efficient transformer"
+          "mamba",
+          "linear attention",
+          "state space",
+          "efficient transformer",
+          "rwkv",
+          "gated linear"
         ],
-        "high_relevance_total": 15,
-        "avg_relevance_latest": 1.67,
+        "high_relevance_total": 17,
+        "avg_relevance_latest": 1.2,
         "best_papers_count": 0
       },
       "continual-learning": {
@@ -5342,6 +5342,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-04T16:29:55.351649"
+    "last_evolution": "2026-12-05T00:19:18.875757"
   }
 }
