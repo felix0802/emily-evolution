@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-02T01:06:26.467897",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "distillation",
-        "retrieval",
-        "compression",
-        "learning",
-        "machine",
-        "knowledge",
-        "armed",
-        "recommendation",
-        "clinical",
-        "adaptive"
-      ],
-      "arxiv_strategies": [
-        "搜索: multi-query attention",
-        "搜索: geometric deep learning",
-        "搜索: knowledge distillation"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 24,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "HTM",
-        "papers_found": 2
-      }
-    },
-    {
       "timestamp": "2026-11-02T08:31:07.136980",
       "arxiv_papers_count": 20,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Mamba (SSM)",
         "papers_found": 8
       }
+    },
+    {
+      "timestamp": "2026-12-05T18:29:55.061212",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "neural",
+        "self",
+        "agent",
+        "multi",
+        "design",
+        "architecture",
+        "architectures",
+        "memory",
+        "visual",
+        "spiking"
+      ],
+      "arxiv_strategies": [
+        "搜索: neural architecture",
+        "搜索: self-supervised learning",
+        "搜索: multi-agent system"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "time-series-forecasting",
+        "text-ranking"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 3,
+        "decisions": 3
+      },
+      "seed_watering": {
+        "seed_name": "Few-Shot Learning",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-05T09:54:38.293531",
+  "last_updated": "2026-12-05T18:29:55.061229",
   "evolution_summary": {
-    "total_adopted": 447,
+    "total_adopted": 450,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5141,7 +5141,10 @@
       "几何图神经算子",
       "壁纸群等变图神经网络",
       "权重共享的循环/叠加计算",
-      "序列长度压缩"
+      "序列长度压缩",
+      "Recursive Self-Improvement (RSI)",
+      "Neural Architecture Search (NAS)",
+      "Structural Phase Transition in Neural Networks"
     ],
     "seeds": {
       "mamba": {
@@ -5171,8 +5174,8 @@
       },
       "few-shot": {
         "name": "Few-Shot Learning",
-        "watering": 97,
-        "papers": 60
+        "watering": 98,
+        "papers": 61
       },
       "continual-learning": {
         "name": "Continual Learning",
@@ -5211,16 +5214,16 @@
       },
       "few-shot": {
         "name": "Few-Shot Learning",
-        "new_papers": 55,
+        "new_papers": 56,
         "keywords_matched": [
-          "prototypical",
           "meta-learning",
-          "maml",
           "in-context",
+          "prototypical",
+          "maml",
           "few-shot"
         ],
         "high_relevance_total": 10,
-        "avg_relevance_latest": 0.0,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 0
       },
       "mamba": {
@@ -5342,6 +5345,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-05T09:54:38.298467"
+    "last_evolution": "2026-12-05T18:29:55.065679"
   }
 }

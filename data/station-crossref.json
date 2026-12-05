@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T09:54:38.317577",
+  "timestamp": "2026-12-05T18:29:55.081085",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "optimized"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-05T09:54:38.317396"
+      "discovered_at": "2026-12-05T18:29:55.080935"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,7 +32,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-05T09:54:38.317532"
+      "discovered_at": "2026-12-05T18:29:55.081041"
     },
     {
       "seed_a": "Liquid Networks",
@@ -48,7 +48,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-05T09:54:38.317434"
+      "discovered_at": "2026-12-05T18:29:55.080958"
     },
     {
       "seed_a": "Liquid Networks",
@@ -64,7 +64,22 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-05T09:54:38.317472"
+      "discovered_at": "2026-12-05T18:29:55.080982"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "adaptive",
+        "free",
+        "learning",
+        "networks",
+        "policy",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-05T18:29:55.080966"
     },
     {
       "seed_a": "HTM",
@@ -79,7 +94,7 @@
         "systems"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-05T09:54:38.317480"
+      "discovered_at": "2026-12-05T18:29:55.080990"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -94,7 +109,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-05T09:54:38.317498"
+      "discovered_at": "2026-12-05T18:29:55.081008"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -109,7 +124,22 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-05T09:54:38.317516"
+      "discovered_at": "2026-12-05T18:29:55.081025"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "gated",
+        "instability",
+        "learning",
+        "memory",
+        "networks",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-05T18:29:55.081029"
     },
     {
       "seed_a": "Liquid Networks",
@@ -123,35 +153,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-05T09:54:38.317441"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "adaptive",
-        "free",
-        "learning",
-        "networks",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-05T09:54:38.317447"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "gated",
-        "learning",
-        "memory",
-        "networks",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-05T09:54:38.317520"
+      "discovered_at": "2026-12-05T18:29:55.080962"
     }
   ],
   "total_seeds": 10

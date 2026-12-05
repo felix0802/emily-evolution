@@ -6713,6 +6713,51 @@
         ],
         "decided_at": "2026-12-03T05:46:38.494608"
       }
+    },
+    {
+      "id": "llm-recursive-self-improvement-(rs",
+      "name": "Recursive Self-Improvement (RSI)",
+      "adopted_at": "2026-12-05T18:29:52.353915",
+      "decision": {
+        "tech_id": "llm-recursive-self-improvement-(rs",
+        "tech_name": "Recursive Self-Improvement (RSI)",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-05T18:29:52.349820"
+      }
+    },
+    {
+      "id": "llm-neural-architecture-search-(na",
+      "name": "Neural Architecture Search (NAS)",
+      "adopted_at": "2026-12-05T18:29:52.353953",
+      "decision": {
+        "tech_id": "llm-neural-architecture-search-(na",
+        "tech_name": "Neural Architecture Search (NAS)",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-05T18:29:52.350084"
+      }
+    },
+    {
+      "id": "llm-structural-phase-transition-in",
+      "name": "Structural Phase Transition in Neural Networks",
+      "adopted_at": "2026-12-05T18:29:52.353984",
+      "decision": {
+        "tech_id": "llm-structural-phase-transition-in",
+        "tech_name": "Structural Phase Transition in Neural Networks",
+        "action": "adopt",
+        "confidence": 0.7,
+        "reason": [
+          "预置技术(0.7)"
+        ],
+        "decided_at": "2026-12-05T18:29:52.350256"
+      }
     }
   ],
   "history": [
@@ -9397,6 +9442,24 @@
       "tech_id": "llm-序列长度压缩",
       "tech_name": "序列长度压缩",
       "timestamp": "2026-12-03T05:46:38.497845"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-recursive-self-improvement-(rs",
+      "tech_name": "Recursive Self-Improvement (RSI)",
+      "timestamp": "2026-12-05T18:29:52.353921"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-neural-architecture-search-(na",
+      "tech_name": "Neural Architecture Search (NAS)",
+      "timestamp": "2026-12-05T18:29:52.353955"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-structural-phase-transition-in",
+      "tech_name": "Structural Phase Transition in Neural Networks",
+      "timestamp": "2026-12-05T18:29:52.353986"
     }
   ]
 }
