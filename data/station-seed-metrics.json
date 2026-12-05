@@ -125,8 +125,8 @@
   },
   "mamba": {
     "name": "Mamba (SSM)",
-    "total_new_papers": 114,
-    "total_watering": 79,
+    "total_new_papers": 120,
+    "total_watering": 80,
     "all_keywords_matched": [
       "selective scan",
       "mamba",
@@ -134,7 +134,6 @@
       "ssm"
     ],
     "avg_relevance_trend": [
-      1.67,
       1.67,
       1.57,
       1.0,
@@ -153,9 +152,10 @@
       2.2,
       2.0,
       1.0,
-      0.0
+      0.0,
+      1.17
     ],
-    "high_relevance_total": 47,
+    "high_relevance_total": 48,
     "best_papers": [
       {
         "title": "Adaptive Mamba Neural Operators",
@@ -188,7 +188,7 @@
         "published": "2026-11-16"
       }
     ],
-    "last_updated": "2026-11-28T14:39:19.244514"
+    "last_updated": "2026-12-05T09:54:34.610077"
   },
   "liquid-networks": {
     "name": "Liquid Networks",

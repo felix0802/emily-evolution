@@ -1,19 +1,10 @@
 {
-  "_rotation_idx": 951,
+  "_rotation_idx": 952,
   "mamba": {
     "name": "Mamba (SSM)",
-    "total_papers_found": 119,
-    "watering_count": 99,
+    "total_papers_found": 125,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-22T20:08:57.877430",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T16:10:43.325460",
         "papers_found": 0,
@@ -870,6 +861,37 @@
         "avg_relevance": 0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-05T09:54:34.610853",
+        "papers_found": 6,
+        "duplicates": 2,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.17,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting",
+            "summary": "Sea surface temperature (SST) forecasting is essential for weather prediction, marine environmental monitoring, and coastal risk assessment. However, accurate SST prediction remains challenging because ocean temperature fields exhibit complex spatial correlations shaped by regional geography, ocean ",
+            "published": "2026-12-02",
+            "url": "http://arxiv.org/abs/2612.02988v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion",
+            "summary": "Existing Mamba-based diffusion backbones primarily rely on sequential propagation, providing limited mechanisms for explicitly modeling spatial and multi-scale representations. We address this limitation by proposing Mixture-of-Hierarchical Experts (MoH), a Mamba-based diffusion backbone that introd",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.01271v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Traces",
+            "summary": "Repeated multiplication by a single nonnormal $n\\times n$ matrix $\\mathbf W$ governs many recurrent systems, including recurrent neural networks, state-space models, and linear dynamical systems. Signal amplification and stability in such systems depend on the singular values of the powers $\\mathbf{",
+            "published": "2026-11-30",
+            "url": "http://arxiv.org/abs/2611.41087v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -878,7 +900,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-02T05:25:53.059472"
+    "last_watered": "2026-12-05T09:54:34.610846"
   },
   "liquid-networks": {
     "name": "Liquid Networks",
