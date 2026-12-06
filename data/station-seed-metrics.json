@@ -319,17 +319,16 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_new_papers": 184,
-    "total_watering": 80,
+    "total_new_papers": 193,
+    "total_watering": 81,
     "all_keywords_matched": [
+      "elastic weight",
       "ewc",
-      "lifelong",
       "continual learning",
-      "catastrophic forgetting",
-      "elastic weight"
+      "lifelong",
+      "catastrophic forgetting"
     ],
     "avg_relevance_trend": [
-      1.57,
       1.38,
       1.0,
       2.0,
@@ -348,9 +347,10 @@
       1.0,
       0.0,
       1.14,
-      1.12
+      1.12,
+      1.11
     ],
-    "high_relevance_total": 47,
+    "high_relevance_total": 48,
     "best_papers": [
       {
         "title": "Rethinking Quantum Continual Learning with Quantum Fisher Information",
@@ -383,7 +383,7 @@
         "published": "2026-11-11"
       }
     ],
-    "last_updated": "2026-12-01T07:59:46.890222"
+    "last_updated": "2026-12-06T01:18:45.578826"
   },
   "gnn": {
     "name": "Graph Neural Networks",

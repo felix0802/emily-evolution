@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 953,
+  "_rotation_idx": 954,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -5443,18 +5443,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 189,
-    "watering_count": 96,
+    "total_papers_found": 198,
+    "watering_count": 97,
     "history": [
-      {
-        "timestamp": "2026-08-22T12:14:16.324862",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T08:15:33.740534",
         "papers_found": 0,
@@ -6441,6 +6432,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-06T01:18:45.579354",
+        "papers_found": 9,
+        "duplicates": 0,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.11,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Spiked-Wishart Predictive QDA with Empirical-Bayes Prototype Projection for Exemplar-Free Class-Incremental Learning",
+            "summary": "Exemplar-free class-incremental learning (CIL) requires learning disjoint classes sequentially without storing past samples. Analytic continual classifiers avoid catastrophic forgetting via closed-form estimation on fixed or first-session-adapted Vision Transformer features. However, existing analyt",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05668v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "CaliPath: Causally Calibrated Shared and Routed Pathways for Continual Learning",
+            "summary": "Continual visual recognition must accommodate domain shifts and recurring class groups while retaining knowledge across heterogeneous feature spaces. We propose CaliPath (Causally Calibrated Shared and Routed Pathways), which integrates frozen statistical memory, a continually updated shared pathway",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05589v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning",
+            "summary": "Pretrained vision-language models have shown strong continual adaptation under well-defined task sessions, yet real-world data often arrive as evolving online streams. In general continual learning, blurry task boundaries and unavailable task identities make the organization and routing of specializ",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05488v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6450,7 +6472,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-01T07:59:46.890604"
+    "last_watered": "2026-12-06T01:18:45.579350"
   },
   "moe": {
     "name": "Mixture of Experts",

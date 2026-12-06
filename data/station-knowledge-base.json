@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-02T08:31:07.136980",
-      "arxiv_papers_count": 20,
-      "arxiv_top_keywords": [
-        "attention",
-        "context",
-        "hierarchical",
-        "dynamics",
-        "policy",
-        "latent",
-        "reasoning",
-        "generation",
-        "privacy",
-        "decision"
-      ],
-      "arxiv_strategies": [
-        "cs.AI 最新",
-        "cs.LG 最新",
-        "cs.CL 最新"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 20,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Spiking Neural Networks",
-        "papers_found": 10
-      }
-    },
-    {
       "timestamp": "2026-11-02T19:52:02.741668",
       "arxiv_papers_count": 20,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Few-Shot Learning",
         "papers_found": 6
       }
+    },
+    {
+      "timestamp": "2026-12-06T01:18:51.197318",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "transfer",
+        "learning",
+        "world",
+        "graph",
+        "neural",
+        "networks",
+        "domain",
+        "hop",
+        "hgat",
+        "mesh"
+      ],
+      "arxiv_strategies": [
+        "搜索: graph neural network",
+        "搜索: transfer learning",
+        "搜索: world model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "time-series-forecasting",
+        "text-ranking"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 14,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Continual Learning",
+        "papers_found": 9
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-05T18:29:55.061229",
+  "last_updated": "2026-12-06T01:18:51.197336",
   "evolution_summary": {
     "total_adopted": 450,
     "adopted_list": [
@@ -5179,8 +5179,8 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "watering": 96,
-        "papers": 189
+        "watering": 97,
+        "papers": 198
       },
       "moe": {
         "name": "Mixture of Experts",
@@ -5288,16 +5288,16 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "new_papers": 184,
+        "new_papers": 193,
         "keywords_matched": [
+          "elastic weight",
           "ewc",
-          "lifelong",
           "continual learning",
-          "catastrophic forgetting",
-          "elastic weight"
+          "lifelong",
+          "catastrophic forgetting"
         ],
-        "high_relevance_total": 47,
-        "avg_relevance_latest": 1.12,
+        "high_relevance_total": 48,
+        "avg_relevance_latest": 1.11,
         "best_papers_count": 6
       },
       "gnn": {
@@ -5345,6 +5345,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-05T18:29:55.065679"
+    "last_evolution": "2026-12-06T01:18:51.200571"
   }
 }

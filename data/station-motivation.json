@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 535,
-      "timestamp": "2026-11-16T12:09:48.139865",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 536,
       "timestamp": "2026-11-16T23:05:20.887431",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 585,
+      "timestamp": "2026-12-06T01:18:47.328094",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1173,7 +1173,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.88,
         0.88,
         0.88,
@@ -1182,6 +1181,7 @@
         0.88,
         0.88,
         0.88,
+        0.957,
         0.957,
         0.957,
         0.957,
@@ -1192,8 +1192,8 @@
     "spiking-nn": {
       "name": "Spiking Neural Networks",
       "info_gain": 1.0,
-      "novelty": 1.0,
-      "motivation_score": 0.91,
+      "novelty": 0.75,
+      "motivation_score": 0.835,
       "info_gain_history": [
         1.0,
         1.0,
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 428,
+  "total_motivation_evaluations": 429,
   "current_prediction_error": 0.7
 }
