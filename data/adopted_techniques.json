@@ -6758,6 +6758,36 @@
         ],
         "decided_at": "2026-12-05T18:29:52.350256"
       }
+    },
+    {
+      "id": "llm-时间序列tokenization",
+      "name": "时间序列tokenization",
+      "adopted_at": "2026-12-06T09:34:51.882550",
+      "decision": {
+        "tech_id": "llm-时间序列tokenization",
+        "tech_name": "时间序列tokenization",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-06T09:34:51.880074"
+      }
+    },
+    {
+      "id": "llm-因果基础模型",
+      "name": "因果基础模型",
+      "adopted_at": "2026-12-06T09:34:51.882579",
+      "decision": {
+        "tech_id": "llm-因果基础模型",
+        "tech_name": "因果基础模型",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-06T09:34:51.880140"
+      }
     }
   ],
   "history": [
@@ -9460,6 +9490,18 @@
       "tech_id": "llm-structural-phase-transition-in",
       "tech_name": "Structural Phase Transition in Neural Networks",
       "timestamp": "2026-12-05T18:29:52.353986"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-时间序列tokenization",
+      "tech_name": "时间序列tokenization",
+      "timestamp": "2026-12-06T09:34:51.882558"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-因果基础模型",
+      "tech_name": "因果基础模型",
+      "timestamp": "2026-12-06T09:34:51.882580"
     }
   ]
 }

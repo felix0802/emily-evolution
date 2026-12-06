@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 954,
+  "_rotation_idx": 955,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -904,18 +904,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 155,
-    "watering_count": 99,
+    "total_papers_found": 157,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-22T22:08:59.617228",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T18:11:35.888959",
         "papers_found": 0,
@@ -1841,6 +1832,30 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-06T09:34:48.610375",
+        "papers_found": 2,
+        "duplicates": 7,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+            "summary": "Autoregressive models of electronic health records (EHRs) often represent event codes, times, and numerical measurements as separate discrete tokens, increasing sequence length and losing information through discretization. We introduce ETHOS-flex, which reads and generates event times and numerical",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05255v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+            "summary": "Hybrid model-based reinforcement learning (MBRL) integrates lookahead planning with actor-critic optimization for exceptional sample efficiency. However, this decoupled architecture suffers from a critical planner-actor mismatch. Existing policy alignment methods face a structural dilemma: forward K",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.04799v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1850,7 +1865,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-03T05:46:32.170512"
+    "last_watered": "2026-12-06T09:34:48.610370"
   },
   "htm": {
     "name": "HTM",

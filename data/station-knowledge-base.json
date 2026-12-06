@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-02T19:52:02.741668",
-      "arxiv_papers_count": 20,
-      "arxiv_top_keywords": [
-        "generation",
-        "policy",
-        "trajectories",
-        "attention",
-        "context",
-        "hierarchical",
-        "dynamics",
-        "privacy",
-        "decision",
-        "reader"
-      ],
-      "arxiv_strategies": [
-        "cs.CV 最新",
-        "cs.AI+cs.LG 混合",
-        "cs.CL+cs.CV 混合"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "unknown",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 15,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Non-Transformer Arch",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-03T01:54:29.825370",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Continual Learning",
         "papers_found": 9
       }
+    },
+    {
+      "timestamp": "2026-12-06T09:34:54.277280",
+      "arxiv_papers_count": 16,
+      "arxiv_top_keywords": [
+        "anomaly",
+        "series",
+        "time",
+        "expert",
+        "learning",
+        "llm",
+        "mixture",
+        "experts",
+        "cross",
+        "modal"
+      ],
+      "arxiv_strategies": [
+        "搜索: time series forecasting",
+        "搜索: anomaly detection",
+        "搜索: mixture of experts"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "time-series-forecasting",
+        "text-ranking"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 15,
+        "adopted": 2,
+        "decisions": 2
+      },
+      "seed_watering": {
+        "seed_name": "Liquid Networks",
+        "papers_found": 9
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-06T01:18:51.197336",
+  "last_updated": "2026-12-06T09:34:54.277300",
   "evolution_summary": {
-    "total_adopted": 450,
+    "total_adopted": 452,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5144,7 +5144,9 @@
       "序列长度压缩",
       "Recursive Self-Improvement (RSI)",
       "Neural Architecture Search (NAS)",
-      "Structural Phase Transition in Neural Networks"
+      "Structural Phase Transition in Neural Networks",
+      "时间序列tokenization",
+      "因果基础模型"
     ],
     "seeds": {
       "mamba": {
@@ -5154,8 +5156,8 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "watering": 99,
-        "papers": 155
+        "watering": 100,
+        "papers": 157
       },
       "htm": {
         "name": "HTM",
@@ -5241,16 +5243,16 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "new_papers": 150,
+        "new_papers": 152,
         "keywords_matched": [
           "liquid neural",
-          "continuous-time",
-          "ode",
           "liquid time",
+          "ode",
+          "continuous-time",
           "ltc"
         ],
         "high_relevance_total": 52,
-        "avg_relevance_latest": 1.3,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 2
       },
       "htm": {
@@ -5345,6 +5347,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-06T01:18:51.200571"
+    "last_evolution": "2026-12-06T09:34:54.280860"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T01:18:51.211482",
+  "timestamp": "2026-12-06T09:34:54.291440",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "optimized"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-06T01:18:51.211365"
+      "discovered_at": "2026-12-06T09:34:54.291324"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,7 +32,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-06T01:18:51.211445"
+      "discovered_at": "2026-12-06T09:34:54.291405"
     },
     {
       "seed_a": "Liquid Networks",
@@ -48,23 +48,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-06T01:18:51.211382"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "analysis",
-        "data",
-        "discrete",
-        "networks",
-        "neural",
-        "prediction",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-06T01:18:51.211400"
+      "discovered_at": "2026-12-06T09:34:54.291343"
     },
     {
       "seed_a": "Liquid Networks",
@@ -73,28 +57,30 @@
       "shared_paper_concepts": [
         "adaptive",
         "free",
+        "gradient",
         "learning",
         "networks",
         "policy",
         "with"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211388"
+      "strength": 7,
+      "discovered_at": "2026-12-06T09:34:54.291349"
     },
     {
       "seed_a": "Liquid Networks",
-      "seed_b": "Continual Learning",
+      "seed_b": "Graph Neural Networks",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "calibrated",
-        "control",
-        "free",
-        "learning",
-        "neurons",
+        "analysis",
+        "data",
+        "generation",
+        "networks",
+        "neural",
+        "prediction",
         "with"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211391"
+      "strength": 7,
+      "discovered_at": "2026-12-06T09:34:54.291361"
     },
     {
       "seed_a": "HTM",
@@ -109,7 +95,7 @@
         "systems"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211406"
+      "discovered_at": "2026-12-06T09:34:54.291366"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -124,7 +110,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211420"
+      "discovered_at": "2026-12-06T09:34:54.291380"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -139,7 +125,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211433"
+      "discovered_at": "2026-12-06T09:34:54.291392"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -154,7 +140,21 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-06T01:18:51.211436"
+      "discovered_at": "2026-12-06T09:34:54.291395"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "data",
+        "learning",
+        "networks",
+        "systems",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-06T09:34:54.291346"
     }
   ],
   "total_seeds": 10
