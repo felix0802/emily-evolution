@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 955,
+  "_rotation_idx": 956,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -6491,26 +6491,9 @@
   },
   "moe": {
     "name": "Mixture of Experts",
-    "total_papers_found": 160,
-    "watering_count": 91,
+    "total_papers_found": 162,
+    "watering_count": 92,
     "history": [
-      {
-        "timestamp": "2026-08-21T18:19:00.637402",
-        "papers_found": 1,
-        "duplicates": 6,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Let's Scale Step by Step: Compute-Efficient Hyperparameter Transfer for Large-Scale Mixture-of-Experts",
-            "summary": "Mixture-of-Experts (MoE) architectures significantly expand model capacity without a proportional increase in computational cost. However, optimizing their hyperparameters---particularly the learning rate---at extreme scales of both model size and token budget via sweeping remains computationally pr",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.20061v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-22T14:09:34.842889",
         "papers_found": 0,
@@ -7505,6 +7488,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-06T18:21:27.098077",
+        "papers_found": 2,
+        "duplicates": 5,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 2.0,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+            "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful de",
+            "published": "2026-12-02",
+            "url": "http://arxiv.org/abs/2612.04520v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models",
+            "summary": "Whether the experts of sparse Mixture-of-Experts (MoE) language models specialize by domain is debated. We study OLMoE-1B-7B with disjoint biomedical, legal and general-text corpora, using two saliency scores, activation rate and REAP. We test layer-wise routing divergence against a resampled noise ",
+            "published": "2026-12-01",
+            "url": "http://arxiv.org/abs/2612.01722v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -7516,7 +7523,7 @@
       "switch transformer",
       "deepseek"
     ],
-    "last_watered": "2026-11-27T23:47:46.691880"
+    "last_watered": "2026-12-06T18:21:27.098070"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
