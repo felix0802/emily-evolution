@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-03T17:24:53.804515",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "learning",
-        "world",
-        "graph",
-        "data",
-        "molecular",
-        "optimization",
-        "classification",
-        "transfer",
-        "poisoning",
-        "against"
-      ],
-      "arxiv_strategies": [
-        "搜索: graph neural network",
-        "搜索: transfer learning",
-        "搜索: world model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 15,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Mixture of Experts",
-        "papers_found": 5
-      }
-    },
-    {
       "timestamp": "2026-11-03T22:38:42.952125",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "KV Cache Optimization",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-07T10:38:52.473691",
+      "arxiv_papers_count": 19,
+      "arxiv_top_keywords": [
+        "world",
+        "open",
+        "agents",
+        "behavior",
+        "data",
+        "action",
+        "policy",
+        "expert",
+        "demonstrations",
+        "paname"
+      ],
+      "arxiv_strategies": [
+        "cs.AI 最新",
+        "cs.LG 最新",
+        "cs.CL 最新"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "time-series-forecasting",
+        "text-ranking"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "HTM",
+        "papers_found": 5
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-07T01:34:32.852502",
+  "last_updated": "2026-12-07T10:38:52.473700",
   "evolution_summary": {
-    "total_adopted": 452,
+    "total_adopted": 453,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5146,7 +5146,8 @@
       "Neural Architecture Search (NAS)",
       "Structural Phase Transition in Neural Networks",
       "时间序列tokenization",
-      "因果基础模型"
+      "因果基础模型",
+      "On-Policy Self-Improvement"
     ],
     "seeds": {
       "mamba": {
@@ -5161,8 +5162,8 @@
       },
       "htm": {
         "name": "HTM",
-        "watering": 99,
-        "papers": 180
+        "watering": 100,
+        "papers": 184
       },
       "spiking-nn": {
         "name": "Spiking Neural Networks",
@@ -5257,15 +5258,15 @@
       },
       "htm": {
         "name": "HTM",
-        "new_papers": 175,
+        "new_papers": 179,
         "keywords_matched": [
-          "online learning",
+          "cortical",
+          "anomaly detection",
           "hierarchical temporal",
           "sequence memory",
-          "sparse distributed",
           "predictive coding",
-          "cortical",
-          "anomaly detection"
+          "sparse distributed",
+          "online learning"
         ],
         "high_relevance_total": 3,
         "avg_relevance_latest": 1.0,
@@ -5347,6 +5348,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-07T01:34:32.856282"
+    "last_evolution": "2026-12-07T10:38:52.476094"
   }
 }

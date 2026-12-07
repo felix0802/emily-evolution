@@ -6788,6 +6788,21 @@
         ],
         "decided_at": "2026-12-06T09:34:51.880140"
       }
+    },
+    {
+      "id": "llm-on-policy-self-improvement",
+      "name": "On-Policy Self-Improvement",
+      "adopted_at": "2026-12-07T10:38:52.466300",
+      "decision": {
+        "tech_id": "llm-on-policy-self-improvement",
+        "tech_name": "On-Policy Self-Improvement",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-07T10:38:52.464548"
+      }
     }
   ],
   "history": [
@@ -9502,6 +9517,12 @@
       "tech_id": "llm-因果基础模型",
       "tech_name": "因果基础模型",
       "timestamp": "2026-12-06T09:34:51.882580"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-on-policy-self-improvement",
+      "tech_name": "On-Policy Self-Improvement",
+      "timestamp": "2026-12-07T10:38:52.466303"
     }
   ]
 }

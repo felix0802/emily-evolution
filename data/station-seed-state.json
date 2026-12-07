@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 957,
+  "_rotation_idx": 958,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -1869,18 +1869,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 180,
-    "watering_count": 99,
+    "total_papers_found": 184,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-23T00:32:58.330165",
-        "papers_found": 0,
-        "duplicates": 4,
-        "irrelevant_filtered": 6,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T20:08:49.204001",
         "papers_found": 0,
@@ -2897,6 +2888,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-07T10:38:48.172936",
+        "papers_found": 4,
+        "duplicates": 1,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring",
+            "summary": "Mental-health monitoring uses sensor behavioral data to infer users' mental-health states and support timely intervention. As these data arrive continuously and their links to mental-health states may change, online learning is better suited to timely personalization than conventional fixed offline ",
+            "published": "2026-12-04",
+            "url": "http://arxiv.org/abs/2612.07357v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Interpretable Exercise Recommendation through Stochastic Control",
+            "summary": "We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing",
+            "published": "2026-12-04",
+            "url": "http://arxiv.org/abs/2612.07250v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift",
+            "summary": "Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A frozen detector may mistake benign changes for defects or miss local faults, and additional observat",
+            "published": "2026-12-04",
+            "url": "http://arxiv.org/abs/2612.07216v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -2911,7 +2933,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-04T06:28:30.986723"
+    "last_watered": "2026-12-07T10:38:48.172933"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
