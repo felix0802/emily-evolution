@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 956,
+  "_rotation_idx": 957,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -7527,40 +7527,9 @@
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
-    "total_papers_found": 154,
-    "watering_count": 92,
+    "total_papers_found": 157,
+    "watering_count": 93,
     "history": [
-      {
-        "timestamp": "2026-08-21T20:11:33.928311",
-        "papers_found": 3,
-        "duplicates": 4,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Learning how to Forget: Fine-tuning for Long-Context Sparse Attention",
-            "summary": "A lot of prior work addressed key-value (KV) cache selection and compression by sparse attention to enable long-context inference for transformer language models without excessive hardware budgets. We provide a new method for fine-tuning models with sparse attention. It works for any KV cache policy",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19920v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents",
-            "summary": "Agentic language models repeatedly encode tool and skill schemas that recur across requests in different combinations and orders, preventing standard prefix caching from reusing their key--value (KV) states. We introduce \\textbf{ReCache}, a framework for independently caching resource representation",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19662v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "From Retrieved Context to Runtime Control: Adaptive Compression for Edge-based RAG",
-            "summary": "Retrieval-augmented generation (RAG) improves language-model responses by grounding generation in external passages, which comes with overhead: retrieved context lengthens the prompt, increasing prefill work, KV-cache footprint, memory traffic, latency, and energy. Context compression offers a natur",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.19535v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-22T16:09:22.933842",
         "papers_found": 0,
@@ -8527,6 +8496,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-07T01:34:28.628698",
+        "papers_found": 3,
+        "duplicates": 4,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+            "summary": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps the",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.06227v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+            "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the tea",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05210v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+            "summary": "Modern AI increasingly relies on language model agents that solve tasks by iteratively generating and editing code. Repeatedly producing long code blocks makes token-by-token decoding a major latency bottleneck. Speculative decoding accelerates generation while preserving model outputs by combining ",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.05048v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -8538,7 +8538,7 @@
       "flash attention",
       "speculative decoding"
     ],
-    "last_watered": "2026-11-28T05:13:32.545523"
+    "last_watered": "2026-12-07T01:34:28.628692"
   },
   "gnn": {
     "name": "Graph Neural Networks",
