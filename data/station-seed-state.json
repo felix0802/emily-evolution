@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 958,
+  "_rotation_idx": 959,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 125,
@@ -2937,18 +2937,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 88,
-    "watering_count": 98,
+    "total_papers_found": 90,
+    "watering_count": 99,
     "history": [
-      {
-        "timestamp": "2026-08-23T02:52:42.834821",
-        "papers_found": 0,
-        "duplicates": 9,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T22:09:07.191255",
         "papers_found": 0,
@@ -3773,6 +3764,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-08T00:53:44.030969",
+        "papers_found": 2,
+        "duplicates": 8,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 2.0,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+            "summary": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimenta",
+            "published": "2026-12-04",
+            "url": "http://arxiv.org/abs/2612.06896v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions",
+            "summary": "Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it ",
+            "published": "2026-12-03",
+            "url": "http://arxiv.org/abs/2612.06446v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3781,7 +3796,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-04T16:29:51.311606"
+    "last_watered": "2026-12-08T00:53:44.030963"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

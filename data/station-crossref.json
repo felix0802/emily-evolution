@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T10:38:52.483981",
+  "timestamp": "2026-12-08T00:53:49.172396",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "optimized"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-07T10:38:52.483873"
+      "discovered_at": "2026-12-08T00:53:49.172272"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,23 +32,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-07T10:38:52.483951"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "learning",
-        "networks",
-        "neural",
-        "stochastic",
-        "time",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-07T10:38:52.483888"
+      "discovered_at": "2026-12-08T00:53:49.172357"
     },
     {
       "seed_a": "Liquid Networks",
@@ -64,7 +48,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-07T10:38:52.483893"
+      "discovered_at": "2026-12-08T00:53:49.172297"
     },
     {
       "seed_a": "Liquid Networks",
@@ -80,37 +64,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-07T10:38:52.483903"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "learning",
-        "modeling",
-        "networks",
-        "recall",
-        "weight",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-07T10:38:52.483930"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "fusion",
-        "level",
-        "networks",
-        "neural",
-        "using",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-07T10:38:52.483940"
+      "discovered_at": "2026-12-08T00:53:49.172309"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -125,7 +79,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-07T10:38:52.483943"
+      "discovered_at": "2026-12-08T00:53:49.172347"
     },
     {
       "seed_a": "Liquid Networks",
@@ -139,7 +93,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-07T10:38:52.483891"
+      "discovered_at": "2026-12-08T00:53:49.172293"
     },
     {
       "seed_a": "Liquid Networks",
@@ -153,7 +107,49 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-07T10:38:52.483896"
+      "discovered_at": "2026-12-08T00:53:49.172300"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "language",
+        "modeling",
+        "networks",
+        "recall",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-08T00:53:49.172331"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "fusion",
+        "networks",
+        "neural",
+        "using",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-08T00:53:49.172344"
+    },
+    {
+      "seed_a": "Mixture of Experts",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "language",
+        "looped",
+        "models",
+        "under"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-08T00:53:49.172383"
     }
   ],
   "total_seeds": 10

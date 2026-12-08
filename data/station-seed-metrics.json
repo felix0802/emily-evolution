@@ -1,16 +1,15 @@
 {
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_new_papers": 88,
-    "total_watering": 87,
+    "total_new_papers": 90,
+    "total_watering": 88,
     "all_keywords_matched": [
-      "snn",
-      "spiking",
       "neuromorphic",
-      "spike-timing"
+      "snn",
+      "spike-timing",
+      "spiking"
     ],
     "avg_relevance_trend": [
-      1.0,
       1.25,
       0.0,
       1.75,
@@ -29,9 +28,10 @@
       0.0,
       1.75,
       0.0,
+      2.0,
       2.0
     ],
-    "high_relevance_total": 64,
+    "high_relevance_total": 66,
     "best_papers": [
       {
         "title": "Unified Complex-valued Neural Network: A Magnitude-Phase Computational Model for Event-Driven Neurom",
@@ -84,7 +84,7 @@
         "published": "2026-09-29"
       }
     ],
-    "last_updated": "2026-12-04T16:29:51.311167"
+    "last_updated": "2026-12-08T00:53:44.030429"
   },
   "few-shot": {
     "name": "Few-Shot Learning",
