@@ -89881,7 +89881,359 @@
         "wikitext"
       ],
       "first_seen_round": 590
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11691v1",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "arxiv_id": "2612.11691",
+      "tokens": [
+        "entrenches",
+        "imitation",
+        "imports",
+        "mistakes",
+        "selection",
+        "student",
+        "teacher"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11626v1",
+      "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+      "arxiv_id": "2612.11626",
+      "tokens": [
+        "against",
+        "auditing",
+        "deletion",
+        "evidence",
+        "offline",
+        "retained",
+        "retraining",
+        "suppression",
+        "unlearning",
+        "value"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11346v1",
+      "title": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding",
+      "arxiv_id": "2612.11346",
+      "tokens": [
+        "causal",
+        "cd1",
+        "contiguous",
+        "decoding",
+        "diffusion",
+        "exact",
+        "language",
+        "likelihood",
+        "optimization",
+        "parallel",
+        "policy",
+        "reinforcing"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11322v1",
+      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+      "arxiv_id": "2612.11322",
+      "tokens": [
+        "distillation",
+        "manifold",
+        "policy",
+        "reachable",
+        "statistical",
+        "teachers",
+        "view"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11204v1",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "arxiv_id": "2612.11204",
+      "tokens": [
+        "closed",
+        "drive",
+        "drive",
+        "experts",
+        "learn",
+        "learn",
+        "loop",
+        "policy",
+        "querying",
+        "world"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11153v1",
+      "title": "LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction",
+      "arxiv_id": "2612.11153",
+      "tokens": [
+        "any",
+        "customer",
+        "generative",
+        "gpt",
+        "horizon",
+        "lifetime",
+        "ltv",
+        "prediction",
+        "value"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11687v1",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "arxiv_id": "2612.11687",
+      "tokens": [
+        "coding",
+        "evidence",
+        "graphs",
+        "grounded",
+        "guideline",
+        "mednav",
+        "navigating",
+        "procedure",
+        "surgical"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11470v1",
+      "title": "One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box Model Equality Testing",
+      "arxiv_id": "2612.11470",
+      "tokens": [
+        "black",
+        "box",
+        "character",
+        "cost",
+        "equality",
+        "frustratingly",
+        "simple",
+        "testing",
+        "time"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11435v1",
+      "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+      "arxiv_id": "2612.11435",
+      "tokens": [
+        "depth",
+        "dynamics",
+        "latent",
+        "llms",
+        "multimodal",
+        "post",
+        "recursion",
+        "reveals",
+        "training"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11364v1",
+      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
+      "arxiv_id": "2612.11364",
+      "tokens": [
+        "agent",
+        "assisted",
+        "callboard",
+        "deadline",
+        "planning",
+        "publication",
+        "recommendation",
+        "tracking",
+        "venue"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11256v1",
+      "title": "Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions",
+      "arxiv_id": "2612.11256",
+      "tokens": [
+        "essay",
+        "feedback",
+        "generating",
+        "high",
+        "impact",
+        "less",
+        "llm",
+        "ranked",
+        "revisions"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11095v1",
+      "title": "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators",
+      "arxiv_id": "2612.11095",
+      "tokens": [
+        "benchmarking",
+        "estimators",
+        "evaluated",
+        "exactllm",
+        "exhaustively",
+        "games",
+        "interaction",
+        "language",
+        "shapley",
+        "value"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11542v1",
+      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+      "arxiv_id": "2612.11542",
+      "tokens": [
+        "confound",
+        "difficulty",
+        "diffusion",
+        "noise",
+        "reducing",
+        "relative",
+        "sample"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11251v1",
+      "title": "Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers",
+      "arxiv_id": "2612.11251",
+      "tokens": [
+        "adapter",
+        "cross",
+        "diffusion",
+        "finetuning",
+        "image",
+        "linear",
+        "modules",
+        "text",
+        "token",
+        "transformers"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11087v1",
+      "title": "Generative Modeling via Nonparametric Kernel Score Matching",
+      "arxiv_id": "2612.11087",
+      "tokens": [
+        "generative",
+        "kernel",
+        "matching",
+        "modeling",
+        "nonparametric",
+        "score"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11071v1",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "arxiv_id": "2612.11071",
+      "tokens": [
+        "1080p",
+        "agentic",
+        "director",
+        "film",
+        "interaction",
+        "llm",
+        "lynnreal",
+        "multimodal",
+        "omni",
+        "production",
+        "scaling",
+        "video",
+        "world"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.10992v1",
+      "title": "PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion",
+      "arxiv_id": "2612.10992",
+      "tokens": [
+        "alignment",
+        "autoregressive",
+        "closed",
+        "diffusion",
+        "loop",
+        "motion",
+        "physical",
+        "phystune"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.10977v1",
+      "title": "Hands-on Policy Distillation for Diffusion",
+      "arxiv_id": "2612.10977",
+      "tokens": [
+        "diffusion",
+        "distillation",
+        "hands",
+        "policy"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.10718v1",
+      "title": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
+      "arxiv_id": "2612.10718",
+      "tokens": [
+        "attention",
+        "comparison",
+        "context",
+        "hybrid",
+        "hyprot",
+        "language",
+        "long",
+        "matched",
+        "protein",
+        "ssm",
+        "transformers"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.10062v1",
+      "title": "Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection",
+      "arxiv_id": "2612.10062",
+      "tokens": [
+        "case",
+        "center",
+        "classifiers",
+        "depression",
+        "detection",
+        "eeg",
+        "explainability",
+        "information",
+        "mamba",
+        "predictive",
+        "pruning"
+      ],
+      "first_seen_round": 591
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.07622v1",
+      "title": "Flow Equivariant State Space Model",
+      "arxiv_id": "2612.07622",
+      "tokens": [
+        "equivariant",
+        "flow",
+        "space",
+        "state"
+      ],
+      "first_seen_round": 591
     }
   ],
-  "total_unique": 5645
+  "total_unique": 5666
 }

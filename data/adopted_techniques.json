@@ -6803,6 +6803,36 @@
         ],
         "decided_at": "2026-12-07T10:38:52.464548"
       }
+    },
+    {
+      "id": "llm-教师错误追踪（mistake-tracing）",
+      "name": "教师错误追踪（mistake tracing）",
+      "adopted_at": "2026-12-08T12:30:04.845406",
+      "decision": {
+        "tech_id": "llm-教师错误追踪（mistake-tracing）",
+        "tech_name": "教师错误追踪（mistake tracing）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-08T12:30:04.841528"
+      }
+    },
+    {
+      "id": "llm-离线-rl-遗忘审计（retained-data-retra",
+      "name": "离线 RL 遗忘审计（retained-data retraining 基准）",
+      "adopted_at": "2026-12-08T12:30:04.845456",
+      "decision": {
+        "tech_id": "llm-离线-rl-遗忘审计（retained-data-retra",
+        "tech_name": "离线 RL 遗忘审计（retained-data retraining 基准）",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-08T12:30:04.841817"
+      }
     }
   ],
   "history": [
@@ -9523,6 +9553,18 @@
       "tech_id": "llm-on-policy-self-improvement",
       "tech_name": "On-Policy Self-Improvement",
       "timestamp": "2026-12-07T10:38:52.466303"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-教师错误追踪（mistake-tracing）",
+      "tech_name": "教师错误追踪（mistake tracing）",
+      "timestamp": "2026-12-08T12:30:04.845411"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-离线-rl-遗忘审计（retained-data-retra",
+      "tech_name": "离线 RL 遗忘审计（retained-data retraining 基准）",
+      "timestamp": "2026-12-08T12:30:04.845458"
     }
   ]
 }

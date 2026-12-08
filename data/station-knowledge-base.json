@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-04T03:36:43.277255",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "graph",
-        "cache",
-        "looped",
-        "layer",
-        "depth",
-        "edge",
-        "llm",
-        "speculative",
-        "decoding",
-        "loop"
-      ],
-      "arxiv_strategies": [
-        "搜索: kv cache LLM",
-        "搜索: graph neural network recent",
-        "搜索: speculative decoding"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 21,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Graph Neural Networks",
-        "papers_found": 7
-      }
-    },
-    {
       "timestamp": "2026-11-04T11:40:29.532543",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Spiking Neural Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-12-08T12:30:08.037310",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "diffusion",
+        "teacher",
+        "student",
+        "value",
+        "closed",
+        "loop",
+        "generative",
+        "mistakes",
+        "answers",
+        "correct"
+      ],
+      "arxiv_strategies": [
+        "搜索: reinforcement learning",
+        "搜索: large language model",
+        "搜索: diffusion model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "text-generation",
+        "image-text-to-text",
+        "automatic-speech-recognition",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 17,
+        "adopted": 2,
+        "decisions": 2
+      },
+      "seed_watering": {
+        "seed_name": "Mamba (SSM)",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-08T00:53:49.157228",
+  "last_updated": "2026-12-08T12:30:08.037335",
   "evolution_summary": {
-    "total_adopted": 453,
+    "total_adopted": 455,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5147,13 +5147,15 @@
       "Structural Phase Transition in Neural Networks",
       "时间序列tokenization",
       "因果基础模型",
-      "On-Policy Self-Improvement"
+      "On-Policy Self-Improvement",
+      "教师错误追踪（mistake tracing）",
+      "离线 RL 遗忘审计（retained-data retraining 基准）"
     ],
     "seeds": {
       "mamba": {
         "name": "Mamba (SSM)",
-        "watering": 100,
-        "papers": 125
+        "watering": 101,
+        "papers": 128
       },
       "liquid-networks": {
         "name": "Liquid Networks",
@@ -5231,15 +5233,15 @@
       },
       "mamba": {
         "name": "Mamba (SSM)",
-        "new_papers": 120,
+        "new_papers": 123,
         "keywords_matched": [
-          "selective scan",
-          "mamba",
           "state space",
-          "ssm"
+          "selective scan",
+          "ssm",
+          "mamba"
         ],
-        "high_relevance_total": 48,
-        "avg_relevance_latest": 1.17,
+        "high_relevance_total": 50,
+        "avg_relevance_latest": 1.67,
         "best_papers_count": 6
       },
       "liquid-networks": {
@@ -5348,6 +5350,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-08T00:53:49.160753"
+    "last_evolution": "2026-12-08T12:30:08.042338"
   }
 }

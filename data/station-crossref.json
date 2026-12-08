@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:53:49.172396",
+  "timestamp": "2026-12-08T12:30:08.058278",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -9,13 +9,34 @@
         "state space"
       ],
       "shared_paper_concepts": [
+        "attention",
+        "context",
         "diffusion",
+        "language",
         "learning",
+        "long",
         "mamba",
         "optimized"
       ],
-      "strength": 8,
-      "discovered_at": "2026-12-08T00:53:49.172272"
+      "strength": 15,
+      "discovered_at": "2026-12-08T12:30:08.058091"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "diffusion",
+        "experts",
+        "flow",
+        "graph",
+        "information",
+        "language",
+        "matched"
+      ],
+      "strength": 11,
+      "discovered_at": "2026-12-08T12:30:08.058104"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,7 +53,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-08T00:53:49.172357"
+      "discovered_at": "2026-12-08T12:30:08.058206"
     },
     {
       "seed_a": "Liquid Networks",
@@ -48,7 +69,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-08T00:53:49.172297"
+      "discovered_at": "2026-12-08T12:30:08.058129"
     },
     {
       "seed_a": "Liquid Networks",
@@ -64,7 +85,22 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-08T00:53:49.172309"
+      "discovered_at": "2026-12-08T12:30:08.058145"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Liquid Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "adaptive",
+        "based",
+        "flow",
+        "forecasting",
+        "learning",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-08T12:30:08.058072"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -79,7 +115,35 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-08T00:53:49.172347"
+      "discovered_at": "2026-12-08T12:30:08.058193"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "context",
+        "language",
+        "long",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-08T12:30:08.058109"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "architecture",
+        "diffusion",
+        "graph",
+        "surface",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-08T12:30:08.058113"
     },
     {
       "seed_a": "Liquid Networks",
@@ -93,63 +157,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-08T00:53:49.172293"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "calibrated",
-        "control",
-        "free",
-        "learning",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-08T00:53:49.172300"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "language",
-        "modeling",
-        "networks",
-        "recall",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-08T00:53:49.172331"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "fusion",
-        "networks",
-        "neural",
-        "using",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-08T00:53:49.172344"
-    },
-    {
-      "seed_a": "Mixture of Experts",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "language",
-        "looped",
-        "models",
-        "under"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-08T00:53:49.172383"
+      "discovered_at": "2026-12-08T12:30:08.058125"
     }
   ],
   "total_seeds": 10
