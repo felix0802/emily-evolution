@@ -6833,6 +6833,21 @@
         ],
         "decided_at": "2026-12-08T12:30:04.841817"
       }
+    },
+    {
+      "id": "llm-递归自我改进-(rsi)",
+      "name": "递归自我改进 (RSI)",
+      "adopted_at": "2026-12-09T00:24:39.916875",
+      "decision": {
+        "tech_id": "llm-递归自我改进-(rsi)",
+        "tech_name": "递归自我改进 (RSI)",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-09T00:24:39.914748"
+      }
     }
   ],
   "history": [
@@ -9565,6 +9580,12 @@
       "tech_id": "llm-离线-rl-遗忘审计（retained-data-retra",
       "tech_name": "离线 RL 遗忘审计（retained-data retraining 基准）",
       "timestamp": "2026-12-08T12:30:04.845458"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-递归自我改进-(rsi)",
+      "tech_name": "递归自我改进 (RSI)",
+      "timestamp": "2026-12-09T00:24:39.916878"
     }
   ]
 }
