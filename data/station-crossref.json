@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T00:24:39.934565",
+  "timestamp": "2026-12-09T13:50:39.160975",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "mamba"
       ],
       "strength": 16,
-      "discovered_at": "2026-12-09T00:24:39.934465"
+      "discovered_at": "2026-12-09T13:50:39.160844"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -36,7 +36,7 @@
         "matched"
       ],
       "strength": 11,
-      "discovered_at": "2026-12-09T00:24:39.934473"
+      "discovered_at": "2026-12-09T13:50:39.160855"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -53,39 +53,7 @@
         "serving"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-09T00:24:39.934535"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "adaptive",
-        "free",
-        "gradient",
-        "learning",
-        "networks",
-        "policy",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-09T00:24:39.934489"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "analysis",
-        "data",
-        "generation",
-        "networks",
-        "neural",
-        "prediction",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-09T00:24:39.934499"
+      "discovered_at": "2026-12-09T13:50:39.160936"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -94,20 +62,38 @@
       "shared_paper_concepts": [
         "adaptive",
         "based",
+        "diffusion",
         "flow",
         "forecasting",
         "learning",
+        "model",
         "with"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-09T00:24:39.934453"
+      "strength": 8,
+      "discovered_at": "2026-12-09T13:50:39.160828"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "analysis",
+        "diffusion",
+        "does",
+        "generation",
+        "networks",
+        "prediction",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-09T13:50:39.160889"
     },
     {
       "seed_a": "Liquid Networks",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "data",
+        "diffusion",
         "generation",
         "learning",
         "networks",
@@ -115,7 +101,37 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-09T00:24:39.934486"
+      "discovered_at": "2026-12-09T13:50:39.160872"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "adaptive",
+        "gradient",
+        "learning",
+        "networks",
+        "policy",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-09T13:50:39.160875"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "continuous",
+        "diffusion",
+        "does",
+        "flow",
+        "foundation",
+        "models"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-09T13:50:39.160882"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -129,7 +145,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-09T00:24:39.934476"
+      "discovered_at": "2026-12-09T13:50:39.160858"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -143,21 +159,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-09T00:24:39.934479"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "calibrated",
-        "control",
-        "free",
-        "learning",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-09T00:24:39.934492"
+      "discovered_at": "2026-12-09T13:50:39.160862"
     }
   ],
   "total_seeds": 10

@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 961,
+  "_rotation_idx": 962,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 128,
@@ -926,18 +926,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 157,
-    "watering_count": 100,
+    "total_papers_found": 166,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-23T18:11:35.888959",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T14:30:21.422462",
         "papers_found": 2,
@@ -1878,6 +1869,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-09T13:50:35.773558",
+        "papers_found": 9,
+        "duplicates": 1,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 1.44,
+        "high_relevance": 4,
+        "papers": [
+          {
+            "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+            "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer ",
+            "published": "2026-12-08",
+            "url": "http://arxiv.org/abs/2612.13660v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+            "summary": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-I",
+            "published": "2026-12-08",
+            "url": "http://arxiv.org/abs/2612.13610v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Time reversal of Volterra generative diffusion models",
+            "summary": "We develop a new time reversal theory for generative diffusion models driven by Gaussian Volterra noising processes, including fractional Brownian motion of arbitrary Hurst index. In contrast to prior work, our time reversal is exact and is in closed form. We show that any (unconditional) Volterra d",
+            "published": "2026-12-08",
+            "url": "http://arxiv.org/abs/2612.12799v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1887,7 +1909,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-06T09:34:48.610370"
+    "last_watered": "2026-12-09T13:50:35.773553"
   },
   "htm": {
     "name": "HTM",
