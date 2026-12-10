@@ -88,17 +88,16 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_new_papers": 56,
-    "total_watering": 88,
+    "total_new_papers": 60,
+    "total_watering": 89,
     "all_keywords_matched": [
       "meta-learning",
+      "maml",
       "in-context",
       "prototypical",
-      "maml",
       "few-shot"
     ],
     "avg_relevance_trend": [
-      1.0,
       1.0,
       0.0,
       0.0,
@@ -117,11 +116,12 @@
       0.0,
       1.33,
       0.0,
+      1.0,
       1.0
     ],
     "high_relevance_total": 10,
     "best_papers": [],
-    "last_updated": "2026-12-05T18:29:48.005560"
+    "last_updated": "2026-12-10T04:45:38.968769"
   },
   "mamba": {
     "name": "Mamba (SSM)",

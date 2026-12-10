@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-05T00:35:02.073012",
-      "arxiv_papers_count": 21,
-      "arxiv_top_keywords": [
-        "learning",
-        "video",
-        "label",
-        "language",
-        "data",
-        "action",
-        "latent",
-        "universal",
-        "dreamx",
-        "reference"
-      ],
-      "arxiv_strategies": [
-        "cs.CV 最新",
-        "cs.AI+cs.LG 混合",
-        "cs.CL+cs.CV 混合"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 17,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "HTM",
-        "papers_found": 2
-      }
-    },
-    {
       "timestamp": "2026-11-05T08:39:49.719111",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Liquid Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-12-10T04:45:46.867075",
+      "arxiv_papers_count": 17,
+      "arxiv_top_keywords": [
+        "time",
+        "experts",
+        "detection",
+        "expert",
+        "sensor",
+        "learning",
+        "latent",
+        "multivariate",
+        "series",
+        "anomaly"
+      ],
+      "arxiv_strategies": [
+        "搜索: time series forecasting",
+        "搜索: anomaly detection",
+        "搜索: mixture of experts"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "text-generation",
+        "image-text-to-text",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 11,
+        "adopted": 2,
+        "decisions": 2
+      },
+      "seed_watering": {
+        "seed_name": "Few-Shot Learning",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-09T13:50:39.145543",
+  "last_updated": "2026-12-10T04:45:46.867099",
   "evolution_summary": {
-    "total_adopted": 456,
+    "total_adopted": 458,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5150,7 +5150,9 @@
       "On-Policy Self-Improvement",
       "教师错误追踪（mistake tracing）",
       "离线 RL 遗忘审计（retained-data retraining 基准）",
-      "递归自我改进 (RSI)"
+      "递归自我改进 (RSI)",
+      "对比学习中的假阴性挖掘",
+      "时间序列基础模型用于非平稳老虎机"
     ],
     "seeds": {
       "mamba": {
@@ -5180,8 +5182,8 @@
       },
       "few-shot": {
         "name": "Few-Shot Learning",
-        "watering": 98,
-        "papers": 61
+        "watering": 99,
+        "papers": 65
       },
       "continual-learning": {
         "name": "Continual Learning",
@@ -5220,12 +5222,12 @@
       },
       "few-shot": {
         "name": "Few-Shot Learning",
-        "new_papers": 56,
+        "new_papers": 60,
         "keywords_matched": [
           "meta-learning",
+          "maml",
           "in-context",
           "prototypical",
-          "maml",
           "few-shot"
         ],
         "high_relevance_total": 10,
@@ -5351,6 +5353,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-09T13:50:39.149289"
+    "last_evolution": "2026-12-10T04:45:46.872253"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 962,
+  "_rotation_idx": 963,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 128,
@@ -4853,18 +4853,9 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_papers_found": 61,
-    "watering_count": 98,
+    "total_papers_found": 65,
+    "watering_count": 99,
     "history": [
-      {
-        "timestamp": "2026-08-23T06:19:32.003800",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T02:53:43.901800",
         "papers_found": 0,
@@ -5548,6 +5539,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-10T04:45:38.969511",
+        "papers_found": 4,
+        "duplicates": 3,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization",
+            "summary": "In-context learning plays a central role in transformer-based large language models, yet its theoretical understanding remains limited. In this work, we study multiclass in-context classification under more realistic settings, including anisotropic class centers and label imbalance, by introducing a",
+            "published": "2026-12-07",
+            "url": "http://arxiv.org/abs/2612.12209v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+            "summary": "Molecular property prediction (MPP) is fundamental to drug discovery but is often constrained by sparse and imbalanced data. Current approaches usually rely on large-scale pretraining, domain-specific models, or large language models, whereas learning effective optimization strategies directly from ",
+            "published": "2026-12-07",
+            "url": "http://arxiv.org/abs/2612.10898v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Automating Meta-Learning by Learning to Map Task Distributions to Initial Weights",
+            "summary": "Meta-learning recovers the Bayes-optimal learner for a particular distribution over tasks. However, meta-learning is slow and requires retraining from scratch if we modify that distribution. We present an approach that directly learns a mapping from a task distribution to the Bayes-optimal parameter",
+            "published": "2026-12-05",
+            "url": "http://arxiv.org/abs/2612.09003v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5557,7 +5579,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-05T18:29:48.006207"
+    "last_watered": "2026-12-10T04:45:38.969504"
   },
   "continual-learning": {
     "name": "Continual Learning",
