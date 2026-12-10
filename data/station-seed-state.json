@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 963,
+  "_rotation_idx": 964,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 128,
@@ -1913,18 +1913,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 184,
-    "watering_count": 100,
+    "total_papers_found": 185,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-23T20:08:49.204001",
-        "papers_found": 0,
-        "duplicates": 4,
-        "irrelevant_filtered": 6,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T16:22:52.848038",
         "papers_found": 0,
@@ -2963,6 +2954,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-10T21:31:48.317977",
+        "papers_found": 1,
+        "duplicates": 1,
+        "irrelevant_filtered": 8,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+            "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret} with logarithmic loss for a \\",
+            "published": "2026-12-08",
+            "url": "http://arxiv.org/abs/2612.12938v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -2977,7 +2985,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-07T10:38:48.172933"
+    "last_watered": "2026-12-10T21:31:48.317970"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",

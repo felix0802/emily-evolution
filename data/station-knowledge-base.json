@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-05T08:39:49.719111",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "diffusion",
-        "reinforcement",
-        "learning",
-        "llms",
-        "step",
-        "latent",
-        "generalist",
-        "robot",
-        "improvement",
-        "agent"
-      ],
-      "arxiv_strategies": [
-        "搜索: reinforcement learning",
-        "搜索: large language model",
-        "搜索: diffusion model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction",
-        "automatic-speech-recognition"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 15,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "Spiking Neural Networks",
-        "papers_found": 10
-      }
-    },
-    {
       "timestamp": "2026-11-05T17:43:51.345124",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Few-Shot Learning",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:31:51.672906",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "graph",
+        "cache",
+        "speculative",
+        "mixture",
+        "evidence",
+        "prompt",
+        "message",
+        "passing",
+        "decoding",
+        "draft"
+      ],
+      "arxiv_strategies": [
+        "搜索: kv cache LLM",
+        "搜索: graph neural network recent",
+        "搜索: speculative decoding"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "feature-extraction",
+        "text-generation",
+        "image-text-to-text",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 15,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "HTM",
+        "papers_found": 2
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-10T04:45:46.867099",
+  "last_updated": "2026-12-10T21:31:51.672933",
   "evolution_summary": {
     "total_adopted": 458,
     "adopted_list": [
@@ -5167,8 +5167,8 @@
       },
       "htm": {
         "name": "HTM",
-        "watering": 100,
-        "papers": 184
+        "watering": 101,
+        "papers": 185
       },
       "spiking-nn": {
         "name": "Spiking Neural Networks",
@@ -5263,15 +5263,15 @@
       },
       "htm": {
         "name": "HTM",
-        "new_papers": 179,
+        "new_papers": 180,
         "keywords_matched": [
+          "sparse distributed",
           "cortical",
-          "anomaly detection",
-          "hierarchical temporal",
           "sequence memory",
           "predictive coding",
-          "sparse distributed",
-          "online learning"
+          "online learning",
+          "hierarchical temporal",
+          "anomaly detection"
         ],
         "high_relevance_total": 3,
         "avg_relevance_latest": 1.0,
@@ -5353,6 +5353,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-10T04:45:46.872253"
+    "last_evolution": "2026-12-10T21:31:51.676473"
   }
 }
