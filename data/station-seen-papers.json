@@ -91463,7 +91463,198 @@
         "weights"
       ],
       "first_seen_round": 595
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.08519v1",
+      "title": "KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains",
+      "arxiv_id": "2612.08519",
+      "tokens": [
+        "domains",
+        "elliptic",
+        "fixed",
+        "green",
+        "kaleidoscopic",
+        "kgnet",
+        "problems"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.16905v1",
+      "title": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+      "arxiv_id": "2612.16905",
+      "tokens": [
+        "alignment",
+        "cross",
+        "distillation",
+        "maximization",
+        "sequence",
+        "tokenizer"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.14931v1",
+      "title": "Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning",
+      "arxiv_id": "2612.14931",
+      "tokens": [
+        "continual",
+        "distillation",
+        "free",
+        "input",
+        "knowledge",
+        "lock",
+        "position",
+        "rest",
+        "soften",
+        "split",
+        "start"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.11281v1",
+      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+      "arxiv_id": "2612.11281",
+      "tokens": [
+        "aware",
+        "bilstm",
+        "classifiers",
+        "cpu",
+        "deployment",
+        "distillation",
+        "embedding",
+        "pruning",
+        "quantization",
+        "sentiment",
+        "weights"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.09163v1",
+      "title": "Auditing Privacy Leakage in Tabular Foundation Model Embeddings",
+      "arxiv_id": "2612.09163",
+      "tokens": [
+        "auditing",
+        "embeddings",
+        "foundation",
+        "leakage",
+        "privacy",
+        "tabular"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.16361v1",
+      "title": "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion",
+      "arxiv_id": "2612.16361",
+      "tokens": [
+        "context",
+        "conversion",
+        "differentiation",
+        "driven",
+        "fits",
+        "fully",
+        "llm",
+        "neuronal",
+        "shaped",
+        "size",
+        "spike"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.15178v1",
+      "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+      "arxiv_id": "2612.15178",
+      "tokens": [
+        "accurate",
+        "hardware",
+        "processing",
+        "recurrent",
+        "sharp",
+        "sparse"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.14934v1",
+      "title": "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware",
+      "arxiv_id": "2612.14934",
+      "tokens": [
+        "aware",
+        "composable",
+        "enabling",
+        "hardware",
+        "mixed",
+        "neuromorphic",
+        "signal",
+        "substrate",
+        "training"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13175v1",
+      "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+      "arxiv_id": "2612.13175",
+      "tokens": [
+        "adaptation",
+        "control",
+        "feedback",
+        "neural",
+        "offline",
+        "optimizer",
+        "pretraining",
+        "situ",
+        "spiking"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.09558v1",
+      "title": "SpikeWAM: Spike-Based World Action Model",
+      "arxiv_id": "2612.09558",
+      "tokens": [
+        "action",
+        "spike",
+        "spikewam",
+        "world"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.08880v1",
+      "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+      "arxiv_id": "2612.08880",
+      "tokens": [
+        "brain",
+        "compartment",
+        "fusion",
+        "inspired",
+        "multi",
+        "multimodal",
+        "sentiment",
+        "smcf",
+        "spiking"
+      ],
+      "first_seen_round": 596
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.08151v1",
+      "title": "Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks",
+      "arxiv_id": "2612.08151",
+      "tokens": [
+        "federated",
+        "neural",
+        "open",
+        "source",
+        "spike",
+        "spiking"
+      ],
+      "first_seen_round": 596
     }
   ],
-  "total_unique": 5741
+  "total_unique": 5753
 }

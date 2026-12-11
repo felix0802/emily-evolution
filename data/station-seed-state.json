@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 964,
+  "_rotation_idx": 965,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 128,
@@ -2989,18 +2989,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 90,
-    "watering_count": 99,
+    "total_papers_found": 97,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-23T22:09:07.191255",
-        "papers_found": 0,
-        "duplicates": 9,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T18:21:32.420818",
         "papers_found": 1,
@@ -3840,6 +3831,37 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-11T11:13:27.758618",
+        "papers_found": 7,
+        "duplicates": 3,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 2.14,
+        "high_relevance": 6,
+        "papers": [
+          {
+            "title": "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion",
+            "summary": "Converting pretrained large language models (LLMs) into spiking neural networks (SNNs) offers a path toward event-driven inference. Existing fully spike-driven conversion methods, however, typically share an interval partition and temporal code across instances of a nonlinear primitive. We call this",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16361v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+            "summary": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Den",
+            "published": "2026-12-09",
+            "url": "http://arxiv.org/abs/2612.15178v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware",
+            "summary": "Training spiking neural networks with machine-learning- inspired gradient methods on mixed-signal neuromorphic hardware is challenging: physical substrates are \"non-differentiable\", only partially observable, and exhibit stochasticity, finite dynamic ranges, and deviations from idealized mathematica",
+            "published": "2026-12-09",
+            "url": "http://arxiv.org/abs/2612.14934v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3848,7 +3870,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-08T00:53:44.030963"
+    "last_watered": "2026-12-11T11:13:27.758612"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

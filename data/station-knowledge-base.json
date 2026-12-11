@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-05T17:43:51.345124",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "multi",
-        "agent",
-        "learning",
-        "self",
-        "supervised",
-        "neural",
-        "search",
-        "histories",
-        "role",
-        "long"
-      ],
-      "arxiv_strategies": [
-        "搜索: neural architecture",
-        "搜索: self-supervised learning",
-        "搜索: multi-agent system"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction",
-        "automatic-speech-recognition"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 11,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Non-Transformer Arch",
-        "papers_found": 7
-      }
-    },
-    {
       "timestamp": "2026-11-05T22:58:37.859069",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "HTM",
         "papers_found": 2
       }
+    },
+    {
+      "timestamp": "2026-12-11T11:13:32.616522",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "distillation",
+        "fixed",
+        "attention",
+        "cache",
+        "time",
+        "compression",
+        "symmetry",
+        "equivariant",
+        "knowledge",
+        "domain"
+      ],
+      "arxiv_strategies": [
+        "搜索: multi-query attention",
+        "搜索: geometric deep learning",
+        "搜索: knowledge distillation"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "feature-extraction",
+        "text-generation",
+        "image-text-to-text",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 21,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Spiking Neural Networks",
+        "papers_found": 10
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-10T21:31:51.672933",
+  "last_updated": "2026-12-11T11:13:32.616539",
   "evolution_summary": {
     "total_adopted": 458,
     "adopted_list": [
@@ -5172,8 +5172,8 @@
       },
       "spiking-nn": {
         "name": "Spiking Neural Networks",
-        "watering": 99,
-        "papers": 90
+        "watering": 100,
+        "papers": 97
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
@@ -5209,15 +5209,15 @@
     "seed_metrics": {
       "spiking-nn": {
         "name": "Spiking Neural Networks",
-        "new_papers": 90,
+        "new_papers": 97,
         "keywords_matched": [
-          "neuromorphic",
           "snn",
           "spike-timing",
-          "spiking"
+          "spiking",
+          "neuromorphic"
         ],
-        "high_relevance_total": 66,
-        "avg_relevance_latest": 2.0,
+        "high_relevance_total": 72,
+        "avg_relevance_latest": 2.14,
         "best_papers_count": 10
       },
       "few-shot": {
@@ -5353,6 +5353,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-10T21:31:51.676473"
+    "last_evolution": "2026-12-11T11:13:32.621020"
   }
 }

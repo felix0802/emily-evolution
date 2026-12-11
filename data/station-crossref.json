@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:31:51.688766",
+  "timestamp": "2026-12-11T11:13:32.635948",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "mamba"
       ],
       "strength": 16,
-      "discovered_at": "2026-12-10T21:31:51.688636"
+      "discovered_at": "2026-12-11T11:13:32.635771"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -36,7 +36,7 @@
         "matched"
       ],
       "strength": 11,
-      "discovered_at": "2026-12-10T21:31:51.688647"
+      "discovered_at": "2026-12-11T11:13:32.635784"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -53,7 +53,7 @@
         "serving"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-10T21:31:51.688727"
+      "discovered_at": "2026-12-11T11:13:32.635897"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -70,7 +70,24 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-10T21:31:51.688619"
+      "discovered_at": "2026-12-11T11:13:32.635750"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "context",
+        "efficient",
+        "language",
+        "modeling",
+        "networks",
+        "recurrent",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-11T11:13:32.635861"
     },
     {
       "seed_a": "Liquid Networks",
@@ -86,7 +103,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-10T21:31:51.688680"
+      "discovered_at": "2026-12-11T11:13:32.635827"
     },
     {
       "seed_a": "Liquid Networks",
@@ -101,7 +118,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-10T21:31:51.688657"
+      "discovered_at": "2026-12-11T11:13:32.635798"
     },
     {
       "seed_a": "Liquid Networks",
@@ -116,7 +133,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-10T21:31:51.688663"
+      "discovered_at": "2026-12-11T11:13:32.635807"
     },
     {
       "seed_a": "Liquid Networks",
@@ -131,7 +148,7 @@
         "models"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-10T21:31:51.688673"
+      "discovered_at": "2026-12-11T11:13:32.635819"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -145,21 +162,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-10T21:31:51.688650"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "architecture",
-        "diffusion",
-        "graph",
-        "surface",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-10T21:31:51.688653"
+      "discovered_at": "2026-12-11T11:13:32.635789"
     }
   ],
   "total_seeds": 10
