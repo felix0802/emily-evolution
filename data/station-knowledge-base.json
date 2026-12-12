@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-05T22:58:37.859069",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "graph",
-        "learning",
-        "world",
-        "data",
-        "classification",
-        "intervention",
-        "transfer",
-        "message",
-        "passing",
-        "persistence"
-      ],
-      "arxiv_strategies": [
-        "搜索: graph neural network",
-        "搜索: transfer learning",
-        "搜索: world model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction",
-        "automatic-speech-recognition"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 19,
-        "adopted": 4,
-        "decisions": 4
-      },
-      "seed_watering": {
-        "seed_name": "Few-Shot Learning",
-        "papers_found": 4
-      }
-    },
-    {
       "timestamp": "2026-11-06T03:54:25.425218",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Spiking Neural Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:39:42.478146",
+      "arxiv_papers_count": 21,
+      "arxiv_top_keywords": [
+        "video",
+        "learning",
+        "reasoning",
+        "research",
+        "physical",
+        "multi",
+        "domain",
+        "interactions",
+        "cost",
+        "multimodal"
+      ],
+      "arxiv_strategies": [
+        "cs.AI 最新",
+        "cs.LG 最新",
+        "cs.CL 最新"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "feature-extraction",
+        "text-generation",
+        "image-text-to-text",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 17,
+        "adopted": 2,
+        "decisions": 2
+      },
+      "seed_watering": {
+        "seed_name": "Mamba (SSM)",
+        "papers_found": 5
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-11T11:13:32.616539",
+  "last_updated": "2026-12-12T04:39:42.478160",
   "evolution_summary": {
-    "total_adopted": 458,
+    "total_adopted": 460,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5152,13 +5152,15 @@
       "离线 RL 遗忘审计（retained-data retraining 基准）",
       "递归自我改进 (RSI)",
       "对比学习中的假阴性挖掘",
-      "时间序列基础模型用于非平稳老虎机"
+      "时间序列基础模型用于非平稳老虎机",
+      "多图像视觉中心基准",
+      "点轨迹视频运动编辑"
     ],
     "seeds": {
       "mamba": {
         "name": "Mamba (SSM)",
-        "watering": 101,
-        "papers": 128
+        "watering": 102,
+        "papers": 133
       },
       "liquid-networks": {
         "name": "Liquid Networks",
@@ -5236,15 +5238,15 @@
       },
       "mamba": {
         "name": "Mamba (SSM)",
-        "new_papers": 123,
+        "new_papers": 128,
         "keywords_matched": [
+          "mamba",
           "state space",
-          "selective scan",
           "ssm",
-          "mamba"
+          "selective scan"
         ],
-        "high_relevance_total": 50,
-        "avg_relevance_latest": 1.67,
+        "high_relevance_total": 52,
+        "avg_relevance_latest": 1.4,
         "best_papers_count": 6
       },
       "liquid-networks": {
@@ -5353,6 +5355,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-11T11:13:32.621020"
+    "last_evolution": "2026-12-12T04:39:42.480795"
   }
 }

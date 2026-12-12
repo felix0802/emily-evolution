@@ -1,27 +1,10 @@
 {
-  "_rotation_idx": 965,
+  "_rotation_idx": 966,
   "mamba": {
     "name": "Mamba (SSM)",
-    "total_papers_found": 128,
-    "watering_count": 101,
+    "total_papers_found": 133,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-24T12:21:07.530336",
-        "papers_found": 1,
-        "duplicates": 6,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Tydra: An Efficient Hybrid Model for Tabular Data",
-            "summary": "Transformer-based tabular foundation models such as TabPFN achieve strong predictive performance but incur quadratic computational cost with context length. On the other hand, subquadratic SSM-based alternatives such as Hydra trade away accuracy for efficiency. To balance both, we introduce Tydra, a",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21199v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T08:28:20.038099",
         "papers_found": 0,
@@ -914,6 +897,37 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-12T04:39:33.807934",
+        "papers_found": 5,
+        "duplicates": 0,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.4,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+            "summary": "Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially observed, neural ODEs and state-space models can reproduce trajectories without explicitly recovering the timing laws governing tr",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16195v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+            "summary": "Brains and deep neural networks share the goal of building rich and robust visual representations but pursue it through different means. Cortical circuits route sensory signals through re-entrant feedback, refining their representations iteratively over time. Deep neural networks (DNNs), by contrast",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.15938v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
+            "summary": "Spiking neural networks and state-space models offer complementary approaches to efficient sequence processing, combining sparse event-driven computation with scalable long-range modelling without quadratic dependence on sequence length. Existing spiking state-space models focus largely on generic s",
+            "published": "2026-12-09",
+            "url": "http://arxiv.org/abs/2612.15153v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -922,7 +936,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-08T12:29:59.062823"
+    "last_watered": "2026-12-12T04:39:33.807930"
   },
   "liquid-networks": {
     "name": "Liquid Networks",

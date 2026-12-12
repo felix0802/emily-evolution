@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 547,
-      "timestamp": "2026-11-20T14:29:34.176918",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 548,
       "timestamp": "2026-11-20T22:25:01.204335",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 597,
+      "timestamp": "2026-12-12T04:39:33.818702",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1169,7 +1169,6 @@
         0.88,
         0.88,
         0.88,
-        0.88,
         0.957,
         0.957,
         0.957,
@@ -1185,6 +1184,7 @@
         1.0,
         1.0,
         1.0,
+        0.909,
         0.909,
         0.909
       ]
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 440,
+  "total_motivation_evaluations": 441,
   "current_prediction_error": 0.7
 }

@@ -6878,6 +6878,36 @@
         ],
         "decided_at": "2026-12-10T04:45:43.710342"
       }
+    },
+    {
+      "id": "llm-多图像视觉中心基准",
+      "name": "多图像视觉中心基准",
+      "adopted_at": "2026-12-12T04:39:37.972863",
+      "decision": {
+        "tech_id": "llm-多图像视觉中心基准",
+        "tech_name": "多图像视觉中心基准",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-12T04:39:37.970644"
+      }
+    },
+    {
+      "id": "llm-点轨迹视频运动编辑",
+      "name": "点轨迹视频运动编辑",
+      "adopted_at": "2026-12-12T04:39:37.972882",
+      "decision": {
+        "tech_id": "llm-点轨迹视频运动编辑",
+        "tech_name": "点轨迹视频运动编辑",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-12T04:39:37.970891"
+      }
     }
   ],
   "history": [
@@ -9628,6 +9658,18 @@
       "tech_id": "llm-时间序列基础模型用于非平稳老虎机",
       "tech_name": "时间序列基础模型用于非平稳老虎机",
       "timestamp": "2026-12-10T04:45:43.713900"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-多图像视觉中心基准",
+      "tech_name": "多图像视觉中心基准",
+      "timestamp": "2026-12-12T04:39:37.972867"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-点轨迹视频运动编辑",
+      "tech_name": "点轨迹视频运动编辑",
+      "timestamp": "2026-12-12T04:39:37.972883"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T11:13:32.635948",
+  "timestamp": "2026-12-12T04:39:42.488995",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -12,14 +12,14 @@
         "attention",
         "context",
         "diffusion",
+        "efficient",
         "hybrid",
         "language",
         "learning",
-        "long",
-        "mamba"
+        "long"
       ],
-      "strength": 16,
-      "discovered_at": "2026-12-11T11:13:32.635771"
+      "strength": 19,
+      "discovered_at": "2026-12-12T04:39:42.488886"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -35,8 +35,42 @@
         "language",
         "matched"
       ],
-      "strength": 11,
-      "discovered_at": "2026-12-11T11:13:32.635784"
+      "strength": 12,
+      "discovered_at": "2026-12-12T04:39:42.488895"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Liquid Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "adaptive",
+        "based",
+        "diffusion",
+        "flow",
+        "forecasting",
+        "learning",
+        "model",
+        "models"
+      ],
+      "strength": 10,
+      "discovered_at": "2026-12-12T04:39:42.488872"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "efficient",
+        "language",
+        "models",
+        "networks",
+        "parallel",
+        "recognition",
+        "recurrent"
+      ],
+      "strength": 10,
+      "discovered_at": "2026-12-12T04:39:42.488882"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -53,24 +87,24 @@
         "serving"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-11T11:13:32.635897"
+      "discovered_at": "2026-12-12T04:39:42.488964"
     },
     {
       "seed_a": "Mamba (SSM)",
-      "seed_b": "Liquid Networks",
+      "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "adaptive",
-        "based",
-        "diffusion",
-        "flow",
-        "forecasting",
-        "learning",
-        "model",
+        "attention",
+        "context",
+        "language",
+        "long",
+        "models",
+        "parallel",
+        "target",
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-11T11:13:32.635750"
+      "discovered_at": "2026-12-12T04:39:42.488898"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -87,7 +121,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-11T11:13:32.635861"
+      "discovered_at": "2026-12-12T04:39:42.488943"
     },
     {
       "seed_a": "Liquid Networks",
@@ -103,7 +137,22 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-11T11:13:32.635827"
+      "discovered_at": "2026-12-12T04:39:42.488923"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "architecture",
+        "diffusion",
+        "graph",
+        "networks",
+        "surface",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-12T04:39:42.488902"
     },
     {
       "seed_a": "Liquid Networks",
@@ -118,51 +167,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-11T11:13:32.635798"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "diffusion",
-        "generation",
-        "learning",
-        "networks",
-        "systems",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-11T11:13:32.635807"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "continuous",
-        "diffusion",
-        "does",
-        "flow",
-        "foundation",
-        "models"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-11T11:13:32.635819"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "context",
-        "language",
-        "long",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-11T11:13:32.635789"
+      "discovered_at": "2026-12-12T04:39:42.488905"
     }
   ],
   "total_seeds": 10
