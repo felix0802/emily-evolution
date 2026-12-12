@@ -192,17 +192,16 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_new_papers": 161,
-    "total_watering": 89,
+    "total_new_papers": 165,
+    "total_watering": 90,
     "all_keywords_matched": [
+      "liquid neural",
       "ode",
       "ltc",
       "liquid time",
-      "continuous-time",
-      "liquid neural"
+      "continuous-time"
     ],
     "avg_relevance_trend": [
-      2.0,
       1.83,
       2.0,
       1.5,
@@ -221,9 +220,10 @@
       1.0,
       1.3,
       1.0,
-      1.44
+      1.44,
+      1.75
     ],
-    "high_relevance_total": 56,
+    "high_relevance_total": 59,
     "best_papers": [
       {
         "title": "LTC-SE: Expanding the Potential of Liquid Time-Constant Neural Networks for Scalable AI and Embedded",
@@ -236,7 +236,7 @@
         "published": "2024-01-30"
       }
     ],
-    "last_updated": "2026-12-09T13:50:35.773044"
+    "last_updated": "2026-12-12T21:10:02.417563"
   },
   "htm": {
     "name": "HTM",

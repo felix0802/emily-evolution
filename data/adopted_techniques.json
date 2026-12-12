@@ -6908,6 +6908,36 @@
         ],
         "decided_at": "2026-12-12T04:39:37.970891"
       }
+    },
+    {
+      "id": "llm-多图像基准测试",
+      "name": "多图像基准测试",
+      "adopted_at": "2026-12-12T21:10:05.898359",
+      "decision": {
+        "tech_id": "llm-多图像基准测试",
+        "tech_name": "多图像基准测试",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-12T21:10:05.895512"
+      }
+    },
+    {
+      "id": "llm-语言模型程序控制扩散",
+      "name": "语言模型程序控制扩散",
+      "adopted_at": "2026-12-12T21:10:05.898385",
+      "decision": {
+        "tech_id": "llm-语言模型程序控制扩散",
+        "tech_name": "语言模型程序控制扩散",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-12T21:10:05.895772"
+      }
     }
   ],
   "history": [
@@ -9670,6 +9700,18 @@
       "tech_id": "llm-点轨迹视频运动编辑",
       "tech_name": "点轨迹视频运动编辑",
       "timestamp": "2026-12-12T04:39:37.972883"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-多图像基准测试",
+      "tech_name": "多图像基准测试",
+      "timestamp": "2026-12-12T21:10:05.898363"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-语言模型程序控制扩散",
+      "tech_name": "语言模型程序控制扩散",
+      "timestamp": "2026-12-12T21:10:05.898386"
     }
   ]
 }

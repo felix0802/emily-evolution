@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 966,
+  "_rotation_idx": 967,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -940,33 +940,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 166,
-    "watering_count": 101,
+    "total_papers_found": 170,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-24T14:30:21.422462",
-        "papers_found": 2,
-        "duplicates": 5,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.5,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Reinforcement Learning for Continuous-Time Jump Markov Decision Processes with Applications to Network Dynamic Pricing",
-            "summary": "We study reinforcement learning (RL) in Continuous-Time Jump Markov Decision Processes (CTJMDPs) featuring general discrete state spaces (which need not possess a vector space structure) and continuous/discrete action spaces. The setup covers many well-known applications in operations such as multi-",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.20680v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Predicting Resource Efficient Hamiltonian Decomposition for Continuous-Time Quantum Walk Simulations",
-            "summary": "Simulating a continuous-time quantum walk (CTQW) on a graph in the circuit model of quantum computing requires decomposing its Hamiltonian into terms that can be Trotterized into hardware-native gates. We consider two such decompositions: the standard Pauli decomposition and the recently introduced ",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.20660v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T10:19:30.459020",
         "papers_found": 1,
@@ -1914,6 +1890,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-12T21:10:02.418089",
+        "papers_found": 4,
+        "duplicates": 5,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.75,
+        "high_relevance": 3,
+        "papers": [
+          {
+            "title": "T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification",
+            "summary": "The rapid proliferation of fake news on social media platforms presents significant challenges to public trust, political stability, and social cohesion. Recent advancements in fake news detection leverage Heterogeneous Graph Neural Networks (HGNNs) and Transformer-based models to capture multi-moda",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.17165v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits",
+            "summary": "We study propagation of chaos for normalized Gaussian attention on R^d in discrete and continuous time. For initial laws with finite first moment, we prove global well-posedness, quantitative Wasserstein stability, and fixed-bandwidth propagation of chaos. We give sharp empirical approximation bound",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16942v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs",
+            "summary": "Clustering irregularly sampled time series is challenging due to sparse, noisy, and variable-length observations. We propose Latent Ordinary Differential Equation with Gaussian Mixture (L-ODE-GM), a generative framework that integrates continuous-time latent dynamics with a Gaussian-mixture prior fo",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16129v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1923,7 +1930,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-09T13:50:35.773553"
+    "last_watered": "2026-12-12T21:10:02.418084"
   },
   "htm": {
     "name": "HTM",
