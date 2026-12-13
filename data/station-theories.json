@@ -179,10 +179,59 @@
       "synthesized_at": "2026-11-06T11:40:15.142096",
       "synthesis_round": 500,
       "llm_source": "deepseek"
+    },
+    {
+      "id": "th-012",
+      "title": "連續時間自適應計算範式",
+      "statement": "在非 Transformer 架構中，整合連續時間動態（如 Liquid Networks 的可變時間常數）與輸入依賴的選擇性機制（如 Mamba 的選擇性狀態空間），能形成一個統一框架，使神經網路在非平穩環境中實現即時適應與節能推理。此範式適用於事件驅動的線上學習場景，並可擴展至圖結構數據。",
+      "supporting_hypotheses": [
+        "hyp-0009",
+        "hyp-0010",
+        "hyp-0014"
+      ],
+      "refuting_hypotheses": [],
+      "confidence": 0.75,
+      "key_insight": "AI 模型正從靜態權重轉向動態、時間連續的計算，以應對真實世界非平穩性。",
+      "practical_implication": "開發低功耗、即時適應的邊緣計算模型，用於串流數據與動態環境。",
+      "synthesized_at": "2026-12-13T09:20:20.161510",
+      "synthesis_round": 600,
+      "llm_source": "deepseek"
+    },
+    {
+      "id": "th-013",
+      "title": "稀疏記憶與圖結構的融合",
+      "statement": "將稀疏分散式表示（如 HTM 的稀疏編碼與時間記憶）與圖神經網路的訊息傳遞機制結合，可構建出兼具生物合理性與結構化推理能力的混合架構。此架構能有效處理時序圖數據，並支持線上學習。",
+      "supporting_hypotheses": [
+        "hyp-0011",
+        "hyp-0012"
+      ],
+      "refuting_hypotheses": [],
+      "confidence": 0.6,
+      "key_insight": "稀疏性是連接生物啟發計算與圖結構學習的橋樑，實現高效能與可解釋性。",
+      "practical_implication": "設計輕量級圖神經網路，用於動態知識圖譜與事件序列預測。",
+      "synthesized_at": "2026-12-13T09:20:20.161526",
+      "synthesis_round": 600,
+      "llm_source": "deepseek"
+    },
+    {
+      "id": "th-014",
+      "title": "線性時間圖序列建模",
+      "statement": "狀態空間模型（如 Mamba）與圖神經網路的混合架構，能同時實現線性時間複雜度的序列處理與圖結構的關係歸納偏置。此架構在處理大規模圖序列數據時，相比傳統 Transformer 具有顯著的效率優勢。",
+      "supporting_hypotheses": [
+        "hyp-0008",
+        "hyp-0013"
+      ],
+      "refuting_hypotheses": [],
+      "confidence": 0.65,
+      "key_insight": "效率與表達力的權衡可透過架構雜交突破，線性時間模型正擴展至結構化數據領域。",
+      "practical_implication": "為大規模圖數據（如社交網路、分子圖）提供可擴展的序列建模方案。",
+      "synthesized_at": "2026-12-13T09:20:20.161528",
+      "synthesis_round": 600,
+      "llm_source": "deepseek"
     }
   ],
-  "total_synthesized": 11,
-  "last_synthesis_round": 500,
-  "last_updated": "2026-11-06T11:40:15.142101",
-  "emerging_paradigm": "當前 AI 研究正從靜態前饋計算轉向具備連續時間動力學、選擇性狀態更新與稀疏事件驅動記憶的混合架構範式，強調在非平穩環境中的線上適應性與能源效率。"
+  "total_synthesized": 14,
+  "last_synthesis_round": 600,
+  "last_updated": "2026-12-13T09:20:20.161532",
+  "emerging_paradigm": "當前 AI 研究正從靜態、同質的 Transformer 架構，轉向動態、異質的混合範式：結合連續時間動態、稀疏記憶與圖結構，以實現即時適應、節能推理與結構化知識處理。"
 }

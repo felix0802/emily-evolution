@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-06T11:40:10.138125",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "graph",
-        "cache",
-        "llm",
-        "keys",
-        "speculative",
-        "decoding",
-        "gate",
-        "constant",
-        "eviction",
-        "entry"
-      ],
-      "arxiv_strategies": [
-        "搜索: kv cache LLM",
-        "搜索: graph neural network recent",
-        "搜索: speculative decoding"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 22,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Mixture of Experts",
-        "papers_found": 7
-      }
-    },
-    {
       "timestamp": "2026-11-06T18:36:45.192919",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Liquid Networks",
         "papers_found": 9
       }
+    },
+    {
+      "timestamp": "2026-12-13T09:20:16.607997",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "video",
+        "checking",
+        "diffusion",
+        "reasoning",
+        "policy",
+        "self",
+        "distillation",
+        "thinking",
+        "design",
+        "coverage"
+      ],
+      "arxiv_strategies": [
+        "搜索: reinforcement learning",
+        "搜索: large language model",
+        "搜索: diffusion model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 23,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Non-Transformer Arch",
+        "papers_found": 8
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-12T21:10:08.195833",
+  "last_updated": "2026-12-13T09:20:16.608013",
   "evolution_summary": {
     "total_adopted": 462,
     "adopted_list": [
@@ -5181,8 +5181,8 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "watering": 100,
-        "papers": 113
+        "watering": 101,
+        "papers": 116
       },
       "few-shot": {
         "name": "Few-Shot Learning",
@@ -5283,19 +5283,19 @@
       },
       "non-transformer": {
         "name": "Non-Transformer Arch",
-        "new_papers": 113,
+        "new_papers": 116,
         "keywords_matched": [
           "linear attention",
-          "rwkv",
           "state space",
-          "linear recurrent",
-          "efficient transformer",
+          "rwkv",
           "sub-quadratic",
+          "efficient transformer",
           "mamba",
+          "linear recurrent",
           "gated linear"
         ],
         "high_relevance_total": 18,
-        "avg_relevance_latest": 1.33,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 0
       },
       "continual-learning": {
@@ -5357,6 +5357,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-12T21:10:08.199521"
+    "last_evolution": "2026-12-13T09:20:16.611233"
   }
 }

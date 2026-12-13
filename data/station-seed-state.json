@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 967,
+  "_rotation_idx": 968,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -3895,18 +3895,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 113,
-    "watering_count": 100,
+    "total_papers_found": 116,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-24T00:32:12.539448",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T20:16:01.023278",
         "papers_found": 1,
@@ -4888,6 +4879,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-13T09:20:13.360998",
+        "papers_found": 3,
+        "duplicates": 5,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell",
+            "summary": "Gated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-channel erase and write gates, but suffers from non-normal transient amplification (causing training divergence) and Triton kernels trailing FlashAttention-4 (FA4) through 16K. Prior fixes either re-couple writes (KD",
+            "published": "2026-12-09",
+            "url": "http://arxiv.org/abs/2612.14177v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+            "summary": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affects pruning quality and identify a limitation of Fisher importance estimates for ",
+            "published": "2026-12-08",
+            "url": "http://arxiv.org/abs/2612.12939v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization",
+            "summary": "Memory capacity limits the size of language models that can be trained and served on given hardware. Quantization lowers the precision of each weight, but leaves the number of trainable parameters unchanged, and with it the gradients and optimizer states that dominate training memory. We introduce L",
+            "published": "2026-12-07",
+            "url": "http://arxiv.org/abs/2612.12167v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4900,7 +4922,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-09T00:24:36.083761"
+    "last_watered": "2026-12-13T09:20:13.360994"
   },
   "few-shot": {
     "name": "Few-Shot Learning",
