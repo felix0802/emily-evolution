@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T09:20:16.622411",
+  "timestamp": "2026-12-14T01:26:36.517028",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "long"
       ],
       "strength": 17,
-      "discovered_at": "2026-12-13T09:20:16.622283"
+      "discovered_at": "2026-12-14T01:26:36.516854"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -36,7 +36,7 @@
         "matched"
       ],
       "strength": 12,
-      "discovered_at": "2026-12-13T09:20:16.622293"
+      "discovered_at": "2026-12-14T01:26:36.516868"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -53,7 +53,7 @@
         "recurrent"
       ],
       "strength": 10,
-      "discovered_at": "2026-12-13T09:20:16.622278"
+      "discovered_at": "2026-12-14T01:26:36.516848"
     },
     {
       "seed_a": "Liquid Networks",
@@ -70,7 +70,7 @@
         "latent"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-13T09:20:16.622318"
+      "discovered_at": "2026-12-14T01:26:36.516903"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -87,7 +87,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-13T09:20:16.622264"
+      "discovered_at": "2026-12-14T01:26:36.516830"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -104,7 +104,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-13T09:20:16.622296"
+      "discovered_at": "2026-12-14T01:26:36.516873"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -121,7 +121,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-13T09:20:16.622347"
+      "discovered_at": "2026-12-14T01:26:36.516944"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -138,7 +138,23 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-13T09:20:16.622374"
+      "discovered_at": "2026-12-14T01:26:36.516980"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "detection",
+        "flow",
+        "graph",
+        "interpretable",
+        "learning",
+        "spectral",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-14T01:26:36.516842"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -153,22 +169,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-13T09:20:16.622300"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "diffusion",
-        "generation",
-        "latent",
-        "learning",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-13T09:20:16.622309"
+      "discovered_at": "2026-12-14T01:26:36.516877"
     }
   ],
   "total_seeds": 10

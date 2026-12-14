@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 968,
+  "_rotation_idx": 969,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -1934,18 +1934,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 185,
-    "watering_count": 101,
+    "total_papers_found": 190,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-24T16:22:52.848038",
-        "papers_found": 0,
-        "duplicates": 0,
-        "irrelevant_filtered": 0,
-        "avg_relevance": 0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-25T12:21:55.681635",
         "papers_found": 4,
@@ -2992,6 +2983,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-14T01:26:30.367128",
+        "papers_found": 5,
+        "duplicates": 0,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Resilient One-Class SVM and kNN Under Data Drift",
+            "summary": "One-class classification tools can achieve anomaly detection or outlier detection that only depends on statistical knowledge of legitimate data, but not on statistical knowledge of anomalies. Support vector machines (SVMs) and $k$ nearest neighbours (kNN) are lightweight machine learning techniques ",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16847v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+            "summary": "While reconstruction-based methods dominate time series anomaly detection, their reliance on deterministic reconstruction often couples spectral-anchor regularities and irregular temporal fluctuations within the same reconstruction model, failing to sufficiently account for their distinct structural",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16613v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+            "summary": "Graph Anomaly Detection (GAD) plays an important role in various domains, such as e-commerce, social media security, and financial fraud detection. However, existing GAD methods are often misled by the camouflage behavior whereby anomalous nodes establish connections with similar benign entities to ",
+            "published": "2026-12-10",
+            "url": "http://arxiv.org/abs/2612.16459v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3006,7 +3028,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-10T21:31:48.317970"
+    "last_watered": "2026-12-14T01:26:30.367121"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",

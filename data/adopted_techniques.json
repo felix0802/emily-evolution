@@ -6938,6 +6938,21 @@
         ],
         "decided_at": "2026-12-12T21:10:05.895772"
       }
+    },
+    {
+      "id": "llm-递归自我改进（recursive-self-improvem",
+      "name": "递归自我改进（Recursive Self-Improvement, RSI）",
+      "adopted_at": "2026-12-14T01:26:36.480973",
+      "decision": {
+        "tech_id": "llm-递归自我改进（recursive-self-improvem",
+        "tech_name": "递归自我改进（Recursive Self-Improvement, RSI）",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-14T01:26:36.477532"
+      }
     }
   ],
   "history": [
@@ -9712,6 +9727,12 @@
       "tech_id": "llm-语言模型程序控制扩散",
       "tech_name": "语言模型程序控制扩散",
       "timestamp": "2026-12-12T21:10:05.898386"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-递归自我改进（recursive-self-improvem",
+      "tech_name": "递归自我改进（Recursive Self-Improvement, RSI）",
+      "timestamp": "2026-12-14T01:26:36.480981"
     }
   ]
 }
