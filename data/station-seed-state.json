@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 969,
+  "_rotation_idx": 970,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -3033,25 +3033,8 @@
   "spiking-nn": {
     "name": "Spiking Neural Networks",
     "total_papers_found": 97,
-    "watering_count": 100,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-24T18:21:32.420818",
-        "papers_found": 1,
-        "duplicates": 8,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Event-triggered Implicit Perturbation for Zeroth-Order Fine-Tuning of Spiking Transformers",
-            "summary": "Zeroth-order (ZO) optimization estimates gradients using only forward-pass evaluations, making it suitable for fine-tuning non-differentiable, event-driven spiking neural networks (SNNs). However, its deployment on in-memory computing (IMC) accelerators is constrained by the repeated read-modify-wri",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21223v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T14:32:47.377178",
         "papers_found": 1,
@@ -3905,6 +3888,15 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-14T16:28:53.730347",
+        "papers_found": 0,
+        "duplicates": 10,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -3913,7 +3905,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-11T11:13:27.758612"
+    "last_watered": "2026-12-14T16:28:53.730341"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

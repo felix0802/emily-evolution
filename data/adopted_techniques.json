@@ -6953,6 +6953,21 @@
         ],
         "decided_at": "2026-12-14T01:26:36.477532"
       }
+    },
+    {
+      "id": "llm-learning-to-optimize-(l2o)-for",
+      "name": "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
+      "adopted_at": "2026-12-14T16:28:57.995632",
+      "decision": {
+        "tech_id": "llm-learning-to-optimize-(l2o)-for",
+        "tech_name": "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-14T16:28:57.992755"
+      }
     }
   ],
   "history": [
@@ -9733,6 +9748,12 @@
       "tech_id": "llm-递归自我改进（recursive-self-improvem",
       "tech_name": "递归自我改进（Recursive Self-Improvement, RSI）",
       "timestamp": "2026-12-14T01:26:36.480981"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-learning-to-optimize-(l2o)-for",
+      "tech_name": "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
+      "timestamp": "2026-12-14T16:28:57.995637"
     }
   ]
 }

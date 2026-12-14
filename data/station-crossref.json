@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T01:26:36.517028",
+  "timestamp": "2026-12-14T16:28:58.021504",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "long"
       ],
       "strength": 17,
-      "discovered_at": "2026-12-14T01:26:36.516854"
+      "discovered_at": "2026-12-14T16:28:58.021366"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -36,24 +36,7 @@
         "matched"
       ],
       "strength": 12,
-      "discovered_at": "2026-12-14T01:26:36.516868"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "efficient",
-        "language",
-        "models",
-        "networks",
-        "parallel",
-        "recognition",
-        "recurrent"
-      ],
-      "strength": 10,
-      "discovered_at": "2026-12-14T01:26:36.516848"
+      "discovered_at": "2026-12-14T16:28:58.021377"
     },
     {
       "seed_a": "Liquid Networks",
@@ -70,7 +53,7 @@
         "latent"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-14T01:26:36.516903"
+      "discovered_at": "2026-12-14T16:28:58.021405"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -87,7 +70,24 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-14T01:26:36.516830"
+      "discovered_at": "2026-12-14T16:28:58.021348"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "language",
+        "models",
+        "networks",
+        "parallel",
+        "recurrent",
+        "spiking",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-14T16:28:58.021361"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -104,24 +104,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-14T01:26:36.516873"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "context",
-        "efficient",
-        "language",
-        "modeling",
-        "networks",
-        "recurrent",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-14T01:26:36.516944"
+      "discovered_at": "2026-12-14T16:28:58.021381"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -138,7 +121,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-14T01:26:36.516980"
+      "discovered_at": "2026-12-14T16:28:58.021464"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -154,7 +137,23 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-14T01:26:36.516842"
+      "discovered_at": "2026-12-14T16:28:58.021357"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "context",
+        "language",
+        "modeling",
+        "networks",
+        "recurrent",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-14T16:28:58.021437"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -169,7 +168,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-14T01:26:36.516877"
+      "discovered_at": "2026-12-14T16:28:58.021385"
     }
   ],
   "total_seeds": 10
