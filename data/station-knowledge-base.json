@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-07T03:29:00.325185",
-      "arxiv_papers_count": 21,
-      "arxiv_top_keywords": [
-        "training",
-        "visual",
-        "action",
-        "motion",
-        "figures",
-        "papers",
-        "framework",
-        "generative",
-        "reasoning",
-        "grounded"
-      ],
-      "arxiv_strategies": [
-        "cs.CV 最新",
-        "cs.AI+cs.LG 混合",
-        "cs.CL+cs.CV 混合"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 16,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Mamba (SSM)",
-        "papers_found": 6
-      }
-    },
-    {
       "timestamp": "2026-11-07T10:45:16.040975",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Spiking Neural Networks",
         "papers_found": 10
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:31:32.498617",
+      "arxiv_papers_count": 17,
+      "arxiv_top_keywords": [
+        "anomaly",
+        "time",
+        "series",
+        "open",
+        "evidence",
+        "prediction",
+        "kernel",
+        "bank",
+        "state",
+        "space"
+      ],
+      "arxiv_strategies": [
+        "搜索: time series forecasting",
+        "搜索: anomaly detection",
+        "搜索: mixture of experts"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 18,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Mamba (SSM)",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-14T16:28:58.006483",
+  "last_updated": "2026-12-15T13:31:32.498636",
   "evolution_summary": {
     "total_adopted": 464,
     "adopted_list": [
@@ -5163,7 +5163,7 @@
     "seeds": {
       "mamba": {
         "name": "Mamba (SSM)",
-        "watering": 102,
+        "watering": 103,
         "papers": 133
       },
       "liquid-networks": {
@@ -5244,13 +5244,13 @@
         "name": "Mamba (SSM)",
         "new_papers": 128,
         "keywords_matched": [
-          "mamba",
           "state space",
+          "selective scan",
           "ssm",
-          "selective scan"
+          "mamba"
         ],
         "high_relevance_total": 52,
-        "avg_relevance_latest": 1.4,
+        "avg_relevance_latest": 0.0,
         "best_papers_count": 6
       },
       "liquid-networks": {
@@ -5359,6 +5359,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-14T16:28:58.010170"
+    "last_evolution": "2026-12-15T13:31:32.504081"
   }
 }
