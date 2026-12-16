@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:50:13.166920",
+  "timestamp": "2026-12-16T18:29:37.582666",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,16 +10,16 @@
       ],
       "shared_paper_concepts": [
         "attention",
-        "context",
         "efficient",
         "hybrid",
-        "language",
         "learning",
-        "long",
-        "networks"
+        "models",
+        "pruning",
+        "recurrent",
+        "space"
       ],
-      "strength": 16,
-      "discovered_at": "2026-12-16T06:50:13.166795"
+      "strength": 14,
+      "discovered_at": "2026-12-16T18:29:37.582502"
     },
     {
       "seed_a": "Liquid Networks",
@@ -36,7 +36,7 @@
         "latent"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-16T06:50:13.166828"
+      "discovered_at": "2026-12-16T18:29:37.582547"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -53,7 +53,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-16T06:50:13.166791"
+      "discovered_at": "2026-12-16T18:29:37.582497"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -70,7 +70,7 @@
         "transformers"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-16T06:50:13.166804"
+      "discovered_at": "2026-12-16T18:29:37.582514"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -87,41 +87,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-16T06:50:13.166807"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "diffusion",
-        "dynamical",
-        "latent",
-        "learning",
-        "recurrent",
-        "systems",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-16T06:50:13.166819"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "calibration",
-        "context",
-        "fast",
-        "language",
-        "long",
-        "serving",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-16T06:50:13.166883"
+      "discovered_at": "2026-12-16T18:29:37.582518"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -137,23 +103,55 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-16T06:50:13.166777"
+      "discovered_at": "2026-12-16T18:29:37.582483"
     },
     {
-      "seed_a": "Spiking Neural Networks",
+      "seed_a": "Liquid Networks",
       "seed_b": "Non-Transformer Arch",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "aware",
-        "context",
-        "language",
-        "modeling",
-        "networks",
+        "attention",
+        "graph",
+        "latent",
+        "learning",
+        "models",
         "recurrent",
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-16T06:50:13.166859"
+      "discovered_at": "2026-12-16T18:29:37.582535"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "gated",
+        "graph",
+        "guided",
+        "learning",
+        "representation",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-16T18:29:37.582563"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "calibration",
+        "fast",
+        "guided",
+        "models",
+        "serving",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-16T18:29:37.582618"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -168,7 +166,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-16T06:50:13.166786"
+      "discovered_at": "2026-12-16T18:29:37.582492"
     }
   ],
   "total_seeds": 10

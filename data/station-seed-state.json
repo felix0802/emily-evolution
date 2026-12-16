@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 972,
+  "_rotation_idx": 973,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -3923,26 +3923,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 116,
-    "watering_count": 101,
+    "total_papers_found": 121,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-24T20:16:01.023278",
-        "papers_found": 1,
-        "duplicates": 4,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Sparse Token Routing in Efficient Transformers",
-            "summary": "Efficient-transformer research often motivates token pruning and adaptive computation with the claim that not all tokens require equal computational effort. We test this claim end to end using SEWN, a two-stream Transformer that routes tokens through either lightweight or full-capacity processing us",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.20632v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T16:21:59.655056",
         "papers_found": 2,
@@ -4938,6 +4921,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-16T18:29:29.468219",
+        "papers_found": 5,
+        "duplicates": 1,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.2,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective",
+            "summary": "Spatiotemporal perception is central to physical intelligence. Existing approaches focus primarily on the spatial structure of observations and adopt clock time as the time coordinate. In essence, clock time is measured by reference to physical processes external to the system being modeled, histori",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24951v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+            "summary": "Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24319v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Tight VC-Dimension Bounds for Delta Linear Attention",
+            "summary": "We establish matching VC-dimension bounds for delta linear attention using affine projections and gates, with residual connections and without normalization or feed-forward sublayers. Let positive integers $L,T,d,r$ denote depth, sequence length, width, and head dimension, respectively, with $r\\mid ",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.22274v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4950,7 +4964,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-13T09:20:13.360994"
+    "last_watered": "2026-12-16T18:29:29.468213"
   },
   "few-shot": {
     "name": "Few-Shot Learning",

@@ -6968,6 +6968,36 @@
         ],
         "decided_at": "2026-12-14T16:28:57.992755"
       }
+    },
+    {
+      "id": "llm-低秩-kv-缓存压缩（lowram）",
+      "name": "低秩 KV 缓存压缩（LowRAM）",
+      "adopted_at": "2026-12-16T18:29:33.850797",
+      "decision": {
+        "tech_id": "llm-低秩-kv-缓存压缩（lowram）",
+        "tech_name": "低秩 KV 缓存压缩（LowRAM）",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-16T18:29:33.847286"
+      }
+    },
+    {
+      "id": "llm-kronecker-积结构化注意力分解",
+      "name": "Kronecker 积结构化注意力分解",
+      "adopted_at": "2026-12-16T18:29:33.850830",
+      "decision": {
+        "tech_id": "llm-kronecker-积结构化注意力分解",
+        "tech_name": "Kronecker 积结构化注意力分解",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-16T18:29:33.847546"
+      }
     }
   ],
   "history": [
@@ -9754,6 +9784,18 @@
       "tech_id": "llm-learning-to-optimize-(l2o)-for",
       "tech_name": "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
       "timestamp": "2026-12-14T16:28:57.995637"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-低秩-kv-缓存压缩（lowram）",
+      "tech_name": "低秩 KV 缓存压缩（LowRAM）",
+      "timestamp": "2026-12-16T18:29:33.850802"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-kronecker-积结构化注意力分解",
+      "tech_name": "Kronecker 积结构化注意力分解",
+      "timestamp": "2026-12-16T18:29:33.850832"
     }
   ]
 }
