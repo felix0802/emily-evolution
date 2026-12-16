@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 971,
+  "_rotation_idx": 972,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -940,26 +940,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 170,
-    "watering_count": 102,
+    "total_papers_found": 177,
+    "watering_count": 103,
     "history": [
-      {
-        "timestamp": "2026-08-25T10:19:30.459020",
-        "papers_found": 1,
-        "duplicates": 4,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Scalable quantum simulation of continuous-time generative models via tensor networks",
-            "summary": "Continuous-time flow and diffusion models are widely used across many application domains, from large-scale deployment in computer vision and protein folding to emerging adoption for modeling language, time series, and quantum states. After training, inferring statistical properties from continuous-",
-            "published": "2026-08-22",
-            "url": "http://arxiv.org/abs/2608.21700v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T06:25:21.206962",
         "papers_found": 1,
@@ -1921,6 +1904,37 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-16T06:50:05.853443",
+        "papers_found": 7,
+        "duplicates": 2,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.43,
+        "high_relevance": 3,
+        "papers": [
+          {
+            "title": "Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing",
+            "summary": "A controller trained entirely inside a learned world model (a \"dream\") can exploit the model's errors and then fail in the real environment. We measure this on CarRacing, where we are not aware of a published baseline for dream-only controller training: the original World Models work trained its Car",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24269v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Continuous-Time Reinforcement Learning for Delayed Dynamical Systems",
+            "summary": "Time delays are common in many fields, such as epidemiology, physiology, and population dynamics, where they make the system evolution non-Markovian. The optimal control of this type of dynamics no longer depends on the instantaneous state alone, but rather on the state's history over a finite inter",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.21823v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "How Many Bits Do Activation Crossings Reveal in ReLU Training?",
+            "summary": "Kernel models of fine-tuning summarize a network by its initial function and neural tangent kernel (NTK). The two determine how training responds to labels in the infinite-width, continuous-time kernel limit, but not necessarily in finite-width ReLU networks under mean-field scaling. We ask how many",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.21363v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1930,7 +1944,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-12T21:10:02.418084"
+    "last_watered": "2026-12-16T06:50:05.853437"
   },
   "htm": {
     "name": "HTM",

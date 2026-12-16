@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T13:31:32.519421",
+  "timestamp": "2026-12-16T06:50:13.166920",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "networks"
       ],
       "strength": 16,
-      "discovered_at": "2026-12-15T13:31:32.519257"
+      "discovered_at": "2026-12-16T06:50:13.166795"
     },
     {
       "seed_a": "Liquid Networks",
@@ -36,7 +36,7 @@
         "latent"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-15T13:31:32.519301"
+      "discovered_at": "2026-12-16T06:50:13.166828"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -53,7 +53,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-15T13:31:32.519251"
+      "discovered_at": "2026-12-16T06:50:13.166791"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -70,7 +70,7 @@
         "transformers"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-15T13:31:32.519269"
+      "discovered_at": "2026-12-16T06:50:13.166804"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -87,7 +87,24 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-15T13:31:32.519273"
+      "discovered_at": "2026-12-16T06:50:13.166807"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "diffusion",
+        "dynamical",
+        "latent",
+        "learning",
+        "recurrent",
+        "systems",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-16T06:50:13.166819"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -104,7 +121,23 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-15T13:31:32.519374"
+      "discovered_at": "2026-12-16T06:50:13.166883"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Liquid Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "learning",
+        "model",
+        "models",
+        "recurrent",
+        "study",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-16T06:50:13.166777"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -120,7 +153,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-15T13:31:32.519341"
+      "discovered_at": "2026-12-16T06:50:13.166859"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -135,37 +168,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-15T13:31:32.519246"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "diffusion",
-        "generation",
-        "latent",
-        "learning",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-15T13:31:32.519289"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "autoregressive",
-        "generative",
-        "models",
-        "time",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-15T13:31:32.519305"
+      "discovered_at": "2026-12-16T06:50:13.166786"
     }
   ],
   "total_seeds": 10
