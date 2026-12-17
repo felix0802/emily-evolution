@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 976,
+  "_rotation_idx": 977,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -3039,26 +3039,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 97,
-    "watering_count": 101,
+    "total_papers_found": 100,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-25T14:32:47.377178",
-        "papers_found": 1,
-        "duplicates": 8,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Spiking Neural Networks for Continuous Control: Neuromorphic Reinforcement Learning in Conventional Computing",
-            "summary": "Reinforcement learning (RL) algorithms have made strides over the past decade applying them to a wide range of problems and control tasks. However, the deployment of RL on neuromorphic hardware for continuous control tasks remains under-validated. Namely it is unclear whether replacing a conventiona",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.22729v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T10:22:35.393470",
         "papers_found": 1,
@@ -3904,6 +3887,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-17T20:05:40.329121",
+        "papers_found": 3,
+        "duplicates": 6,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 2.0,
+        "high_relevance": 3,
+        "papers": [
+          {
+            "title": "Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability",
+            "summary": "Spiking neural networks (SNNs) are often motivated by their biological realism, yet whether a given realistic feature improves predictive performance is usually assumed rather than tested. We test two such features, network connectivity and the learning rule, on four image datasets (MNIST, KMNIST, F",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.25274v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding",
+            "summary": "Spiking neural networks (SNNs) have recently shown promising results for efficient intracortical phoneme decoding, with connection delays improving performance under constrained model capacity. However, the mechanisms through which these delays contribute to phoneme decoding remain unclear. In this ",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.23091v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Spike-driven Drifting Model for Image Generation",
+            "summary": "Spiking neural networks (SNNs) offer a promising paradigm for energy-efficient image generation through binary spikes and event-driven computation. Recent studies have advanced SNNs' generative capabilities through diffusion modeling. However, these models rely on iterative denoising, with each iter",
+            "published": "2026-12-11",
+            "url": "http://arxiv.org/abs/2612.19206v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3912,7 +3926,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-14T16:28:53.730341"
+    "last_watered": "2026-12-17T20:05:40.329115"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
