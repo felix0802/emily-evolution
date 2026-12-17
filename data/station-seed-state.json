@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 975,
+  "_rotation_idx": 976,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -5713,18 +5713,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 198,
-    "watering_count": 97,
+    "total_papers_found": 204,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-23T08:15:33.740534",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T04:33:34.890802",
         "papers_found": 1,
@@ -6733,6 +6724,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-17T14:43:01.957350",
+        "papers_found": 6,
+        "duplicates": 0,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning",
+            "summary": "Continual learning (CL) aims to adapt models to evolving tasks while preserving previously acquired knowledge. With the emergence of parameter-efficient fine-tuning (PEFT), Low-Rank Adaptation (LoRA) has become a promising approach for continual adaptation of large pretrained models. However, existi",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.26269v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "A Theory of the Effect of Overparameterization on the Loss of Plasticity in Continual Learning",
+            "summary": "The paradigm of continual learning has garnered significant attention due to its inherent characteristics that mirror real-world learning processes. Given the promising performance of deep neural networks in tackling complex tasks, several works have studied them when facing a sequence of tasks. The",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.25645v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Leveraging Lifelong Learning for Automated Vehicles with Biological Intelligence: Paradigm and Validation in Motion Forecasting",
+            "summary": "Deep neural networks (DNNs) have been widely adopted in automated vehicles (AVs) due to the strong capability in modeling complex and multi-modal information. Because traffic environments evolve continuously, DNNs deployed in AVs typically need to be fine-tuned on newly collected data to maintain an",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24736v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6742,7 +6764,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-06T01:18:45.579350"
+    "last_watered": "2026-12-17T14:43:01.957347"
   },
   "moe": {
     "name": "Mixture of Experts",

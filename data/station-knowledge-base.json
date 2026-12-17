@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-08T08:12:01.870399",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "graph",
-        "cache",
-        "llm",
-        "keys",
-        "speculative",
-        "decoding",
-        "gate",
-        "constant",
-        "eviction",
-        "entry"
-      ],
-      "arxiv_strategies": [
-        "搜索: kv cache LLM",
-        "搜索: graph neural network recent",
-        "搜索: speculative decoding"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 22,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "Few-Shot Learning",
-        "papers_found": 3
-      }
-    },
-    {
       "timestamp": "2026-11-08T16:25:42.614979",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "HTM",
         "papers_found": 2
       }
+    },
+    {
+      "timestamp": "2026-12-17T14:43:05.760777",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "reinforcement",
+        "learning",
+        "visual",
+        "diffusion",
+        "generation",
+        "multi",
+        "flight",
+        "representations",
+        "decoding",
+        "privacy"
+      ],
+      "arxiv_strategies": [
+        "搜索: reinforcement learning",
+        "搜索: large language model",
+        "搜索: diffusion model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 16,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Continual Learning",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-17T07:52:11.711966",
+  "last_updated": "2026-12-17T14:43:05.760792",
   "evolution_summary": {
-    "total_adopted": 467,
+    "total_adopted": 468,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5161,7 +5161,8 @@
       "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
       "低秩 KV 缓存压缩（LowRAM）",
       "Kronecker 积结构化注意力分解",
-      "潜变量-预训练表征对齐"
+      "潜变量-预训练表征对齐",
+      "视觉网页代理的强化学习训练"
     ],
     "seeds": {
       "mamba": {
@@ -5196,8 +5197,8 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "watering": 97,
-        "papers": 198
+        "watering": 98,
+        "papers": 204
       },
       "moe": {
         "name": "Mixture of Experts",
@@ -5305,16 +5306,16 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "new_papers": 193,
+        "new_papers": 199,
         "keywords_matched": [
           "elastic weight",
-          "ewc",
+          "catastrophic forgetting",
           "continual learning",
           "lifelong",
-          "catastrophic forgetting"
+          "ewc"
         ],
         "high_relevance_total": 48,
-        "avg_relevance_latest": 1.11,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 6
       },
       "gnn": {
@@ -5362,6 +5363,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-17T07:52:11.716450"
+    "last_evolution": "2026-12-17T14:43:05.764119"
   }
 }
