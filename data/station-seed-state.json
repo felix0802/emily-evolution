@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 973,
+  "_rotation_idx": 974,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -4968,18 +4968,9 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_papers_found": 65,
-    "watering_count": 99,
+    "total_papers_found": 71,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-24T02:53:43.901800",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T22:13:02.580738",
         "papers_found": 0,
@@ -5685,6 +5676,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-17T01:11:26.815293",
+        "papers_found": 6,
+        "duplicates": 3,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.17,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation",
+            "summary": "Hypergraph few-shot learning has attracted increasing attention for its ability to exploit higher-order relational structures under limited labeled data. Despite recent advances in hypergraph neural networks, several challenges remain. Existing approaches often rely on message passing in two stages ",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24493v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Meta-Learning Adaptations for Pretrained Language Models",
+            "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression c",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.23287v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks",
+            "summary": "Few-shot learning is attractive for medical image classification, where annotations for rare conditions are scarce. Clinical deployment, however, demands stability as well as plasticity: adapting to a new diagnostic task must not silently degrade performance on already-validated ones. We argue that ",
+            "published": "2026-12-14",
+            "url": "http://arxiv.org/abs/2612.22116v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5694,7 +5716,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-10T04:45:38.969504"
+    "last_watered": "2026-12-17T01:11:26.815287"
   },
   "continual-learning": {
     "name": "Continual Learning",
