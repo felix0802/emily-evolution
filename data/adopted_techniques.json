@@ -6998,6 +6998,21 @@
         ],
         "decided_at": "2026-12-16T18:29:33.847546"
       }
+    },
+    {
+      "id": "llm-潜变量-预训练表征对齐",
+      "name": "潜变量-预训练表征对齐",
+      "adopted_at": "2026-12-17T07:52:11.698411",
+      "decision": {
+        "tech_id": "llm-潜变量-预训练表征对齐",
+        "tech_name": "潜变量-预训练表征对齐",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-17T07:52:11.694882"
+      }
     }
   ],
   "history": [
@@ -9796,6 +9811,12 @@
       "tech_id": "llm-kronecker-积结构化注意力分解",
       "tech_name": "Kronecker 积结构化注意力分解",
       "timestamp": "2026-12-16T18:29:33.850832"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-潜变量-预训练表征对齐",
+      "tech_name": "潜变量-预训练表征对齐",
+      "timestamp": "2026-12-17T07:52:11.698416"
     }
   ]
 }

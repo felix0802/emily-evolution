@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-08T00:57:27.319605",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "anomaly",
-        "time",
-        "attention",
-        "detection",
-        "experts",
-        "series",
-        "forecasting",
-        "language",
-        "residual",
-        "moe"
-      ],
-      "arxiv_strategies": [
-        "搜索: time series forecasting",
-        "搜索: anomaly detection",
-        "搜索: mixture of experts"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 15,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Non-Transformer Arch",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-08T08:12:01.870399",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Few-Shot Learning",
         "papers_found": 9
       }
+    },
+    {
+      "timestamp": "2026-12-17T07:52:11.711952",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "visual",
+        "causal",
+        "language",
+        "scale",
+        "prediction",
+        "noisy",
+        "reconstruction",
+        "diffusability",
+        "latents",
+        "representations"
+      ],
+      "arxiv_strategies": [
+        "cs.CV 最新",
+        "cs.AI+cs.LG 混合",
+        "cs.CL+cs.CV 混合"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "HTM",
+        "papers_found": 2
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-17T01:11:33.787092",
+  "last_updated": "2026-12-17T07:52:11.711966",
   "evolution_summary": {
-    "total_adopted": 466,
+    "total_adopted": 467,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5160,7 +5160,8 @@
       "递归自我改进（Recursive Self-Improvement, RSI）",
       "Learning-to-Optimize (L2O) for Two-stage Stochastic Programs",
       "低秩 KV 缓存压缩（LowRAM）",
-      "Kronecker 积结构化注意力分解"
+      "Kronecker 积结构化注意力分解",
+      "潜变量-预训练表征对齐"
     ],
     "seeds": {
       "mamba": {
@@ -5175,8 +5176,8 @@
       },
       "htm": {
         "name": "HTM",
-        "watering": 102,
-        "papers": 190
+        "watering": 103,
+        "papers": 192
       },
       "spiking-nn": {
         "name": "Spiking Neural Networks",
@@ -5271,15 +5272,15 @@
       },
       "htm": {
         "name": "HTM",
-        "new_papers": 185,
+        "new_papers": 187,
         "keywords_matched": [
-          "cortical",
-          "sequence memory",
           "anomaly detection",
-          "sparse distributed",
+          "sequence memory",
+          "cortical",
           "predictive coding",
           "hierarchical temporal",
-          "online learning"
+          "online learning",
+          "sparse distributed"
         ],
         "high_relevance_total": 3,
         "avg_relevance_latest": 1.0,
@@ -5361,6 +5362,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-17T01:11:33.790872"
+    "last_evolution": "2026-12-17T07:52:11.716450"
   }
 }
