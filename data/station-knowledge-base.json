@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-09T08:47:13.966209",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "language",
-        "reinforcement",
-        "video",
-        "dynamics",
-        "reward",
-        "learning",
-        "training",
-        "image",
-        "knowledge",
-        "manipulation"
-      ],
-      "arxiv_strategies": [
-        "搜索: reinforcement learning",
-        "搜索: large language model",
-        "搜索: diffusion model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 19,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Graph Neural Networks",
-        "papers_found": 6
-      }
-    },
-    {
       "timestamp": "2026-11-09T20:14:31.078600",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "KV Cache Optimization",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-18T14:29:17.850595",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "target",
+        "speculative",
+        "decoding",
+        "exact",
+        "state",
+        "attention",
+        "learning",
+        "parallel",
+        "block",
+        "cache"
+      ],
+      "arxiv_strategies": [
+        "搜索: kv cache LLM",
+        "搜索: graph neural network recent",
+        "搜索: speculative decoding"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 22,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Mamba (SSM)",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-18T07:26:41.285647",
+  "last_updated": "2026-12-18T14:29:17.850612",
   "evolution_summary": {
-    "total_adopted": 471,
+    "total_adopted": 472,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5165,13 +5165,14 @@
       "视觉网页代理的强化学习训练",
       "多阶 SO(3) 旋转 Gram 几何与可微黎曼高斯-牛顿解码",
       "Lagged Causal Discovery under Latent Confounding",
-      "Temporal Relevance Attribution for Clinical Time Series"
+      "Temporal Relevance Attribution for Clinical Time Series",
+      "KV Cache Eviction"
     ],
     "seeds": {
       "mamba": {
         "name": "Mamba (SSM)",
-        "watering": 103,
-        "papers": 133
+        "watering": 104,
+        "papers": 139
       },
       "liquid-networks": {
         "name": "Liquid Networks",
@@ -5249,15 +5250,15 @@
       },
       "mamba": {
         "name": "Mamba (SSM)",
-        "new_papers": 128,
+        "new_papers": 134,
         "keywords_matched": [
           "state space",
+          "mamba",
           "selective scan",
-          "ssm",
-          "mamba"
+          "ssm"
         ],
-        "high_relevance_total": 52,
-        "avg_relevance_latest": 0.0,
+        "high_relevance_total": 54,
+        "avg_relevance_latest": 1.33,
         "best_papers_count": 6
       },
       "liquid-networks": {
@@ -5366,6 +5367,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-18T07:26:41.289470"
+    "last_evolution": "2026-12-18T14:29:17.854282"
   }
 }

@@ -7073,6 +7073,21 @@
         ],
         "decided_at": "2026-12-18T07:26:37.860623"
       }
+    },
+    {
+      "id": "llm-kv-cache-eviction",
+      "name": "KV Cache Eviction",
+      "adopted_at": "2026-12-18T14:29:17.838995",
+      "decision": {
+        "tech_id": "llm-kv-cache-eviction",
+        "tech_name": "KV Cache Eviction",
+        "action": "adopt",
+        "confidence": 0.95,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-18T14:29:17.836065"
+      }
     }
   ],
   "history": [
@@ -9901,6 +9916,12 @@
       "tech_id": "llm-temporal-relevance-attribution",
       "tech_name": "Temporal Relevance Attribution for Clinical Time Series",
       "timestamp": "2026-12-18T07:26:37.863128"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-kv-cache-eviction",
+      "tech_name": "KV Cache Eviction",
+      "timestamp": "2026-12-18T14:29:17.838999"
     }
   ]
 }

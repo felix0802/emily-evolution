@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T07:26:41.301458",
+  "timestamp": "2026-12-18T14:29:17.866502",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -9,81 +9,50 @@
         "state space"
       ],
       "shared_paper_concepts": [
-        "attention",
+        "channel",
         "efficient",
-        "hybrid",
+        "exact",
+        "fast",
         "learning",
+        "memory",
         "models",
-        "pruning",
-        "recurrent",
-        "space"
+        "recurrent"
       ],
-      "strength": 14,
-      "discovered_at": "2026-12-18T07:26:41.301318"
+      "strength": 15,
+      "discovered_at": "2026-12-18T14:29:17.866366"
     },
     {
       "seed_a": "Mamba (SSM)",
       "seed_b": "Liquid Networks",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "attention",
+        "classification",
+        "foundation",
         "learning",
+        "limits",
         "model",
         "models",
         "recurrent",
-        "study",
         "with"
       ],
-      "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301299"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "language",
-        "learning",
-        "models",
-        "networks",
-        "transformers",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301322"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "flow",
-        "information",
-        "language",
-        "matched",
-        "models",
-        "predictive",
-        "pruning"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301329"
+      "strength": 8,
+      "discovered_at": "2026-12-18T14:29:17.866350"
     },
     {
       "seed_a": "Mamba (SSM)",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "context",
+        "exact",
         "learning",
-        "long",
+        "limits",
         "models",
         "parallel",
         "target",
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301332"
+      "discovered_at": "2026-12-18T14:29:17.866380"
     },
     {
       "seed_a": "Liquid Networks",
@@ -99,7 +68,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301346"
+      "discovered_at": "2026-12-18T14:29:17.866393"
     },
     {
       "seed_a": "Liquid Networks",
@@ -115,7 +84,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301349"
+      "discovered_at": "2026-12-18T14:29:17.866397"
     },
     {
       "seed_a": "Liquid Networks",
@@ -131,7 +100,7 @@
         "world"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301360"
+      "discovered_at": "2026-12-18T14:29:17.866407"
     },
     {
       "seed_a": "HTM",
@@ -147,7 +116,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301370"
+      "discovered_at": "2026-12-18T14:29:17.866417"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -163,7 +132,37 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T07:26:41.301416"
+      "discovered_at": "2026-12-18T14:29:17.866461"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "framework",
+        "networks",
+        "plasticity",
+        "training",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-18T14:29:17.866438"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "fields",
+        "generation",
+        "networks",
+        "neural",
+        "prediction",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-18T14:29:17.866448"
     }
   ],
   "total_seeds": 10
