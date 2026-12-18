@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T20:05:45.691577",
+  "timestamp": "2026-12-18T01:05:26.946253",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,41 +19,7 @@
         "space"
       ],
       "strength": 14,
-      "discovered_at": "2026-12-17T20:05:45.691398"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "continuous",
-        "diffusion",
-        "does",
-        "dynamic",
-        "foundation",
-        "graph",
-        "heterogeneous",
-        "latent"
-      ],
-      "strength": 9,
-      "discovered_at": "2026-12-17T20:05:45.691446"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "flow",
-        "information",
-        "language",
-        "matched",
-        "models",
-        "pruning",
-        "transformers"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-17T20:05:45.691411"
+      "discovered_at": "2026-12-18T01:05:26.946051"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -70,7 +36,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-17T20:05:45.691415"
+      "discovered_at": "2026-12-18T01:05:26.946068"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -86,7 +52,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691374"
+      "discovered_at": "2026-12-18T01:05:26.946031"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -102,7 +68,23 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691402"
+      "discovered_at": "2026-12-18T01:05:26.946055"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "flow",
+        "information",
+        "language",
+        "matched",
+        "models",
+        "predictive",
+        "pruning"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-18T01:05:26.946064"
     },
     {
       "seed_a": "Liquid Networks",
@@ -118,7 +100,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691433"
+      "discovered_at": "2026-12-18T01:05:26.946084"
     },
     {
       "seed_a": "Liquid Networks",
@@ -134,7 +116,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691437"
+      "discovered_at": "2026-12-18T01:05:26.946088"
     },
     {
       "seed_a": "HTM",
@@ -150,7 +132,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691464"
+      "discovered_at": "2026-12-18T01:05:26.946113"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -166,7 +148,22 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-17T20:05:45.691524"
+      "discovered_at": "2026-12-18T01:05:26.946167"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "detection",
+        "flow",
+        "learning",
+        "spectral",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-18T01:05:26.946040"
     }
   ],
   "total_seeds": 10

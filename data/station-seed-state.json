@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 977,
+  "_rotation_idx": 978,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 133,
@@ -6782,18 +6782,9 @@
   },
   "moe": {
     "name": "Mixture of Experts",
-    "total_papers_found": 162,
-    "watering_count": 92,
+    "total_papers_found": 167,
+    "watering_count": 93,
     "history": [
-      {
-        "timestamp": "2026-08-22T14:09:34.842889",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T10:11:22.837312",
         "papers_found": 0,
@@ -7803,6 +7794,37 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-18T01:05:21.172718",
+        "papers_found": 5,
+        "duplicates": 2,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 2.0,
+        "high_relevance": 5,
+        "papers": [
+          {
+            "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+            "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing sof",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.27039v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+            "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Existing methods for promoting diversity rely on co-training the experts and are thus",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.25509v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+            "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts, yet independently optimized biases do not explicitly share recovery parameters",
+            "published": "2026-12-15",
+            "url": "http://arxiv.org/abs/2612.24643v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -7814,7 +7836,7 @@
       "switch transformer",
       "deepseek"
     ],
-    "last_watered": "2026-12-06T18:21:27.098070"
+    "last_watered": "2026-12-18T01:05:21.172711"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
