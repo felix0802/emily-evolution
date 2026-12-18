@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 980,
+  "_rotation_idx": 981,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -8884,18 +8884,9 @@
   },
   "gnn": {
     "name": "Graph Neural Networks",
-    "total_papers_found": 180,
-    "watering_count": 92,
+    "total_papers_found": 181,
+    "watering_count": 93,
     "history": [
-      {
-        "timestamp": "2026-08-21T02:53:20.561165",
-        "papers_found": 0,
-        "duplicates": 6,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-21T22:11:12.542705",
         "papers_found": 0,
@@ -9789,6 +9780,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-18T20:12:00.354245",
+        "papers_found": 1,
+        "duplicates": 3,
+        "irrelevant_filtered": 6,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+            "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover $X^T Y$ from the polarized Gram map for matrices with $s\\ge 2$ rows and $d\\ge 3$ columns. For regrouped $N$-fold tensor powers with $",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.25854v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -9800,6 +9808,6 @@
       "node embedding",
       "graph transformer"
     ],
-    "last_watered": "2026-11-29T22:19:13.651832"
+    "last_watered": "2026-12-18T20:12:00.354239"
   }
 }

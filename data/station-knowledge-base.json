@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-09T20:14:31.078600",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "learning",
-        "reliability",
-        "neural",
-        "search",
-        "histories",
-        "physics",
-        "predictive",
-        "data",
-        "supervised",
-        "self"
-      ],
-      "arxiv_strategies": [
-        "搜索: neural architecture",
-        "搜索: self-supervised learning",
-        "搜索: multi-agent system"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 10,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Mamba (SSM)",
-        "papers_found": 5
-      }
-    },
-    {
       "timestamp": "2026-11-10T03:52:35.543465",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Mamba (SSM)",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-18T20:12:05.033978",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "distillation",
+        "fixed",
+        "attention",
+        "cache",
+        "symmetry",
+        "equivariant",
+        "graph",
+        "learning",
+        "domain",
+        "green"
+      ],
+      "arxiv_strategies": [
+        "搜索: multi-query attention",
+        "搜索: geometric deep learning",
+        "搜索: knowledge distillation"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 21,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Graph Neural Networks",
+        "papers_found": 4
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-18T14:29:17.850612",
+  "last_updated": "2026-12-18T20:12:05.033993",
   "evolution_summary": {
     "total_adopted": 472,
     "adopted_list": [
@@ -5216,8 +5216,8 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "watering": 92,
-        "papers": 180
+        "watering": 93,
+        "papers": 181
       }
     },
     "seed_metrics": {
@@ -5324,15 +5324,15 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "new_papers": 180,
+        "new_papers": 181,
         "keywords_matched": [
+          "geometric",
           "graph attention",
           "graph neural",
-          "geometric",
-          "gnn",
-          "message passing",
+          "node embedding",
           "graph transformer",
-          "node embedding"
+          "message passing",
+          "gnn"
         ],
         "high_relevance_total": 83,
         "avg_relevance_latest": 1.0,
@@ -5367,6 +5367,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-18T14:29:17.854282"
+    "last_evolution": "2026-12-18T20:12:05.037558"
   }
 }
