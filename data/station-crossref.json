@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T01:05:26.946253",
+  "timestamp": "2026-12-18T07:26:41.301458",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,24 +19,7 @@
         "space"
       ],
       "strength": 14,
-      "discovered_at": "2026-12-18T01:05:26.946051"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "context",
-        "language",
-        "long",
-        "models",
-        "parallel",
-        "target",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-18T01:05:26.946068"
+      "discovered_at": "2026-12-18T07:26:41.301318"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -52,7 +35,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946031"
+      "discovered_at": "2026-12-18T07:26:41.301299"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -68,7 +51,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946055"
+      "discovered_at": "2026-12-18T07:26:41.301322"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -84,7 +67,23 @@
         "pruning"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946064"
+      "discovered_at": "2026-12-18T07:26:41.301329"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "learning",
+        "long",
+        "models",
+        "parallel",
+        "target",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-18T07:26:41.301332"
     },
     {
       "seed_a": "Liquid Networks",
@@ -100,7 +99,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946084"
+      "discovered_at": "2026-12-18T07:26:41.301346"
     },
     {
       "seed_a": "Liquid Networks",
@@ -116,7 +115,23 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946088"
+      "discovered_at": "2026-12-18T07:26:41.301349"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "generative",
+        "learning",
+        "limits",
+        "models",
+        "time",
+        "with",
+        "world"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-18T07:26:41.301360"
     },
     {
       "seed_a": "HTM",
@@ -132,38 +147,23 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946113"
+      "discovered_at": "2026-12-18T07:26:41.301370"
     },
     {
       "seed_a": "Non-Transformer Arch",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "attention",
         "calibration",
-        "fast",
+        "exact",
         "guided",
+        "learning",
         "models",
         "serving",
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-18T01:05:26.946167"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "detection",
-        "flow",
-        "learning",
-        "spectral",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-18T01:05:26.946040"
+      "discovered_at": "2026-12-18T07:26:41.301416"
     }
   ],
   "total_seeds": 10

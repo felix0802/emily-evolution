@@ -7043,6 +7043,36 @@
         ],
         "decided_at": "2026-12-18T01:05:26.909978"
       }
+    },
+    {
+      "id": "llm-lagged-causal-discovery-under-",
+      "name": "Lagged Causal Discovery under Latent Confounding",
+      "adopted_at": "2026-12-18T07:26:37.863100",
+      "decision": {
+        "tech_id": "llm-lagged-causal-discovery-under-",
+        "tech_name": "Lagged Causal Discovery under Latent Confounding",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-18T07:26:37.860364"
+      }
+    },
+    {
+      "id": "llm-temporal-relevance-attribution",
+      "name": "Temporal Relevance Attribution for Clinical Time Series",
+      "adopted_at": "2026-12-18T07:26:37.863127",
+      "decision": {
+        "tech_id": "llm-temporal-relevance-attribution",
+        "tech_name": "Temporal Relevance Attribution for Clinical Time Series",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-18T07:26:37.860623"
+      }
     }
   ],
   "history": [
@@ -9859,6 +9889,18 @@
       "tech_id": "llm-多阶-so(3)-旋转-gram-几何与可微黎曼高斯-牛顿解",
       "tech_name": "多阶 SO(3) 旋转 Gram 几何与可微黎曼高斯-牛顿解码",
       "timestamp": "2026-12-18T01:05:26.913391"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-lagged-causal-discovery-under-",
+      "tech_name": "Lagged Causal Discovery under Latent Confounding",
+      "timestamp": "2026-12-18T07:26:37.863108"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-temporal-relevance-attribution",
+      "tech_name": "Temporal Relevance Attribution for Clinical Time Series",
+      "timestamp": "2026-12-18T07:26:37.863128"
     }
   ]
 }
