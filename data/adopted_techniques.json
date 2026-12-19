@@ -7163,6 +7163,21 @@
         ],
         "decided_at": "2026-12-19T13:40:39.332721"
       }
+    },
+    {
+      "id": "llm-分布式追踪图表示学习",
+      "name": "分布式追踪图表示学习",
+      "adopted_at": "2026-12-19T20:47:23.537941",
+      "decision": {
+        "tech_id": "llm-分布式追踪图表示学习",
+        "tech_name": "分布式追踪图表示学习",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-19T20:47:23.535154"
+      }
     }
   ],
   "history": [
@@ -10027,6 +10042,12 @@
       "tech_id": "auto-grpo",
       "tech_name": "Grpo",
       "timestamp": "2026-12-19T13:40:39.335709"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-分布式追踪图表示学习",
+      "tech_name": "分布式追踪图表示学习",
+      "timestamp": "2026-12-19T20:47:23.537948"
     }
   ]
 }

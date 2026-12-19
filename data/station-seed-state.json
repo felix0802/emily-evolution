@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 985,
+  "_rotation_idx": 986,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -4975,18 +4975,9 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_papers_found": 71,
-    "watering_count": 100,
+    "total_papers_found": 72,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-24T22:13:02.580738",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-25T18:20:39.896563",
         "papers_found": 2,
@@ -5714,6 +5705,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-19T20:47:19.140908",
+        "papers_found": 1,
+        "duplicates": 8,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+            "summary": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their ",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.25948v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5723,7 +5731,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-17T01:11:26.815287"
+    "last_watered": "2026-12-19T20:47:19.140904"
   },
   "continual-learning": {
     "name": "Continual Learning",

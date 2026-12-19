@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T17:57:51.691005",
+  "timestamp": "2026-12-19T20:47:23.561940",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "state"
       ],
       "strength": 13,
-      "discovered_at": "2026-12-19T17:57:51.690842"
+      "discovered_at": "2026-12-19T20:47:23.561819"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -35,7 +35,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T17:57:51.690859"
+      "discovered_at": "2026-12-19T20:47:23.561831"
     },
     {
       "seed_a": "Liquid Networks",
@@ -51,7 +51,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T17:57:51.690868"
+      "discovered_at": "2026-12-19T20:47:23.561837"
     },
     {
       "seed_a": "Liquid Networks",
@@ -67,7 +67,7 @@
         "world"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T17:57:51.690892"
+      "discovered_at": "2026-12-19T20:47:23.561854"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -83,7 +83,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T17:57:51.690956"
+      "discovered_at": "2026-12-19T20:47:23.561903"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -99,7 +99,38 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T17:57:51.690961"
+      "discovered_at": "2026-12-19T20:47:23.561907"
+    },
+    {
+      "seed_a": "Few-Shot Learning",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "decoding",
+        "distributions",
+        "learning",
+        "models",
+        "molecular",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-19T20:47:23.561916"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Few-Shot Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "classification",
+        "cross",
+        "learning",
+        "models",
+        "networks",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-19T20:47:23.561822"
     },
     {
       "seed_a": "Liquid Networks",
@@ -114,7 +145,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T17:57:51.690876"
+      "discovered_at": "2026-12-19T20:47:23.561843"
     },
     {
       "seed_a": "HTM",
@@ -129,37 +160,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T17:57:51.690903"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "guided",
-        "learning",
-        "matching",
-        "online",
-        "time",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-19T17:57:51.690918"
-    },
-    {
-      "seed_a": "Few-Shot Learning",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "distributions",
-        "learning",
-        "models",
-        "molecular",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-19T17:57:51.690973"
+      "discovered_at": "2026-12-19T20:47:23.561863"
     }
   ],
   "total_seeds": 10
