@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 982,
+  "_rotation_idx": 983,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -1955,40 +1955,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 192,
-    "watering_count": 103,
+    "total_papers_found": 194,
+    "watering_count": 104,
     "history": [
-      {
-        "timestamp": "2026-08-26T08:28:20.479828",
-        "papers_found": 6,
-        "duplicates": 1,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.17,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Optimal Alternating Regret for Online Learning and Games",
-            "summary": "We settle the minimax-optimal alternating regret, a regret notion motivated by alternating learning dynamics in games, for both online linear optimization (OLO) and online convex optimization (OCO).   For OLO over the probability simplex $Δ_d$, we give an algorithm with $O(\\log d)$ alternating regre",
-            "published": "2026-08-25",
-            "url": "http://arxiv.org/abs/2608.24731v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Single State Update Predictive Coding training for Time Series Forecasting and Anomaly Detection",
-            "summary": "Predictive Coding (PC) is a neural learning paradigm that enables parallelizable neural network layer updates. However, the main bottleneck of PC Networks (PCN) is the sequential backwards error propagation. To tackle this, we introduce a training technique that pairs a Generative PCN with a support",
-            "published": "2026-08-25",
-            "url": "http://arxiv.org/abs/2608.24697v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "When Similarity Is Interaction-Driven: Quantum Kernels for Regime-Sensitive Learning",
-            "summary": "Similarity in many decision systems is governed not by distance alone but by interactions among variables. In fraud and anomaly detection, small local perturbations can cross interaction-sensitive decision boundaries while leaving ambient distance almost unchanged. Motivated by this setting, we intr",
-            "published": "2026-08-25",
-            "url": "http://arxiv.org/abs/2608.24631v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-28T13:27:14.715130",
         "papers_found": 4,
@@ -3028,6 +2997,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-19T07:08:05.433344",
+        "papers_found": 2,
+        "duplicates": 0,
+        "irrelevant_filtered": 8,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Order-Invariant Online Learning Forces an Exponential Family",
+            "summary": "In machine learning, one of the main remaining challenges is how to learn sequentially. When data is exchangeable, the order in which it arrives carries no information, so an ideal online learner should reach the same state whatever the data ordering. We ask when online natural-gradient descent, a c",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.28764v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+            "summary": "Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. Over $T$ rounds with $N$ experts, standard algorithms such as multiplicative weights achieve the optimal regret $O(\\sqrt{T\\log N})$ relative to the best expert in hindsight. We ask: how ",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.28113v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3042,7 +3035,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-17T07:52:06.561253"
+    "last_watered": "2026-12-19T07:08:05.433339"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
