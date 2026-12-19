@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 983,
+  "_rotation_idx": 984,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -3039,26 +3039,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 100,
-    "watering_count": 102,
+    "total_papers_found": 101,
+    "watering_count": 103,
     "history": [
-      {
-        "timestamp": "2026-08-26T10:22:35.393470",
-        "papers_found": 1,
-        "duplicates": 8,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "ORBITALIF: An Efficient Spiking Federated Learning Framework for Onboard Cloud Removal",
-            "summary": "Low-earth-orbit (LEO) satellites enable high-resolution, large-scale Earth observation for applications such as disaster monitoring and environmental surveillance. However, cloud coverage often obscures the Earth's surface, and conventional cloud-removal pipelines that download cloudy images to grou",
-            "published": "2026-08-25",
-            "url": "http://arxiv.org/abs/2608.24073v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-28T23:15:24.581374",
         "papers_found": 1,
@@ -3918,6 +3901,23 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-19T13:40:31.852504",
+        "papers_found": 1,
+        "duplicates": 7,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 2.0,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
+            "summary": "Artificial neural networks (ANNs) have achieved strong performance, but their dense multiply-and-accumulate operations, frequent memory access, and high-precision arithmetic limit efficiency on resource-constrained platforms. Spiking neural networks (SNNs) provide an event-driven alternative, and te",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.27665v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3926,7 +3926,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-17T20:05:40.329115"
+    "last_watered": "2026-12-19T13:40:31.852498"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

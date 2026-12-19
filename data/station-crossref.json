@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T07:08:10.504056",
+  "timestamp": "2026-12-19T13:40:41.567234",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "recurrent"
       ],
       "strength": 15,
-      "discovered_at": "2026-12-19T07:08:10.503921"
+      "discovered_at": "2026-12-19T13:40:41.567103"
     },
     {
       "seed_a": "HTM",
@@ -36,7 +36,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-19T07:08:10.503972"
+      "discovered_at": "2026-12-19T13:40:41.567152"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -52,7 +52,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T07:08:10.503935"
+      "discovered_at": "2026-12-19T13:40:41.567117"
     },
     {
       "seed_a": "Liquid Networks",
@@ -68,7 +68,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T07:08:10.503942"
+      "discovered_at": "2026-12-19T13:40:41.567123"
     },
     {
       "seed_a": "Liquid Networks",
@@ -84,7 +84,7 @@
         "world"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T07:08:10.503962"
+      "discovered_at": "2026-12-19T13:40:41.567142"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -100,7 +100,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T07:08:10.504017"
+      "discovered_at": "2026-12-19T13:40:41.567194"
     },
     {
       "seed_a": "Liquid Networks",
@@ -115,7 +115,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T07:08:10.503949"
+      "discovered_at": "2026-12-19T13:40:41.567130"
     },
     {
       "seed_a": "HTM",
@@ -130,22 +130,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T07:08:10.503984"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Few-Shot Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "context",
-        "framework",
-        "networks",
-        "plasticity",
-        "training",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-19T07:08:10.503994"
+      "discovered_at": "2026-12-19T13:40:41.567165"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -160,7 +145,22 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T07:08:10.504020"
+      "discovered_at": "2026-12-19T13:40:41.567198"
+    },
+    {
+      "seed_a": "Few-Shot Learning",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "context",
+        "distributions",
+        "learning",
+        "models",
+        "molecular",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-19T13:40:41.567208"
     }
   ],
   "total_seeds": 10
