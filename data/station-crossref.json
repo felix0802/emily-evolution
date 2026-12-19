@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T13:40:41.567234",
+  "timestamp": "2026-12-19T17:57:51.691005",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -9,34 +9,17 @@
         "state space"
       ],
       "shared_paper_concepts": [
-        "channel",
         "efficient",
         "exact",
         "fast",
         "learning",
         "memory",
         "models",
-        "recurrent"
+        "space",
+        "state"
       ],
-      "strength": 15,
-      "discovered_at": "2026-12-19T13:40:41.567103"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "gated",
-        "graph",
-        "guided",
-        "learning",
-        "optimal",
-        "representation",
-        "with"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-19T13:40:41.567152"
+      "strength": 13,
+      "discovered_at": "2026-12-19T17:57:51.690842"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -52,7 +35,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T13:40:41.567117"
+      "discovered_at": "2026-12-19T17:57:51.690859"
     },
     {
       "seed_a": "Liquid Networks",
@@ -68,7 +51,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T13:40:41.567123"
+      "discovered_at": "2026-12-19T17:57:51.690868"
     },
     {
       "seed_a": "Liquid Networks",
@@ -84,7 +67,7 @@
         "world"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T13:40:41.567142"
+      "discovered_at": "2026-12-19T17:57:51.690892"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -92,15 +75,31 @@
       "shared_keywords": [],
       "shared_paper_concepts": [
         "calibration",
+        "context",
         "exact",
         "guided",
         "learning",
         "models",
-        "serving",
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T13:40:41.567194"
+      "discovered_at": "2026-12-19T17:57:51.690956"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "bounded",
+        "graph",
+        "part",
+        "tensor",
+        "token",
+        "with"
+      ],
+      "strength": 7,
+      "discovered_at": "2026-12-19T17:57:51.690961"
     },
     {
       "seed_a": "Liquid Networks",
@@ -111,11 +110,26 @@
         "graph",
         "latent",
         "learning",
-        "recurrent",
+        "training",
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T13:40:41.567130"
+      "discovered_at": "2026-12-19T17:57:51.690876"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "gated",
+        "graph",
+        "guided",
+        "learning",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-19T17:57:51.690903"
     },
     {
       "seed_a": "HTM",
@@ -130,22 +144,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T13:40:41.567165"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "bounded",
-        "graph",
-        "part",
-        "tensor",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-19T13:40:41.567198"
+      "discovered_at": "2026-12-19T17:57:51.690918"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -160,7 +159,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T13:40:41.567208"
+      "discovered_at": "2026-12-19T17:57:51.690973"
     }
   ],
   "total_seeds": 10

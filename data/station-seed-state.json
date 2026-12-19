@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 984,
+  "_rotation_idx": 985,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -3930,33 +3930,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 121,
-    "watering_count": 102,
+    "total_papers_found": 123,
+    "watering_count": 103,
     "history": [
-      {
-        "timestamp": "2026-08-25T16:21:59.655056",
-        "papers_found": 2,
-        "duplicates": 4,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Dual-Scale State-Space Modeling with Speaker-Wise Dynamic CRF for Speech Emotion Recognition in Conversation",
-            "summary": "Conversational speech emotion recognition must reconcile acoustic evidence across temporal scales with two interaction processes: cross-speaker contextual influence and within-speaker emotion evolution. We propose DSSM-CRF, an audio-only architecture that explicitly separates these processes. Bidire",
-            "published": "2026-08-23",
-            "url": "http://arxiv.org/abs/2608.22399v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "SANE: State Anomaly Neutralization for Stable Extreme-Context Delta-Rule Models",
-            "summary": "Delta-Rule recurrent models maintain a fixed-size state, enabling $O(1)$ inference memory but potentially becoming unstable under extreme-context extrapolation. By tracking RWKV-7 over sequences of up to 100M tokens, we empirically identify a distinct failure pattern: \\textbf{localized norm explosio",
-            "published": "2026-08-23",
-            "url": "http://arxiv.org/abs/2608.22354v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T12:23:43.214985",
         "papers_found": 1,
@@ -4959,6 +4935,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-19T17:57:47.377814",
+        "papers_found": 2,
+        "duplicates": 7,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+            "summary": "Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and look",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.28227v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers",
+            "summary": "Linear-attention language models compress their input into a fixed-size state and while processing tokens must decide what information to retain. Such compressed attention models are particularly attractive for long form generation as in agentic workloads. An advance hint or question, as is availabl",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.25687v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4971,7 +4971,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-16T18:29:29.468213"
+    "last_watered": "2026-12-19T17:57:47.377808"
   },
   "few-shot": {
     "name": "Few-Shot Learning",
