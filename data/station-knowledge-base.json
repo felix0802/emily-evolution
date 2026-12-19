@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-10T03:52:35.543465",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "graph",
-        "world",
-        "data",
-        "global",
-        "learning",
-        "equivariant",
-        "readout",
-        "universal",
-        "approximation",
-        "message"
-      ],
-      "arxiv_strategies": [
-        "搜索: graph neural network",
-        "搜索: transfer learning",
-        "搜索: world model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 18,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "Liquid Networks",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-10T11:54:51.598164",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Graph Neural Networks",
         "papers_found": 4
       }
+    },
+    {
+      "timestamp": "2026-12-19T00:56:59.007035",
+      "arxiv_papers_count": 16,
+      "arxiv_top_keywords": [
+        "video",
+        "adaptive",
+        "tokens",
+        "world",
+        "defect",
+        "reanchoring",
+        "joint",
+        "diffusion",
+        "discrete",
+        "token"
+      ],
+      "arxiv_strategies": [
+        "cs.AI 最新",
+        "cs.LG 最新",
+        "cs.CL 最新"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "automatic-speech-recognition",
+        "feature-extraction",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 18,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Liquid Networks",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-18T20:12:05.033993",
+  "last_updated": "2026-12-19T00:56:59.007050",
   "evolution_summary": {
-    "total_adopted": 472,
+    "total_adopted": 473,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5166,7 +5166,8 @@
       "多阶 SO(3) 旋转 Gram 几何与可微黎曼高斯-牛顿解码",
       "Lagged Causal Discovery under Latent Confounding",
       "Temporal Relevance Attribution for Clinical Time Series",
-      "KV Cache Eviction"
+      "KV Cache Eviction",
+      "Defect-Adaptive Reanchoring"
     ],
     "seeds": {
       "mamba": {
@@ -5176,8 +5177,8 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "watering": 103,
-        "papers": 177
+        "watering": 104,
+        "papers": 178
       },
       "htm": {
         "name": "HTM",
@@ -5263,16 +5264,16 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "new_papers": 172,
+        "new_papers": 173,
         "keywords_matched": [
-          "ltc",
           "continuous-time",
           "liquid time",
           "ode",
-          "liquid neural"
+          "liquid neural",
+          "ltc"
         ],
         "high_relevance_total": 62,
-        "avg_relevance_latest": 1.43,
+        "avg_relevance_latest": 1.0,
         "best_papers_count": 2
       },
       "htm": {
@@ -5367,6 +5368,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-18T20:12:05.037558"
+    "last_evolution": "2026-12-19T00:56:59.011685"
   }
 }

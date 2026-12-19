@@ -7088,6 +7088,21 @@
         ],
         "decided_at": "2026-12-18T14:29:17.836065"
       }
+    },
+    {
+      "id": "llm-defect-adaptive-reanchoring",
+      "name": "Defect-Adaptive Reanchoring",
+      "adopted_at": "2026-12-19T00:56:58.993311",
+      "decision": {
+        "tech_id": "llm-defect-adaptive-reanchoring",
+        "tech_name": "Defect-Adaptive Reanchoring",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-19T00:56:58.989703"
+      }
     }
   ],
   "history": [
@@ -9922,6 +9937,12 @@
       "tech_id": "llm-kv-cache-eviction",
       "tech_name": "KV Cache Eviction",
       "timestamp": "2026-12-18T14:29:17.838999"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-defect-adaptive-reanchoring",
+      "tech_name": "Defect-Adaptive Reanchoring",
+      "timestamp": "2026-12-19T00:56:58.993317"
     }
   ]
 }

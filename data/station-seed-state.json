@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 981,
+  "_rotation_idx": 982,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -947,26 +947,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 177,
-    "watering_count": 103,
+    "total_papers_found": 178,
+    "watering_count": 104,
     "history": [
-      {
-        "timestamp": "2026-08-26T06:25:21.206962",
-        "papers_found": 1,
-        "duplicates": 4,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "The Loss Floor of Denoising Score Matching: Fisher Geometry from Schrödinger Bridges",
-            "summary": "Denoising score matching trains diffusion models by regressing onto a conditional score, although generation ultimately requires the marginal score. The two objectives share the same population minimizer, but the conditional target remains random at fixed noisy state and introduces an irreducible ex",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.23916v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-28T01:50:09.748274",
         "papers_found": 0,
@@ -1942,6 +1925,23 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-19T00:56:55.251159",
+        "papers_found": 1,
+        "duplicates": 5,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series",
+            "summary": "Diffusion- and flow-based generative models for time series operate on the raw sequence, requiring expensive sequence architectures and a fully observed, regular grid. We propose Legendre Flow Matching (LFM), which models the distribution of time-series windows in the coefficient space of a truncate",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.26460v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1951,7 +1951,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-16T06:50:05.853437"
+    "last_watered": "2026-12-19T00:56:55.251152"
   },
   "htm": {
     "name": "HTM",
