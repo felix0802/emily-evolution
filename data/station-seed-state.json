@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 986,
+  "_rotation_idx": 987,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -5735,26 +5735,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 204,
-    "watering_count": 98,
+    "total_papers_found": 207,
+    "watering_count": 99,
     "history": [
-      {
-        "timestamp": "2026-08-24T04:33:34.890802",
-        "papers_found": 1,
-        "duplicates": 6,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "SPARCL: Spectral Partitioned Analytic Continual Learning",
-            "summary": "Analytic continual learning has emerged as a strong exemplar-free alternative to gradient-based class-incremental learning because it replaces iterative optimization with closed-form ridge updates. Yet the usual forgetting narrative, centered on stochastic gradient overwriting, does not explain why ",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21307v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T00:31:36.198918",
         "papers_found": 0,
@@ -6777,6 +6760,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-20T00:13:14.103201",
+        "papers_found": 3,
+        "duplicates": 5,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning",
+            "summary": "Federated Continual Learning (FCL) extends federated learning to evolving local data streams, but existing methods largely assume comparable task progression across clients. In realistic edge environments, heterogeneous task workloads cause clients to advance through continual learning at different ",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.28849v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+            "summary": "We formalised the definitions and results of our ICML 2020 paper in Lean 4 with Mathlib and checked every proof. Under the paper's Definition 5, an optimal continual learning (CL) algorithm exists if and only if the tasks' solution sets have the finite intersection property. As a result, the hardnes",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.28835v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "End-to-End Test-Time Training for Object Navigation",
+            "summary": "We study object navigation from the perspective of continual learning at test time, where a robot operates in a single unseen environment revealed upon deployment and receives tasks sequentially in an online stream. DAgger, an interactive imitation learning method, has become an important means of p",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.27496v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6786,7 +6800,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-17T14:43:01.957347"
+    "last_watered": "2026-12-20T00:13:14.103195"
   },
   "moe": {
     "name": "Mixture of Experts",

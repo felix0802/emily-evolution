@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T20:47:23.561940",
+  "timestamp": "2026-12-20T00:13:18.415345",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,24 @@
         "state"
       ],
       "strength": 13,
-      "discovered_at": "2026-12-19T20:47:23.561819"
+      "discovered_at": "2026-12-20T00:13:18.415181"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "class",
+        "experts",
+        "learning",
+        "optimal",
+        "time",
+        "what",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-20T00:13:18.415250"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -35,7 +52,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561831"
+      "discovered_at": "2026-12-20T00:13:18.415198"
     },
     {
       "seed_a": "Liquid Networks",
@@ -51,7 +68,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561837"
+      "discovered_at": "2026-12-20T00:13:18.415207"
     },
     {
       "seed_a": "Liquid Networks",
@@ -67,7 +84,7 @@
         "world"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561854"
+      "discovered_at": "2026-12-20T00:13:18.415230"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -83,7 +100,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561903"
+      "discovered_at": "2026-12-20T00:13:18.415296"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -99,7 +116,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561907"
+      "discovered_at": "2026-12-20T00:13:18.415300"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -115,7 +132,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-19T20:47:23.561916"
+      "discovered_at": "2026-12-20T00:13:18.415312"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -130,7 +147,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T20:47:23.561822"
+      "discovered_at": "2026-12-20T00:13:18.415186"
     },
     {
       "seed_a": "Liquid Networks",
@@ -145,22 +162,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-19T20:47:23.561843"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "gated",
-        "graph",
-        "guided",
-        "learning",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-19T20:47:23.561863"
+      "discovered_at": "2026-12-20T00:13:18.415214"
     }
   ],
   "total_seeds": 10
