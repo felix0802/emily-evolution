@@ -97111,7 +97111,37 @@
         "training"
       ],
       "first_seen_round": 618
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.27681v1",
+      "title": "NuXS: Efficient Execution of Adaptive-Compute MoEs",
+      "arxiv_id": "2612.27681",
+      "tokens": [
+        "adaptive",
+        "compute",
+        "execution",
+        "moes",
+        "nuxs"
+      ],
+      "first_seen_round": 619
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.27657v1",
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "arxiv_id": "2612.27657",
+      "tokens": [
+        "block",
+        "bound",
+        "design",
+        "diffusion",
+        "expert",
+        "explosion",
+        "language",
+        "moe",
+        "phase"
+      ],
+      "first_seen_round": 619
     }
   ],
-  "total_unique": 6091
+  "total_unique": 6093
 }

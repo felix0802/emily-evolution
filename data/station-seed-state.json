@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 987,
+  "_rotation_idx": 988,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -6804,18 +6804,9 @@
   },
   "moe": {
     "name": "Mixture of Experts",
-    "total_papers_found": 167,
-    "watering_count": 93,
+    "total_papers_found": 169,
+    "watering_count": 94,
     "history": [
-      {
-        "timestamp": "2026-08-23T10:11:22.837312",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T06:32:08.660669",
         "papers_found": 1,
@@ -7847,6 +7838,30 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-20T07:16:16.342978",
+        "papers_found": 2,
+        "duplicates": 4,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 2.5,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "NuXS: Efficient Execution of Adaptive-Compute MoEs",
+            "summary": "Mixture-of-experts (MoE) transformers scale model capacity without a proportional increase in active parameters. Standard top-K routing assigns K experts to every token, but growing evidence favors adaptive routing, which allocates computation according to the input. With adaptive routing, wall-time",
+            "published": "2026-12-17",
+            "url": "http://arxiv.org/abs/2612.27681v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+            "summary": "Block diffusion language models (BDLMs) generate blocks autoregressively and use bidirectional attention to denoise the tokens within each block in parallel. A standard way to increase model capacity is to use a mixture of experts (MoE).   During block decoding, the router selects experts separately",
+            "published": "2026-12-16",
+            "url": "http://arxiv.org/abs/2612.27657v1",
+            "seed_match_score": 3
+          }
+        ]
       }
     ],
     "keywords": [
@@ -7858,7 +7873,7 @@
       "switch transformer",
       "deepseek"
     ],
-    "last_watered": "2026-12-18T01:05:21.172711"
+    "last_watered": "2026-12-20T07:16:16.342972"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
