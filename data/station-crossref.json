@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T13:53:03.429061",
+  "timestamp": "2026-12-20T18:00:50.946334",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "state"
       ],
       "strength": 13,
-      "discovered_at": "2026-12-20T13:53:03.428901"
+      "discovered_at": "2026-12-20T18:00:50.946156"
     },
     {
       "seed_a": "HTM",
@@ -36,7 +36,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-20T13:53:03.428968"
+      "discovered_at": "2026-12-20T18:00:50.946224"
     },
     {
       "seed_a": "Liquid Networks",
@@ -52,23 +52,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-20T13:53:03.428926"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "bounded",
-        "graph",
-        "part",
-        "tensor",
-        "token",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-20T13:53:03.429018"
+      "discovered_at": "2026-12-20T18:00:50.946181"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -83,7 +67,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-20T13:53:03.428905"
+      "discovered_at": "2026-12-20T18:00:50.946161"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -98,7 +82,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-20T13:53:03.428917"
+      "discovered_at": "2026-12-20T18:00:50.946173"
     },
     {
       "seed_a": "Liquid Networks",
@@ -113,7 +97,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-20T13:53:03.428933"
+      "discovered_at": "2026-12-20T18:00:50.946189"
     },
     {
       "seed_a": "HTM",
@@ -128,7 +112,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-20T13:53:03.428961"
+      "discovered_at": "2026-12-20T18:00:50.946216"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -143,7 +127,22 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-20T13:53:03.428987"
+      "discovered_at": "2026-12-20T18:00:50.946241"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "bounded",
+        "graph",
+        "tensor",
+        "token",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-20T18:00:50.946271"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -157,7 +156,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-20T13:53:03.428882"
+      "discovered_at": "2026-12-20T18:00:50.946136"
     }
   ],
   "total_seeds": 10
