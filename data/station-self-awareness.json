@@ -1,39 +1,5 @@
 [
   {
-    "evolution": 571,
-    "timestamp": "2026-11-28T14:39:27.141617",
-    "checks": {
-      "keyword_staleness": {
-        "score": 0.0,
-        "unique_recent_sets": 5,
-        "status": "healthy"
-      },
-      "adoption_rate": {
-        "total_adopted": 437,
-        "discovered_this_round": 18,
-        "status": "healthy",
-        "message": "已采用 437 / 18 个技术"
-      },
-      "seed_growth": {
-        "growing_seeds": 10,
-        "total_seeds": 10,
-        "never_watered": [],
-        "status": "healthy"
-      },
-      "ml_progress": {
-        "improvements_recorded": 50,
-        "status": "healthy"
-      },
-      "paper_inflow": {
-        "this_round": 18,
-        "recent_avg": 17.6,
-        "status": "healthy"
-      }
-    },
-    "overall": "healthy",
-    "summary": "🟢 所有指标正常，进化稳定推进"
-  },
-  {
     "evolution": 572,
     "timestamp": "2026-11-28T22:16:39.939069",
     "checks": {
@@ -1679,6 +1645,40 @@
         "discovered_this_round": 22,
         "status": "healthy",
         "message": "已采用 478 / 22 个技术"
+      },
+      "seed_growth": {
+        "growing_seeds": 10,
+        "total_seeds": 10,
+        "never_watered": [],
+        "status": "healthy"
+      },
+      "ml_progress": {
+        "improvements_recorded": 50,
+        "status": "healthy"
+      },
+      "paper_inflow": {
+        "this_round": 18,
+        "recent_avg": 17.9,
+        "status": "healthy"
+      }
+    },
+    "overall": "healthy",
+    "summary": "🟢 所有指标正常，进化稳定推进"
+  },
+  {
+    "evolution": 621,
+    "timestamp": "2026-12-20T13:53:03.418153",
+    "checks": {
+      "keyword_staleness": {
+        "score": 0.0,
+        "unique_recent_sets": 5,
+        "status": "healthy"
+      },
+      "adoption_rate": {
+        "total_adopted": 478,
+        "discovered_this_round": 21,
+        "status": "healthy",
+        "message": "已采用 478 / 21 个技术"
       },
       "seed_growth": {
         "growing_seeds": 10,
