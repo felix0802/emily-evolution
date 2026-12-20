@@ -1,41 +1,10 @@
 {
-  "_rotation_idx": 990,
+  "_rotation_idx": 991,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
-    "watering_count": 104,
+    "watering_count": 105,
     "history": [
-      {
-        "timestamp": "2026-08-27T16:57:27.486620",
-        "papers_found": 4,
-        "duplicates": 5,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 2.0,
-        "high_relevance": 4,
-        "papers": [
-          {
-            "title": "CrossMambaTuning: Synergistic Spatial and Cross-Layer Adaptation for Machine Vision Compression",
-            "summary": "To reduce deployment cost and retraining overhead, adapting pretrained learned image compression (LIC) models to downstream machine vision tasks has attracted growing attention. However, existing methods typically insert fine-tuning modules independently into frozen backbones, lacking explicit mecha",
-            "published": "2026-08-26",
-            "url": "http://arxiv.org/abs/2608.25568v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "Neither Precision Nor Architecture Alone: Controlled Tests of Failure Remedies for Physics-Informed Neural Networks",
-            "summary": "Physics-Informed Neural Networks (PINNs) frequently fail on stiff or advection-dominated PDEs, and two recent accounts offer competing remedies: switching from FP32 to FP64 to repair an L-BFGS stopping artifact, or replacing the MLP with a state-space-model (SSM) backbone plus sub-sequence alignment",
-            "published": "2026-08-26",
-            "url": "http://arxiv.org/abs/2608.25327v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "Long-Term Behavioral Evaluation for Trusted Collaborator Selection via Bidirectional Mamba",
-            "summary": "Effective selection of trustworthy collaborators is crucial to ensuring the successful completion of collaborative tasks, which requires accurate assessments of both long-term device behavior and short-term collaborative dynamics. Consistent device behavior patterns, which are learned from historica",
-            "published": "2026-08-25",
-            "url": "http://arxiv.org/abs/2608.25232v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-30T07:57:38.314156",
         "papers_found": 0,
@@ -935,6 +904,15 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-20T21:12:04.750765",
+        "papers_found": 0,
+        "duplicates": 7,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -943,7 +921,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-18T14:29:12.873221"
+    "last_watered": "2026-12-20T21:12:04.750758"
   },
   "liquid-networks": {
     "name": "Liquid Networks",
