@@ -193,16 +193,15 @@
   "liquid-networks": {
     "name": "Liquid Networks",
     "total_new_papers": 173,
-    "total_watering": 92,
+    "total_watering": 93,
     "all_keywords_matched": [
-      "continuous-time",
-      "liquid time",
       "ode",
+      "ltc",
+      "liquid time",
       "liquid neural",
-      "ltc"
+      "continuous-time"
     ],
     "avg_relevance_trend": [
-      1.5,
       0.0,
       1.2,
       1.0,
@@ -221,7 +220,8 @@
       1.44,
       1.75,
       1.43,
-      1.0
+      1.0,
+      0.0
     ],
     "high_relevance_total": 62,
     "best_papers": [
@@ -236,7 +236,7 @@
         "published": "2024-01-30"
       }
     ],
-    "last_updated": "2026-12-19T00:56:55.250343"
+    "last_updated": "2026-12-21T00:49:28.439463"
   },
   "htm": {
     "name": "HTM",
