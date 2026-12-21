@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T17:37:14.276574",
+  "timestamp": "2026-12-21T23:52:47.912369",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,14 +10,14 @@
       ],
       "shared_paper_concepts": [
         "exact",
-        "fast",
         "memory",
+        "scaling",
         "space",
         "state",
         "with"
       ],
       "strength": 10,
-      "discovered_at": "2026-12-21T17:37:14.276484"
+      "discovered_at": "2026-12-21T23:52:47.912254"
     },
     {
       "seed_a": "HTM",
@@ -32,7 +32,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-21T17:37:14.276519"
+      "discovered_at": "2026-12-21T23:52:47.912299"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -47,22 +47,37 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-21T17:37:14.276530"
+      "discovered_at": "2026-12-21T23:52:47.912314"
     },
     {
       "seed_a": "Non-Transformer Arch",
-      "seed_b": "Graph Neural Networks",
+      "seed_b": "Continual Learning",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "attention",
-        "bounded",
-        "graph",
-        "tensor",
-        "token",
+        "aligned",
+        "learning",
+        "memory",
+        "space",
+        "training",
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-21T17:37:14.276549"
+      "discovered_at": "2026-12-21T23:52:47.912328"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "exact",
+        "guided",
+        "learning",
+        "models",
+        "native",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2026-12-21T23:52:47.912334"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -76,49 +91,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-21T17:37:14.276539"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "learning",
-        "memory",
-        "space",
-        "training",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-21T17:37:14.276542"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "adaptive",
-        "efficient",
-        "models",
-        "pruning",
-        "transformer"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-21T17:37:14.276544"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "exact",
-        "guided",
-        "learning",
-        "models",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-21T17:37:14.276547"
+      "discovered_at": "2026-12-21T23:52:47.912325"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -132,7 +105,7 @@
         "weights"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-21T17:37:14.276554"
+      "discovered_at": "2026-12-21T23:52:47.912343"
     },
     {
       "seed_a": "HTM",
@@ -145,7 +118,33 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-21T17:37:14.276511"
+      "discovered_at": "2026-12-21T23:52:47.912290"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "graph",
+        "learning",
+        "recurrent",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-21T23:52:47.912293"
+    },
+    {
+      "seed_a": "Spiking Neural Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "prediction",
+        "sparse",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-21T23:52:47.912311"
     }
   ],
   "total_seeds": 10

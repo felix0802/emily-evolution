@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 994,
+  "_rotation_idx": 995,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -3900,26 +3900,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 123,
-    "watering_count": 103,
+    "total_papers_found": 124,
+    "watering_count": 104,
     "history": [
-      {
-        "timestamp": "2026-08-26T12:23:43.214985",
-        "papers_found": 1,
-        "duplicates": 6,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "DiD It in 87 Minutes: A Label-Free Softmax-to-Linear Adaptation of Vision Transformers for Object Detection",
-            "summary": "While linear attention is a compelling mechanism for high-resolution object detection due to its reduced cost for global token mixing, converting the Softmax-attention ViT backbone of a trained detector into a linear-attention one is not a trivial drop-in replacement. Directly swapping the attention",
-            "published": "2026-08-23",
-            "url": "http://arxiv.org/abs/2608.22368v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-29T04:30:59.236140",
         "papers_found": 0,
@@ -4929,6 +4912,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-21T23:52:44.006299",
+        "papers_found": 1,
+        "duplicates": 6,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+            "summary": "Linear attention compresses sequence history into a fixed-size recurrent state, enabling linear-time processing yet bounding long-context recall. Sparse recurrent memory expands state capacity without increasing per-token computation, but row-wise addressing introduces scattered memory accesses that",
+            "published": "2026-12-18",
+            "url": "http://arxiv.org/abs/2612.30355v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4941,7 +4941,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-19T17:57:47.377808"
+    "last_watered": "2026-12-21T23:52:44.006295"
   },
   "few-shot": {
     "name": "Few-Shot Learning",

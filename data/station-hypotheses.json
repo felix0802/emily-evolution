@@ -834,14 +834,14 @@
       "reasoning": "脉冲神经网络中的突触可塑性（如STDP）提供了一种局部、事件驱动的权重更新规则，这与少样本学习所需的快速适应机制在数学上具有相似性：两者都涉及从少量样本中提取可泛化的表示。将可塑性规则作为元学习的内循环，可以利用脉冲时序信息实现高效的单样本或几样本适应，同时保持低能耗和生物可解释性。",
       "arxiv_query": "spiking neural networks few-shot learning synaptic plasticity meta-learning",
       "potential_breakthrough": "实现低功耗、生物合理的少样本学习系统，在边缘设备上仅需少量样本即可快速适应新任务。",
-      "status": "unverified",
-      "verification_rounds": 2,
+      "status": "inconclusive",
+      "verification_rounds": 3,
       "supporting_papers": [],
       "refuting_papers": [],
       "llm_source": "deepseek"
     }
   ],
-  "last_updated": "2026-12-21T17:37:16.276202",
+  "last_updated": "2026-12-21T23:52:49.813711",
   "total_generated": 38,
-  "total_verified": 37
+  "total_verified": 38
 }

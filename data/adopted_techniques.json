@@ -7193,6 +7193,21 @@
         ],
         "decided_at": "2026-12-21T17:37:14.256248"
       }
+    },
+    {
+      "id": "llm-符号回归（symbolic-regression）",
+      "name": "符号回归（Symbolic Regression）",
+      "adopted_at": "2026-12-21T23:52:47.886279",
+      "decision": {
+        "tech_id": "llm-符号回归（symbolic-regression）",
+        "tech_name": "符号回归（Symbolic Regression）",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-21T23:52:47.883183"
+      }
     }
   ],
   "history": [
@@ -10069,6 +10084,12 @@
       "tech_id": "llm-收敛理论对齐的多重网格平滑器学习",
       "tech_name": "收敛理论对齐的多重网格平滑器学习",
       "timestamp": "2026-12-21T17:37:14.258337"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-符号回归（symbolic-regression）",
+      "tech_name": "符号回归（Symbolic Regression）",
+      "timestamp": "2026-12-21T23:52:47.886283"
     }
   ]
 }
