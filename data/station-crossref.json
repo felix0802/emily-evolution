@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T00:49:33.419939",
+  "timestamp": "2026-12-21T08:00:12.117721",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -17,7 +17,7 @@
         "with"
       ],
       "strength": 10,
-      "discovered_at": "2026-12-21T00:49:33.419795"
+      "discovered_at": "2026-12-21T08:00:12.117613"
     },
     {
       "seed_a": "HTM",
@@ -25,31 +25,14 @@
       "shared_keywords": [],
       "shared_paper_concepts": [
         "based",
-        "class",
         "experts",
         "learning",
         "optimal",
-        "time",
         "what",
         "with"
       ],
-      "strength": 8,
-      "discovered_at": "2026-12-21T00:49:33.419852"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "gated",
-        "graph",
-        "guided",
-        "learning",
-        "with"
-      ],
       "strength": 6,
-      "discovered_at": "2026-12-21T00:49:33.419844"
+      "discovered_at": "2026-12-21T08:00:12.117654"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -64,7 +47,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-21T00:49:33.419870"
+      "discovered_at": "2026-12-21T08:00:12.117667"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -79,35 +62,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-21T00:49:33.419900"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "flow",
-        "learning",
-        "matching",
-        "series",
-        "time"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-21T00:49:33.419816"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "guided",
-        "learning",
-        "online",
-        "time",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-21T00:49:33.419860"
+      "discovered_at": "2026-12-21T08:00:12.117689"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -121,7 +76,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-21T00:49:33.419885"
+      "discovered_at": "2026-12-21T08:00:12.117678"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -135,7 +90,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-21T00:49:33.419889"
+      "discovered_at": "2026-12-21T08:00:12.117681"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -149,7 +104,48 @@
         "transformer"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-21T00:49:33.419893"
+      "discovered_at": "2026-12-21T08:00:12.117684"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "exact",
+        "guided",
+        "learning",
+        "models",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-21T08:00:12.117687"
+    },
+    {
+      "seed_a": "Few-Shot Learning",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "conditioned",
+        "language",
+        "models",
+        "pretrained",
+        "weights"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-21T08:00:12.117696"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Spiking Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "model",
+        "networks",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-21T08:00:12.117644"
     }
   ],
   "total_seeds": 10

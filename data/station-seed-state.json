@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 992,
+  "_rotation_idx": 993,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -1933,40 +1933,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 194,
-    "watering_count": 104,
+    "total_papers_found": 197,
+    "watering_count": 105,
     "history": [
-      {
-        "timestamp": "2026-08-28T13:27:14.715130",
-        "papers_found": 4,
-        "duplicates": 0,
-        "irrelevant_filtered": 6,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Compositional Online Learning for Semantic Data Processing Systems",
-            "summary": "An LLM call in a semantic data processing system is expensive enough to dominate query cost, yet slow enough to hide a CPU-side learner's update behind its round-trip. In production, LLM compute accounts for $80-90\\%$ of query cost, and each call costs $10^5-10^7\\times$ a relational predicate. The l",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2608.27244v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "TraceBench: Controlled Evaluation of LLM Agents for Time-Series Root-Cause Attribution",
-            "summary": "LLM agents are increasingly applied to anomaly detection and root-cause analysis in time-series observations collected from real-world systems; however, their performance on these tasks has not been systematically evaluated under controlled conditions. We introduce TraceBench, a simulation-based fra",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2608.27182v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Feature Transformation Enhanced Jacobi Polynomial Graph Filtering for Graph Anomaly Detection",
-            "summary": "In recent years, graph anomaly detection (GAD) based on frequency-domain filtering have achieved promising results. However, existing approaches still face three major challenges: First, they use static basic function to constructed graph filter which cannot effectively adapt to the frequency-domain",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2608.27144v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-30T17:49:19.953717",
         "papers_found": 0,
@@ -2999,6 +2968,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-21T08:00:06.745130",
+        "papers_found": 3,
+        "duplicates": 0,
+        "irrelevant_filtered": 7,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "External Knowledge Augmented Anomaly Detection",
+            "summary": "Anomaly detection is an important problem in pattern classification and data mining. It is often an essential part of many business operations and mission-critical tasks. As the data scales in size and complexity, it is becoming increasingly challenging. Instead of attempting to learn about the unde",
+            "published": "2026-12-18",
+            "url": "http://arxiv.org/abs/2612.31122v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization",
+            "summary": "Graph anomaly detection (GAD) is fundamental to identifying fraudulent and abnormal behaviors in financial and social networks. Unlike node classification, where classes often form relatively coherent distributions, we empirically show that graph anomalies arise from heterogeneous mechanisms and rem",
+            "published": "2026-12-18",
+            "url": "http://arxiv.org/abs/2612.30929v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Dendritic gating and persistent activity enable effective local learning in model recurrent networks",
+            "summary": "Understanding how a network's own dynamics can support effective local learning is a central challenge for modeling cortical learning and for energy-efficient learning in hardware. Here we introduce a rule that is local in space and time and teaches model recurrent networks to reach and hold task-in",
+            "published": "2026-12-18",
+            "url": "http://arxiv.org/abs/2612.30184v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3013,7 +3013,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-19T07:08:05.433339"
+    "last_watered": "2026-12-21T08:00:06.745125"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
