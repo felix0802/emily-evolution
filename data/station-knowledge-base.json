@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-13T18:51:50.469648",
-      "arxiv_papers_count": 15,
-      "arxiv_top_keywords": [
-        "language",
-        "learn",
-        "data",
-        "agents",
-        "agentssl",
-        "mle",
-        "unlabeled",
-        "memory",
-        "next",
-        "task"
-      ],
-      "arxiv_strategies": [
-        "cs.AI 最新",
-        "cs.LG 最新",
-        "cs.CL 最新"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-generation",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 17,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Spiking Neural Networks",
-        "papers_found": 10
-      }
-    },
-    {
       "timestamp": "2026-11-14T00:31:56.751713",
       "arxiv_papers_count": 19,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "HTM",
         "papers_found": 3
       }
+    },
+    {
+      "timestamp": "2026-12-21T17:37:14.265884",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "learning",
+        "neural",
+        "transfer",
+        "world",
+        "data",
+        "state",
+        "regression",
+        "convergence",
+        "problem",
+        "galaxy"
+      ],
+      "arxiv_strategies": [
+        "搜索: graph neural network",
+        "搜索: transfer learning",
+        "搜索: world model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "feature-extraction",
+        "unknown",
+        "time-series-forecasting",
+        "automatic-speech-recognition"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 15,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Spiking Neural Networks",
+        "papers_found": 8
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-21T08:00:12.102891",
+  "last_updated": "2026-12-21T17:37:14.265893",
   "evolution_summary": {
-    "total_adopted": 478,
+    "total_adopted": 479,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5172,7 +5172,8 @@
       "跨阶段执行编排（Cross-Stage Execution Orchestration）",
       "分配敏感价值桥（Allocation-Sensitive Value Bridge）",
       "Grpo",
-      "分布式追踪图表示学习"
+      "分布式追踪图表示学习",
+      "收敛理论对齐的多重网格平滑器学习"
     ],
     "seeds": {
       "mamba": {
@@ -5192,7 +5193,7 @@
       },
       "spiking-nn": {
         "name": "Spiking Neural Networks",
-        "watering": 103,
+        "watering": 104,
         "papers": 101
       },
       "non-transformer": {
@@ -5232,12 +5233,12 @@
         "new_papers": 101,
         "keywords_matched": [
           "neuromorphic",
-          "spike-timing",
           "spiking",
+          "spike-timing",
           "snn"
         ],
         "high_relevance_total": 76,
-        "avg_relevance_latest": 2.0,
+        "avg_relevance_latest": 0.0,
         "best_papers_count": 10
       },
       "few-shot": {
@@ -5373,6 +5374,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-21T08:00:12.106890"
+    "last_evolution": "2026-12-21T17:37:14.268339"
   }
 }
