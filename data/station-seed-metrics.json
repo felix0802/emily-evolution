@@ -477,17 +477,16 @@
   },
   "moe": {
     "name": "Mixture of Experts",
-    "total_new_papers": 169,
-    "total_watering": 83,
+    "total_new_papers": 174,
+    "total_watering": 84,
     "all_keywords_matched": [
       "deepseek",
       "router",
-      "expert routing",
+      "mixture of experts",
       "moe",
-      "mixture of experts"
+      "expert routing"
     ],
     "avg_relevance_trend": [
-      0.0,
       2.33,
       2.0,
       1.67,
@@ -506,9 +505,10 @@
       2.0,
       2.0,
       2.0,
-      2.5
+      2.5,
+      1.8
     ],
-    "high_relevance_total": 122,
+    "high_relevance_total": 126,
     "best_papers": [
       {
         "title": "DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers",
@@ -561,7 +561,7 @@
         "published": "2026-08-15"
       }
     ],
-    "last_updated": "2026-12-20T07:16:16.342238"
+    "last_updated": "2026-12-22T20:04:41.666876"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",

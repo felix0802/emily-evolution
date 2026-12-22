@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 997,
+  "_rotation_idx": 998,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -6789,26 +6789,9 @@
   },
   "moe": {
     "name": "Mixture of Experts",
-    "total_papers_found": 169,
-    "watering_count": 94,
+    "total_papers_found": 174,
+    "watering_count": 95,
     "history": [
-      {
-        "timestamp": "2026-08-24T06:32:08.660669",
-        "papers_found": 1,
-        "duplicates": 7,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Fuzzy-MoE: Interpretable Regime-Conditioned Expert Routing for Non-Stationary Multivariate Time Series Forecasting",
-            "summary": "In non-stationary multivariate time series, different variables and samples often exhibit heterogeneous latent dynamic states, while existing deep forecasting models usually compress them into a unified end-to-end mapping, leading to suboptimal modeling of time-varying dynamics and limited interpret",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.20761v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T02:49:02.421184",
         "papers_found": 4,
@@ -7847,6 +7830,37 @@
             "seed_match_score": 3
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-22T20:04:41.667331",
+        "papers_found": 5,
+        "duplicates": 1,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.8,
+        "high_relevance": 4,
+        "papers": [
+          {
+            "title": "Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference",
+            "summary": "Diffusion language models (DLMs) have emerged as a promising alternative to auto-regressive models with block-wise parallel decoding. However, as DLMs adopt Mixture-of-Experts (MoE) architectures to scale model capacity, the combination of parallel decoding and token-wise routing causes expert explo",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34507v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models",
+            "summary": "Indirect prompt injection (IPI) causes large language models (LLMs) to follow instructions embedded in external data. We investigate the causal pathway through which residual steering suppresses IPI in two mixture-of-experts (MoE) models (gpt-oss-20b and Qwen3-30B-A3B) and one dense model (Qwen3-8B)",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34443v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs",
+            "summary": "Open-weight Mixture-of-Experts (MoE) models can concentrate safety behavior in a small set of neurons within a few experts. GateBreaker-style attacks exploit this concentration: they localize safety neurons by their coordinates in the released weights and prune them, sharply increasing the rate at w",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34079v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -7858,7 +7872,7 @@
       "switch transformer",
       "deepseek"
     ],
-    "last_watered": "2026-12-20T07:16:16.342972"
+    "last_watered": "2026-12-22T20:04:41.667328"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",

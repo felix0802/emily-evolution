@@ -7208,6 +7208,21 @@
         ],
         "decided_at": "2026-12-21T23:52:47.883183"
       }
+    },
+    {
+      "id": "llm-persistent-spatial-memory",
+      "name": "Persistent Spatial Memory",
+      "adopted_at": "2026-12-22T20:04:46.120442",
+      "decision": {
+        "tech_id": "llm-persistent-spatial-memory",
+        "tech_name": "Persistent Spatial Memory",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-22T20:04:46.116952"
+      }
     }
   ],
   "history": [
@@ -10090,6 +10105,12 @@
       "tech_id": "llm-符号回归（symbolic-regression）",
       "tech_name": "符号回归（Symbolic Regression）",
       "timestamp": "2026-12-21T23:52:47.886283"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-persistent-spatial-memory",
+      "tech_name": "Persistent Spatial Memory",
+      "timestamp": "2026-12-22T20:04:46.120450"
     }
   ]
 }
