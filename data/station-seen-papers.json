@@ -97571,7 +97571,147 @@
         "state"
       ],
       "first_seen_round": 626
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.32638v1",
+      "title": "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse",
+      "arxiv_id": "2612.32638",
+      "tokens": [
+        "cache",
+        "construct",
+        "contexts",
+        "non",
+        "prefix",
+        "repair",
+        "reuse",
+        "surrogate"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.31856v1",
+      "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
+      "arxiv_id": "2612.31856",
+      "tokens": [
+        "bounds",
+        "bytes",
+        "cache",
+        "certifying",
+        "loose",
+        "move",
+        "quantized",
+        "reads"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.30684v1",
+      "title": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+      "arxiv_id": "2612.30684",
+      "tokens": [
+        "active",
+        "audio",
+        "budgets",
+        "modal",
+        "omni",
+        "omnirefill",
+        "reclaiming",
+        "refilling",
+        "videos",
+        "visual"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.30315v1",
+      "title": "MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention",
+      "arxiv_id": "2612.30315",
+      "tokens": [
+        "attention",
+        "grouping",
+        "keys",
+        "mappedattention",
+        "pages",
+        "similar",
+        "sparse",
+        "virtual"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.29567v1",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "arxiv_id": "2612.29567",
+      "tokens": [
+        "autoregressive",
+        "diffusion",
+        "language",
+        "mode",
+        "tri",
+        "triad"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.32815v1",
+      "title": "VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection",
+      "arxiv_id": "2612.32815",
+      "tokens": [
+        "detection",
+        "diffusion",
+        "distribution",
+        "exploration",
+        "graph",
+        "latent",
+        "perturbation",
+        "variational",
+        "violin"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.32636v1",
+      "title": "What Do Foundation Potentials Know About XANES and EXAFS?",
+      "arxiv_id": "2612.32636",
+      "tokens": [
+        "exafs",
+        "foundation",
+        "know",
+        "potentials",
+        "xanes"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.31105v1",
+      "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving",
+      "arxiv_id": "2612.31105",
+      "tokens": [
+        "adaptive",
+        "aware",
+        "decoding",
+        "deterministic",
+        "llm",
+        "padding",
+        "serving",
+        "speculative"
+      ],
+      "first_seen_round": 627
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.32062v1",
+      "title": "Multi-Teacher On-Policy Distillation via Gated Meta-Learning",
+      "arxiv_id": "2612.32062",
+      "tokens": [
+        "distillation",
+        "gated",
+        "meta",
+        "multi",
+        "policy",
+        "teacher"
+      ],
+      "first_seen_round": 627
     }
   ],
-  "total_unique": 6120
+  "total_unique": 6129
 }

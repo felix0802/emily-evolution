@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 995,
+  "_rotation_idx": 996,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -4945,33 +4945,9 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_papers_found": 72,
-    "watering_count": 101,
+    "total_papers_found": 73,
+    "watering_count": 102,
     "history": [
-      {
-        "timestamp": "2026-08-25T18:20:39.896563",
-        "papers_found": 2,
-        "duplicates": 3,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
-            "summary": "Time series forecasting (TSF) is evolving toward multimodal and agentic settings, yet using foundation models remains uneconomical in resource-constrained scenarios, where compact, specialized forecasters are more desirable. However, lightweight forecasters typically require substantial training dat",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.23473v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "BioMed-Agent-RL: A Meta Learning, All You Need for Biomedical Applications",
-            "summary": "The current progress of Clinical Vision Large Language Models (C-VLLMs) has substantially improved digital diagnostics, still these frameworks often endure lesion noises, modality misalignment, hallucination, and missed contextual grounding in complex clinical cases. Moreover, prevailing agent syste",
-            "published": "2026-08-22",
-            "url": "http://arxiv.org/abs/2608.21864v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T14:32:42.269974",
         "papers_found": 0,
@@ -5692,6 +5668,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-22T04:37:49.600478",
+        "papers_found": 1,
+        "duplicates": 6,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Multi-Teacher On-Policy Distillation via Gated Meta-Learning",
+            "summary": "Multi-teacher on-policy distillation (MOPD) consolidates multiple domain-specialized teachers into a single deployable student through dense on-policy supervision. Yet, we find that current methods easily suffer from a teacher-strengthening paradox---stronger teachers can yield a worse merged studen",
+            "published": "2026-12-19",
+            "url": "http://arxiv.org/abs/2612.32062v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5701,7 +5694,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-19T20:47:19.140904"
+    "last_watered": "2026-12-22T04:37:49.600471"
   },
   "continual-learning": {
     "name": "Continual Learning",
