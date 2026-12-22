@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 996,
+  "_rotation_idx": 997,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -5698,18 +5698,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 207,
-    "watering_count": 99,
+    "total_papers_found": 215,
+    "watering_count": 100,
     "history": [
-      {
-        "timestamp": "2026-08-25T00:31:36.198918",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-25T20:14:44.016508",
         "papers_found": 2,
@@ -6754,6 +6745,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-22T13:04:18.471790",
+        "papers_found": 8,
+        "duplicates": 0,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Task Identity Lives in a Subspace: Parameter-Free Routing and Geometry-Managed Expert Allocation for Continual Learning of Language Models",
+            "summary": "Continual learning with a frozen language model keeps one small adapter, or expert, per task, but at test time the model must pick the right expert without being told the task. Existing methods pick it with a trained router, which drifts as new tasks arrive and must itself be protected from forgetti",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34486v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "CURB: A Continual Learning Benchmark for Vehicle Motion Forecasting in Urban Scenarios",
+            "summary": "A vehicle motion predictor updated with data from a new location can lose accuracy at locations it has already learned. Fixed-split forecasting benchmarks cannot measure this loss, and published continual forecasters differ in predictor, task stream, and metric. We present CURB, a continual learning",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34413v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
+            "summary": "A critical challenge in continual learning after post-training is forgetting the post-trained capabilities. We introduce catalyzed finetuning, a simple continual learning method for post-trained models. We first finetune a copy of the post-trained model $θ_{\\text{post}}$ on pretraining data to simul",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34081v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6763,7 +6785,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-20T00:13:14.103195"
+    "last_watered": "2026-12-22T13:04:18.471783"
   },
   "moe": {
     "name": "Mixture of Experts",
