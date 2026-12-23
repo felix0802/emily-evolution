@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 998,
+  "_rotation_idx": 999,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -7876,33 +7876,9 @@
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
-    "total_papers_found": 164,
-    "watering_count": 95,
+    "total_papers_found": 168,
+    "watering_count": 96,
     "history": [
-      {
-        "timestamp": "2026-08-24T08:33:31.070811",
-        "papers_found": 2,
-        "duplicates": 3,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "TreeWY: Speculative Verification for Gated DeltaNet Hybrids",
-            "summary": "Modern open models are hybrids: most layers are linear-attention (Gated DeltaNet, GDN) layers carrying a small fixed-size recurrent state instead of a growing key-value (KV) cache. This makes ordinary decoding memory-efficient, but hurts speculative decoding. To verify a batch of draft tokens and th",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.20961v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding",
-            "summary": "Speculative decoding accelerates language-model inference by drafting future tokens that the target model verifies in parallel. A diffusion-style block head such as DFlash is an attractive drafter, predicting an entire block of future tokens in one forward pass. However, it is trained on per-positio",
-            "published": "2026-08-20",
-            "url": "http://arxiv.org/abs/2608.20530v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-25T04:26:37.094600",
         "papers_found": 3,
@@ -8898,6 +8874,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-23T01:51:06.705913",
+        "papers_found": 4,
+        "duplicates": 1,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+            "summary": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting models to these approximate states helps preserve generation quality. We propose RE",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.34146v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B",
+            "summary": "Speculative decoding speeds up a large language model (LLM) by letting a drafter propose several tokens that the model then verifies in one pass. Uno trains low-rank adapters (LoRA) so that the model drafts its own future tokens without a separate drafter, and it was demonstrated on a dense 8B model",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.33910v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention",
+            "summary": "Compressed sparse attention first compresses the key-value cache into fewer entries and then reads only the entries a query needs; the second stage can only retrieve what the first preserved, yet the first stage usually pools tokens at a fixed stride. We study first-stage compression of a frozen mod",
+            "published": "2026-12-20",
+            "url": "http://arxiv.org/abs/2612.33628v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -8909,7 +8916,7 @@
       "flash attention",
       "speculative decoding"
     ],
-    "last_watered": "2026-12-20T13:52:59.032464"
+    "last_watered": "2026-12-23T01:51:06.705908"
   },
   "gnn": {
     "name": "Graph Neural Networks",

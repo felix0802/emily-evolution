@@ -7223,6 +7223,21 @@
         ],
         "decided_at": "2026-12-22T20:04:46.116952"
       }
+    },
+    {
+      "id": "llm-temporal-response-aware-calibr",
+      "name": "Temporal Response-Aware Calibration",
+      "adopted_at": "2026-12-23T01:51:12.599919",
+      "decision": {
+        "tech_id": "llm-temporal-response-aware-calibr",
+        "tech_name": "Temporal Response-Aware Calibration",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-23T01:51:12.597190"
+      }
     }
   ],
   "history": [
@@ -10111,6 +10126,12 @@
       "tech_id": "llm-persistent-spatial-memory",
       "tech_name": "Persistent Spatial Memory",
       "timestamp": "2026-12-22T20:04:46.120450"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-temporal-response-aware-calibr",
+      "tech_name": "Temporal Response-Aware Calibration",
+      "timestamp": "2026-12-23T01:51:12.599924"
     }
   ]
 }

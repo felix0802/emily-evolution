@@ -98252,7 +98252,229 @@
         "staver"
       ],
       "first_seen_round": 629
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35525v1",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "arxiv_id": "2612.35525",
+      "tokens": [
+        "aware",
+        "calibration",
+        "causal",
+        "error",
+        "quantized",
+        "reduction",
+        "response",
+        "temporal",
+        "tracer",
+        "world"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35524v1",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "arxiv_id": "2612.35524",
+      "tokens": [
+        "agent",
+        "agents",
+        "any",
+        "harnessing",
+        "modality",
+        "omni"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35523v1",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "arxiv_id": "2612.35523",
+      "tokens": [
+        "generation",
+        "pixels",
+        "representation",
+        "scale",
+        "space",
+        "states",
+        "text",
+        "video"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35513v1",
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "arxiv_id": "2612.35513",
+      "tokens": [
+        "driving",
+        "driving",
+        "lrm",
+        "reconstruction",
+        "scenes"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35508v1",
+      "title": "What Matters in Query-Agnostic Visual Token Compression",
+      "arxiv_id": "2612.35508",
+      "tokens": [
+        "agnostic",
+        "compression",
+        "matters",
+        "query",
+        "token",
+        "visual"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35497v1",
+      "title": "GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+      "arxiv_id": "2612.35497",
+      "tokens": [
+        "avatars",
+        "diffusion",
+        "dynamics",
+        "gendyna",
+        "generating",
+        "priors",
+        "static",
+        "surface",
+        "video"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35491v1",
+      "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+      "arxiv_id": "2612.35491",
+      "tokens": [
+        "equivariant",
+        "forms",
+        "foundation",
+        "many",
+        "object",
+        "object",
+        "post",
+        "representations",
+        "training",
+        "vision"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35469v1",
+      "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+      "arxiv_id": "2612.35469",
+      "tokens": [
+        "deconvolution",
+        "hierarchical",
+        "matrix",
+        "operators",
+        "spatially",
+        "varying"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35464v1",
+      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+      "arxiv_id": "2612.35464",
+      "tokens": [
+        "classical",
+        "gpus",
+        "iqp",
+        "numerical",
+        "precision",
+        "scaling",
+        "statistical",
+        "training"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35478v1",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "arxiv_id": "2612.35478",
+      "tokens": [
+        "accurate",
+        "adjustment",
+        "bundle",
+        "dense",
+        "dmap",
+        "matching",
+        "reconstruction"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.34146v1",
+      "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+      "arxiv_id": "2612.34146",
+      "tokens": [
+        "caches",
+        "context",
+        "diffusion",
+        "distillation",
+        "inference",
+        "long",
+        "reprise",
+        "reused"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.33910v1",
+      "title": "Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B",
+      "arxiv_id": "2612.33910",
+      "tokens": [
+        "27b",
+        "drafting",
+        "fast",
+        "hybrid",
+        "making",
+        "qwen3",
+        "self",
+        "uno"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.33628v1",
+      "title": "Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention",
+      "arxiv_id": "2612.33628",
+      "tokens": [
+        "attention",
+        "compression",
+        "conflict",
+        "cut",
+        "keep",
+        "learned",
+        "read",
+        "sparse",
+        "stage",
+        "tokens"
+      ],
+      "first_seen_round": 630
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.33353v1",
+      "title": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
+      "arxiv_id": "2612.33353",
+      "tokens": [
+        "block",
+        "decoding",
+        "exact",
+        "language",
+        "lattice",
+        "loop",
+        "looped",
+        "pipelining",
+        "speculative"
+      ],
+      "first_seen_round": 630
     }
   ],
-  "total_unique": 6163
+  "total_unique": 6177
 }
