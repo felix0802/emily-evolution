@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 581,
-      "timestamp": "2026-12-04T16:29:51.322434",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "spiking-nn",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 582,
       "timestamp": "2026-12-05T00:19:15.002019",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 631,
+      "timestamp": "2026-12-23T07:59:08.790117",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "htm",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1365,9 +1365,9 @@
     },
     "gnn": {
       "name": "Graph Neural Networks",
-      "info_gain": 0.889,
+      "info_gain": 1.0,
       "novelty": 0.857,
-      "motivation_score": 0.823,
+      "motivation_score": 0.867,
       "info_gain_history": [
         1.0,
         1.0,
@@ -1379,7 +1379,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.889,
         0.889,
         0.889,
@@ -1389,7 +1388,8 @@
         0.889,
         0.889,
         0.889,
-        0.889
+        0.889,
+        1.0
       ]
     }
   },
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 474,
+  "total_motivation_evaluations": 475,
   "current_prediction_error": 0.7
 }

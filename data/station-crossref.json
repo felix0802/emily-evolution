@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T01:51:12.627112",
+  "timestamp": "2026-12-23T07:59:20.625012",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -17,7 +17,7 @@
         "with"
       ],
       "strength": 10,
-      "discovered_at": "2026-12-23T01:51:12.626995"
+      "discovered_at": "2026-12-23T07:59:20.624900"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -33,7 +33,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-23T01:51:12.627069"
+      "discovered_at": "2026-12-23T07:59:20.624969"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -48,7 +48,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T01:51:12.627053"
+      "discovered_at": "2026-12-23T07:59:20.624954"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -63,7 +63,7 @@
         "sparse"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T01:51:12.627075"
+      "discovered_at": "2026-12-23T07:59:20.624975"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -78,7 +78,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T01:51:12.627081"
+      "discovered_at": "2026-12-23T07:59:20.624981"
     },
     {
       "seed_a": "HTM",
@@ -92,7 +92,21 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-23T01:51:12.627039"
+      "discovered_at": "2026-12-23T07:59:20.624940"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "graph",
+        "million",
+        "scaling",
+        "token"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-23T07:59:20.624978"
     },
     {
       "seed_a": "Continual Learning",
@@ -106,7 +120,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-23T01:51:12.627092"
+      "discovered_at": "2026-12-23T07:59:20.624992"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -119,7 +133,7 @@
         "model"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-23T01:51:12.627007"
+      "discovered_at": "2026-12-23T07:59:20.624911"
     },
     {
       "seed_a": "HTM",
@@ -132,20 +146,7 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-23T01:51:12.627029"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "graph",
-        "learning",
-        "recurrent",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-23T01:51:12.627032"
+      "discovered_at": "2026-12-23T07:59:20.624932"
     }
   ],
   "total_seeds": 10

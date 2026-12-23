@@ -387,19 +387,18 @@
   },
   "gnn": {
     "name": "Graph Neural Networks",
-    "total_new_papers": 181,
-    "total_watering": 79,
+    "total_new_papers": 188,
+    "total_watering": 80,
     "all_keywords_matched": [
-      "node embedding",
-      "gnn",
       "geometric",
+      "gnn",
       "graph attention",
+      "node embedding",
       "graph neural",
       "graph transformer",
       "message passing"
     ],
     "avg_relevance_trend": [
-      1.0,
       0.0,
       1.57,
       1.0,
@@ -418,9 +417,10 @@
       1.5,
       1.0,
       1.0,
-      0.0
+      0.0,
+      1.57
     ],
-    "high_relevance_total": 83,
+    "high_relevance_total": 86,
     "best_papers": [
       {
         "title": "Local-Global Geometric Insights for Graph Neural Networks via Entropic Curvature",
@@ -473,7 +473,7 @@
         "published": "2026-08-21"
       }
     ],
-    "last_updated": "2026-12-20T18:00:46.557508"
+    "last_updated": "2026-12-23T07:59:08.776196"
   },
   "moe": {
     "name": "Mixture of Experts",

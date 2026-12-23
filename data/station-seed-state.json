@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 999,
+  "_rotation_idx": 1000,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 139,
@@ -8920,18 +8920,9 @@
   },
   "gnn": {
     "name": "Graph Neural Networks",
-    "total_papers_found": 181,
-    "watering_count": 94,
+    "total_papers_found": 188,
+    "watering_count": 95,
     "history": [
-      {
-        "timestamp": "2026-08-22T18:11:45.796544",
-        "papers_found": 0,
-        "duplicates": 6,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-23T14:11:44.270418",
         "papers_found": 0,
@@ -9833,6 +9824,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-23T07:59:08.776747",
+        "papers_found": 7,
+        "duplicates": 0,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.57,
+        "high_relevance": 3,
+        "papers": [
+          {
+            "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+            "summary": "Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neural network phased elimination (GNN-PE) is theoretically grounded but repeatedly",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.37496v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Duality-Based Neural Warm Starts for TV-Minimization",
+            "summary": "In this paper, we construct primal-dual neural warm starts for the nonsmooth total variation (TV) minimization problem. An edge-based primal-dual graph neural network predicts admissible primal-dual pairs in the Crouzeix--Raviart/Raviart--Thomas finite element spaces, where a feasibility map preserv",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.37449v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations",
+            "summary": "To address the need for generalizable representation in foundational grid models, we propose a heterogeneous GraphSAGE framework that learns tokens for grid elements representation by combining temporal behaviour and physical attributes with network context obtained through edge message passing. The",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.36724v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -9844,6 +9866,6 @@
       "node embedding",
       "graph transformer"
     ],
-    "last_watered": "2026-12-20T18:00:46.558190"
+    "last_watered": "2026-12-23T07:59:08.776743"
   }
 }
