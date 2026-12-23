@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-15T22:11:29.713098",
-      "arxiv_papers_count": 15,
-      "arxiv_top_keywords": [
-        "language",
-        "learn",
-        "data",
-        "agents",
-        "agentssl",
-        "mle",
-        "unlabeled",
-        "memory",
-        "next",
-        "task"
-      ],
-      "arxiv_strategies": [
-        "cs.AI 最新",
-        "cs.LG 最新",
-        "cs.CL 最新"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 17,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "Liquid Networks",
-        "papers_found": 6
-      }
-    },
-    {
       "timestamp": "2026-11-16T03:28:30.947730",
       "arxiv_papers_count": 31,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Mamba (SSM)",
         "papers_found": 2
       }
+    },
+    {
+      "timestamp": "2026-12-23T20:57:50.590837",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "neural",
+        "world",
+        "learning",
+        "transfer",
+        "regression",
+        "control",
+        "graph",
+        "elimination",
+        "scaling",
+        "bandits"
+      ],
+      "arxiv_strategies": [
+        "搜索: graph neural network",
+        "搜索: transfer learning",
+        "搜索: world model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "time-series-forecasting",
+        "automatic-speech-recognition"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 16,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Liquid Networks",
+        "papers_found": 10
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-23T15:28:02.882436",
+  "last_updated": "2026-12-23T20:57:50.590853",
   "evolution_summary": {
     "total_adopted": 483,
     "adopted_list": [
@@ -5187,8 +5187,8 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "watering": 105,
-        "papers": 178
+        "watering": 106,
+        "papers": 187
       },
       "htm": {
         "name": "HTM",
@@ -5274,17 +5274,17 @@
       },
       "liquid-networks": {
         "name": "Liquid Networks",
-        "new_papers": 173,
+        "new_papers": 182,
         "keywords_matched": [
-          "ode",
-          "ltc",
           "liquid time",
+          "continuous-time",
+          "ltc",
           "liquid neural",
-          "continuous-time"
+          "ode"
         ],
-        "high_relevance_total": 62,
-        "avg_relevance_latest": 0.0,
-        "best_papers_count": 2
+        "high_relevance_total": 68,
+        "avg_relevance_latest": 1.78,
+        "best_papers_count": 3
       },
       "htm": {
         "name": "HTM",
@@ -5378,6 +5378,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-23T15:28:02.886140"
+    "last_evolution": "2026-12-23T20:57:50.595546"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1001,
+  "_rotation_idx": 1002,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -940,26 +940,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 178,
-    "watering_count": 105,
+    "total_papers_found": 187,
+    "watering_count": 106,
     "history": [
-      {
-        "timestamp": "2026-08-30T13:27:07.922028",
-        "papers_found": 1,
-        "duplicates": 5,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Data-driven Effective Modeling of Stochastic Chemical Reaction Networks",
-            "summary": "The Stochastic Simulation Algorithm (SSA), widely considered an exact algorithm for stochastic chemical reaction networks, suffers from high computational cost. In this work, we propose a data-driven effective model that operates on a user-defined coarse time step independent of the underlying micro",
-            "published": "2026-08-26",
-            "url": "http://arxiv.org/abs/2608.25421v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-01T08:57:19.268473",
         "papers_found": 6,
@@ -1935,6 +1918,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-23T20:57:45.722940",
+        "papers_found": 9,
+        "duplicates": 1,
+        "irrelevant_filtered": 0,
+        "avg_relevance": 1.78,
+        "high_relevance": 6,
+        "papers": [
+          {
+            "title": "Data-Driven Policy Gradient Learning for Continuous-Time Stochastic Control under Recursive Utility",
+            "summary": "This paper develops a model-free reinforcement learning (RL) algorithm for continuous-time stochastic control with recursive utility objective. Unlike the classical additive setting, the objective is given by the initial value of a backward stochastic differential equation (BSDE) whose driver depend",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.36407v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
+            "summary": "Multimodal sequences involve two temporal structures that are often treated as one: the evolution of task-relevant information over time and the modality-dependent grids on which that information is observed. We study a formulation in which temporally evolving multimodal evidence is represented as h",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.36274v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
+            "summary": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed neural network for state estimation in fabric-forming processes. Carbon-fibre fabric is modelled as a mesh of damped sprin",
+            "published": "2026-12-20",
+            "url": "http://arxiv.org/abs/2612.33648v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1944,7 +1958,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-21T00:49:28.440398"
+    "last_watered": "2026-12-23T20:57:45.722932"
   },
   "htm": {
     "name": "HTM",
