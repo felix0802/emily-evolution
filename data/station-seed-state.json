@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1004,
+  "_rotation_idx": 1005,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -3937,18 +3937,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 124,
-    "watering_count": 104,
+    "total_papers_found": 128,
+    "watering_count": 105,
     "history": [
-      {
-        "timestamp": "2026-08-29T04:30:59.236140",
-        "papers_found": 0,
-        "duplicates": 8,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-30T23:59:22.316337",
         "papers_found": 0,
@@ -4966,6 +4957,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-24T16:54:29.812458",
+        "papers_found": 4,
+        "duplicates": 1,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "ConvT3: Structured State Kernels for Convolutional State Space Models",
+            "summary": "Modeling long spatiotemporal sequences requires capturing both complex spatial correlations and temporal dependencies. Convolutional State Space Models (ConvSSMs) have been proposed to incorporate spatial modeling in State Space Models (SSMs) using the convolution of tensor-valued states and kernels",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.38631v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "DASH: Drafting from Activations and State of Hybrids",
+            "summary": "Speculative decoding speeds up generation by letting a small drafter propose several tokens that the target model verifies in one forward pass. Current block drafters condition on the target's hidden states, a design built for attention-only models. Hybrid targets that interleave gated linear-attent",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.38234v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs",
+            "summary": "Learning solution operators for stochastic partial differential equations (SPDEs) requires capturing the accumulated effects of nonlinear interactions over time. While linear attention enables efficient memory aggregation, instantaneous field associations may fail to capture interactions between con",
+            "published": "2026-12-21",
+            "url": "http://arxiv.org/abs/2612.33829v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4978,7 +5000,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-21T23:52:44.006295"
+    "last_watered": "2026-12-24T16:54:29.812454"
   },
   "few-shot": {
     "name": "Few-Shot Learning",
