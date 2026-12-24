@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T20:57:50.611778",
+  "timestamp": "2026-12-24T02:03:10.720779",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -19,7 +19,7 @@
         "with"
       ],
       "strength": 12,
-      "discovered_at": "2026-12-23T20:57:50.611624"
+      "discovered_at": "2026-12-24T02:03:10.720647"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -35,7 +35,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-23T20:57:50.611723"
+      "discovered_at": "2026-12-24T02:03:10.720733"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -50,7 +50,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611633"
+      "discovered_at": "2026-12-24T02:03:10.720654"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -65,7 +65,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611638"
+      "discovered_at": "2026-12-24T02:03:10.720658"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -80,7 +80,7 @@
         "models"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611642"
+      "discovered_at": "2026-12-24T02:03:10.720661"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -95,7 +95,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611702"
+      "discovered_at": "2026-12-24T02:03:10.720717"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -110,7 +110,7 @@
         "sparse"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611731"
+      "discovered_at": "2026-12-24T02:03:10.720740"
     },
     {
       "seed_a": "Few-Shot Learning",
@@ -125,21 +125,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-23T20:57:50.611738"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "learning",
-        "optimal",
-        "what",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-23T20:57:50.611684"
+      "discovered_at": "2026-12-24T02:03:10.720747"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -153,7 +139,21 @@
         "token"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-23T20:57:50.611734"
+      "discovered_at": "2026-12-24T02:03:10.720743"
+    },
+    {
+      "seed_a": "Continual Learning",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "expert",
+        "federated",
+        "language",
+        "models",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-24T02:03:10.720758"
     }
   ],
   "total_seeds": 10
