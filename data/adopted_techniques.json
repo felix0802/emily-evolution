@@ -7268,6 +7268,36 @@
         ],
         "decided_at": "2026-12-24T02:03:10.689929"
       }
+    },
+    {
+      "id": "llm-adaptive-top-p-kv-cache-evicti",
+      "name": "Adaptive Top-p KV Cache Eviction (ATP)",
+      "adopted_at": "2026-12-24T08:24:51.506468",
+      "decision": {
+        "tech_id": "llm-adaptive-top-p-kv-cache-evicti",
+        "tech_name": "Adaptive Top-p KV Cache Eviction (ATP)",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-24T08:24:51.502970"
+      }
+    },
+    {
+      "id": "llm-quantized-kv-cache-error-local",
+      "name": "Quantized KV Cache Error Localization",
+      "adopted_at": "2026-12-24T08:24:51.506498",
+      "decision": {
+        "tech_id": "llm-quantized-kv-cache-error-local",
+        "tech_name": "Quantized KV Cache Error Localization",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-24T08:24:51.503168"
+      }
     }
   ],
   "history": [
@@ -10174,6 +10204,18 @@
       "tech_id": "llm-跨模型人口统计偏差评估",
       "tech_name": "跨模型人口统计偏差评估",
       "timestamp": "2026-12-24T02:03:10.693001"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-adaptive-top-p-kv-cache-evicti",
+      "tech_name": "Adaptive Top-p KV Cache Eviction (ATP)",
+      "timestamp": "2026-12-24T08:24:51.506476"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-quantized-kv-cache-error-local",
+      "tech_name": "Quantized KV Cache Error Localization",
+      "timestamp": "2026-12-24T08:24:51.506499"
     }
   ]
 }

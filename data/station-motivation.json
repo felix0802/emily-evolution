@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 585,
-      "timestamp": "2026-12-06T01:18:47.328094",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "non-transformer",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 586,
       "timestamp": "2026-12-06T09:34:48.623105",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 635,
+      "timestamp": "2026-12-24T08:24:44.077261",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "htm",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1191,9 +1191,9 @@
     },
     "spiking-nn": {
       "name": "Spiking Neural Networks",
-      "info_gain": 1.0,
+      "info_gain": 0.652,
       "novelty": 0.75,
-      "motivation_score": 0.835,
+      "motivation_score": 0.696,
       "info_gain_history": [
         1.0,
         1.0,
@@ -1215,7 +1215,7 @@
         1.0,
         1.0,
         1.0,
-        1.0
+        0.652
       ]
     },
     "non-transformer": {
@@ -1375,17 +1375,17 @@
         1.0,
         1.0,
         1.0,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
+        0.889,
         1.0,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
-        0.889,
         1.0,
         1.0,
         1.0,
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 478,
+  "total_motivation_evaluations": 479,
   "current_prediction_error": 0.7
 }

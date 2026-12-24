@@ -99445,7 +99445,229 @@
         "tracing"
       ],
       "first_seen_round": 634
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38937v1",
+      "title": "Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)",
+      "arxiv_id": "2612.38937",
+      "tokens": [
+        "adaptive",
+        "atp",
+        "budgets",
+        "cache",
+        "eviction",
+        "fixed",
+        "top"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38796v1",
+      "title": "Locating the Errors That Matter in a Quantized KV Cache",
+      "arxiv_id": "2612.38796",
+      "tokens": [
+        "cache",
+        "errors",
+        "locating",
+        "matter",
+        "quantized"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38664v1",
+      "title": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall",
+      "arxiv_id": "2612.38664",
+      "tokens": [
+        "associative",
+        "conditioned",
+        "event",
+        "event",
+        "pay",
+        "recall",
+        "recurrent",
+        "state",
+        "tracking"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38596v1",
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "arxiv_id": "2612.38596",
+      "tokens": [
+        "acceleration",
+        "attention",
+        "backbone",
+        "context",
+        "heads",
+        "kvqsa",
+        "lightweight",
+        "llm",
+        "local",
+        "long",
+        "query",
+        "selective",
+        "training",
+        "zero"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38268v1",
+      "title": "Edit-Path Cache Repair for Long-Context Editing",
+      "arxiv_id": "2612.38268",
+      "tokens": [
+        "cache",
+        "context",
+        "edit",
+        "editing",
+        "long",
+        "path",
+        "repair"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38786v1",
+      "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+      "arxiv_id": "2612.38786",
+      "tokens": [
+        "assessment",
+        "disturbances",
+        "dynamic",
+        "estimation",
+        "event",
+        "graph",
+        "heavy",
+        "neural",
+        "operators",
+        "preserving",
+        "rare",
+        "stability",
+        "state",
+        "structure",
+        "tailed"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.37893v1",
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "arxiv_id": "2612.37893",
+      "tokens": [
+        "covariate",
+        "handle",
+        "hybrid",
+        "logic",
+        "markov",
+        "reparameterizing",
+        "representations",
+        "shift"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39676v1",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "arxiv_id": "2612.39676",
+      "tokens": [
+        "agent",
+        "communication",
+        "linguistic",
+        "protocols"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39169v1",
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "arxiv_id": "2612.39169",
+      "tokens": [
+        "language",
+        "learners",
+        "marple",
+        "policy",
+        "robot",
+        "scalable"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39087v1",
+      "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
+      "arxiv_id": "2612.39087",
+      "tokens": [
+        "decoding",
+        "drafters",
+        "parallel",
+        "reusing",
+        "speculative",
+        "tokenizers"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.36899v1",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "arxiv_id": "2612.36899",
+      "tokens": [
+        "assistant",
+        "cost",
+        "privacy",
+        "workx"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.36890v1",
+      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
+      "arxiv_id": "2612.36890",
+      "tokens": [
+        "acceptance",
+        "bounded",
+        "decoding",
+        "distillation",
+        "rapid",
+        "relaxed",
+        "speculative",
+        "speech",
+        "target",
+        "text",
+        "trajectory"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.35758v1",
+      "title": "Just-in-Time Speculative Decoding",
+      "arxiv_id": "2612.35758",
+      "tokens": [
+        "decoding",
+        "speculative",
+        "time"
+      ],
+      "first_seen_round": 635
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.33343v1",
+      "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
+      "arxiv_id": "2612.33343",
+      "tokens": [
+        "amplified",
+        "attention",
+        "attention",
+        "context",
+        "distortion",
+        "goes",
+        "language",
+        "repairing",
+        "silent",
+        "spiking",
+        "weak"
+      ],
+      "first_seen_round": 635
     }
   ],
-  "total_unique": 6239
+  "total_unique": 6253
 }

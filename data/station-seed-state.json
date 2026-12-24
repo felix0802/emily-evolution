@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1003,
+  "_rotation_idx": 1004,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -3046,18 +3046,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 101,
-    "watering_count": 104,
+    "total_papers_found": 102,
+    "watering_count": 105,
     "history": [
-      {
-        "timestamp": "2026-08-30T20:10:23.885795",
-        "papers_found": 0,
-        "duplicates": 9,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-01T18:55:35.118793",
         "papers_found": 2,
@@ -3917,6 +3908,23 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-24T08:24:44.064133",
+        "papers_found": 1,
+        "duplicates": 7,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 2.0,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
+            "summary": "Spiking neural networks (SNNs) offer sparse, event-driven inference for large language models (LLMs). Converting pretrained artificial neural networks (ANNs) to SNNs with few timesteps can preserve short-input performance yet impair retrieval as context grows. Component replacements in LLaMA-2-7B co",
+            "published": "2026-12-20",
+            "url": "http://arxiv.org/abs/2612.33343v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3925,7 +3933,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-21T17:37:09.798495"
+    "last_watered": "2026-12-24T08:24:44.064129"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
