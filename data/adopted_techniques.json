@@ -7298,6 +7298,36 @@
         ],
         "decided_at": "2026-12-24T08:24:51.503168"
       }
+    },
+    {
+      "id": "llm-世界模型课程学习",
+      "name": "世界模型课程学习",
+      "adopted_at": "2026-12-24T22:17:16.371791",
+      "decision": {
+        "tech_id": "llm-世界模型课程学习",
+        "tech_name": "世界模型课程学习",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-24T22:17:16.368125"
+      }
+    },
+    {
+      "id": "llm-响应压缩",
+      "name": "响应压缩",
+      "adopted_at": "2026-12-24T22:17:16.371837",
+      "decision": {
+        "tech_id": "llm-响应压缩",
+        "tech_name": "响应压缩",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-24T22:17:16.368354"
+      }
     }
   ],
   "history": [
@@ -10216,6 +10246,18 @@
       "tech_id": "llm-quantized-kv-cache-error-local",
       "tech_name": "Quantized KV Cache Error Localization",
       "timestamp": "2026-12-24T08:24:51.506499"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-世界模型课程学习",
+      "tech_name": "世界模型课程学习",
+      "timestamp": "2026-12-24T22:17:16.371799"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-响应压缩",
+      "tech_name": "响应压缩",
+      "timestamp": "2026-12-24T22:17:16.371839"
     }
   ]
 }
