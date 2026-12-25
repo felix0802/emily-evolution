@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1009,
+  "_rotation_idx": 1010,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -8987,17 +8987,8 @@
   "gnn": {
     "name": "Graph Neural Networks",
     "total_papers_found": 188,
-    "watering_count": 95,
+    "watering_count": 96,
     "history": [
-      {
-        "timestamp": "2026-08-23T14:11:44.270418",
-        "papers_found": 0,
-        "duplicates": 6,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-24T10:25:49.366410",
         "papers_found": 4,
@@ -9921,6 +9912,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-25T22:30:27.593468",
+        "papers_found": 0,
+        "duplicates": 5,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -9932,6 +9932,6 @@
       "node embedding",
       "graph transformer"
     ],
-    "last_watered": "2026-12-23T07:59:08.776743"
+    "last_watered": "2026-12-25T22:30:27.593465"
   }
 }
