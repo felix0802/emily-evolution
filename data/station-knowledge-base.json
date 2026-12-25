@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-17T15:00:50.627159",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "series",
-        "time",
-        "detection",
-        "reasoning",
-        "data",
-        "their",
-        "matching",
-        "anomaly",
-        "experts",
-        "expert"
-      ],
-      "arxiv_strategies": [
-        "搜索: time series forecasting",
-        "搜索: anomaly detection",
-        "搜索: mixture of experts"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 14,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Continual Learning",
-        "papers_found": 6
-      }
-    },
-    {
       "timestamp": "2026-11-17T23:13:15.332485",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Few-Shot Learning",
         "papers_found": 5
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:39:26.147357",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "across",
+        "agents",
+        "language",
+        "object",
+        "reference",
+        "their",
+        "llm",
+        "crop",
+        "baseline",
+        "scoring"
+      ],
+      "arxiv_strategies": [
+        "cs.CV 最新",
+        "cs.AI+cs.LG 混合",
+        "cs.CL+cs.CV 混合"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "time-series-forecasting",
+        "automatic-speech-recognition"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 28,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Continual Learning",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-24T22:17:18.174429",
+  "last_updated": "2026-12-25T03:39:26.147375",
   "evolution_summary": {
-    "total_adopted": 488,
+    "total_adopted": 489,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5182,7 +5182,8 @@
       "Adaptive Top-p KV Cache Eviction (ATP)",
       "Quantized KV Cache Error Localization",
       "世界模型课程学习",
-      "响应压缩"
+      "响应压缩",
+      "视觉裁剪（Visual Crop）"
     ],
     "seeds": {
       "mamba": {
@@ -5217,8 +5218,8 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "watering": 100,
-        "papers": 215
+        "watering": 101,
+        "papers": 221
       },
       "moe": {
         "name": "Mixture of Experts",
@@ -5326,16 +5327,16 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "new_papers": 210,
+        "new_papers": 216,
         "keywords_matched": [
-          "ewc",
           "elastic weight",
-          "lifelong",
           "catastrophic forgetting",
-          "continual learning"
+          "continual learning",
+          "lifelong",
+          "ewc"
         ],
-        "high_relevance_total": 48,
-        "avg_relevance_latest": 1.0,
+        "high_relevance_total": 49,
+        "avg_relevance_latest": 1.17,
         "best_papers_count": 6
       },
       "gnn": {
@@ -5383,6 +5384,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-24T22:17:18.179111"
+    "last_evolution": "2026-12-25T03:39:26.151142"
   }
 }

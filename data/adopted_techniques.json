@@ -7328,6 +7328,21 @@
         ],
         "decided_at": "2026-12-24T22:17:16.368354"
       }
+    },
+    {
+      "id": "llm-视觉裁剪（visual-crop）",
+      "name": "视觉裁剪（Visual Crop）",
+      "adopted_at": "2026-12-25T03:39:26.135603",
+      "decision": {
+        "tech_id": "llm-视觉裁剪（visual-crop）",
+        "tech_name": "视觉裁剪（Visual Crop）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-25T03:39:26.132120"
+      }
     }
   ],
   "history": [
@@ -10258,6 +10273,12 @@
       "tech_id": "llm-响应压缩",
       "tech_name": "响应压缩",
       "timestamp": "2026-12-24T22:17:16.371839"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-视觉裁剪（visual-crop）",
+      "tech_name": "视觉裁剪（Visual Crop）",
+      "timestamp": "2026-12-25T03:39:26.135611"
     }
   ]
 }

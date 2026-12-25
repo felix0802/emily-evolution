@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1006,
+  "_rotation_idx": 1007,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -5757,33 +5757,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 215,
-    "watering_count": 100,
+    "total_papers_found": 221,
+    "watering_count": 101,
     "history": [
-      {
-        "timestamp": "2026-08-25T20:14:44.016508",
-        "papers_found": 2,
-        "duplicates": 6,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 1.5,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Anchoring Bias: A Persistent Fairness Backdoor Attack against MLLMs under Continual Learning",
-            "summary": "Multimodal Large Language Models (MLLMs) are increasingly deployed in high-stakes domains where fairness is a critical safety requirement. In practice, these models are continually updated through continual learning (CL) to adapt to evolving tasks and data distributions. Prior work has shown that ba",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21577v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Federated Continual Learning as a Distributed Drift-Plus-Penalty Control Problem",
-            "summary": "Federated Continual Learning (FCL) is fundamental to real-world distributed learning systems, requiring models to adapt to sequential, non-IID data across clients while mitigating catastrophic forgetting and client drift. Existing approaches formulate continual learning (CL) as a sequence of per-tas",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21539v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T16:40:10.019012",
         "papers_found": 3,
@@ -6835,6 +6811,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-25T03:39:22.285592",
+        "papers_found": 6,
+        "duplicates": 1,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.17,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+            "summary": "In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acquired skills, commonly known as catastrophic forgetting. Most existing methods attempt to solve this problem with heuristics based on regularisation, replay or policy architecture.",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.39528v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+            "summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference a",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.39364v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice",
+            "summary": "Muon, an optimizer that orthogonalizes its updates, has shown promising retention in continual learning. We ask whether this reflects better preservation of existing capabilities or simply weaker adaptation. On Llama-3.2-3B-Instruct, we train LoRA adapters with AdamW, Whole Muon and Per-Head Muon on",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.38495v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6844,7 +6851,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-22T13:04:18.471783"
+    "last_watered": "2026-12-25T03:39:22.285584"
   },
   "moe": {
     "name": "Mixture of Experts",

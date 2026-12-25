@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:17:18.194463",
+  "timestamp": "2026-12-25T03:39:26.163617",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -18,7 +18,7 @@
         "token"
       ],
       "strength": 11,
-      "discovered_at": "2026-12-24T22:17:18.194326"
+      "discovered_at": "2026-12-25T03:39:26.163511"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -29,11 +29,12 @@
         "language",
         "memory",
         "models",
+        "modulation",
         "space",
         "with"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-24T22:17:18.194334"
+      "strength": 7,
+      "discovered_at": "2026-12-25T03:39:26.163517"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -48,7 +49,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-24T22:17:18.194338"
+      "discovered_at": "2026-12-25T03:39:26.163521"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -63,7 +64,7 @@
         "models"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-24T22:17:18.194342"
+      "discovered_at": "2026-12-25T03:39:26.163524"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -78,7 +79,7 @@
         "sparse"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-24T22:17:18.194420"
+      "discovered_at": "2026-12-25T03:39:26.163586"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -92,7 +93,7 @@
         "sparse"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-24T22:17:18.194405"
+      "discovered_at": "2026-12-25T03:39:26.163574"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -106,7 +107,7 @@
         "training"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-24T22:17:18.194413"
+      "discovered_at": "2026-12-25T03:39:26.163580"
     },
     {
       "seed_a": "Continual Learning",
@@ -120,7 +121,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-24T22:17:18.194437"
+      "discovered_at": "2026-12-25T03:39:26.163598"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -133,20 +134,20 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-24T22:17:18.194321"
+      "discovered_at": "2026-12-25T03:39:26.163507"
     },
     {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Non-Transformer Arch",
+      "seed_a": "HTM",
+      "seed_b": "Continual Learning",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "attention",
-        "context",
-        "models",
-        "sparse"
+        "aware",
+        "learning",
+        "optimal",
+        "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-24T22:17:18.194392"
+      "discovered_at": "2026-12-25T03:39:26.163554"
     }
   ],
   "total_seeds": 10
