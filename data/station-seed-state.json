@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1008,
+  "_rotation_idx": 1009,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 141,
@@ -7942,40 +7942,9 @@
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
-    "total_papers_found": 168,
-    "watering_count": 96,
+    "total_papers_found": 176,
+    "watering_count": 97,
     "history": [
-      {
-        "timestamp": "2026-08-25T04:26:37.094600",
-        "papers_found": 3,
-        "duplicates": 2,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Sigmoid Attention as a Better Substrate for Learned KV Cache Eviction",
-            "summary": "Learned KV-cache eviction often faces a soft-to-hard mismatch: during training, differentiable gates typically attenuate token contributions, whereas inference saves memory only when KV entries are physically removed. We ask whether the attention substrate affects this soft-to-hard transition. Using",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.23296v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs",
-            "summary": "Long-form audio inputs make the KV cache the dominant memory cost of speech LLMs. Prefill-only KV compression methods permanently discard audio KV positions once evicted, with no pathway to recover them during decoding. We show this is fragile on long-form audio: prefill attention concentrates near ",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.22704v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Beyond Sparse Weights: When Is Attention Compressible?",
-            "summary": "KV-cache compression is often justified by attention maps with a few large weights. This is incomplete: large weights may not contain most of the mass, omitted values can cancel, and preserving the attention output may not preserve the task. We separate these questions. Global score gaps -- not thre",
-            "published": "2026-08-21",
-            "url": "http://arxiv.org/abs/2608.21541v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T00:33:03.842646",
         "papers_found": 0,
@@ -8971,6 +8940,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-25T17:59:58.260817",
+        "papers_found": 8,
+        "duplicates": 1,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+            "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating role",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.41143v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+            "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restoration in hybrid recurrent architectures. We present \\textbf{",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.41054v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+            "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while retaining useful model quality, maki",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.40980v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -8982,7 +8982,7 @@
       "flash attention",
       "speculative decoding"
     ],
-    "last_watered": "2026-12-23T01:51:06.705908"
+    "last_watered": "2026-12-25T17:59:58.260813"
   },
   "gnn": {
     "name": "Graph Neural Networks",

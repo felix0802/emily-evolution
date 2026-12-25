@@ -100835,7 +100835,261 @@
         "tiling"
       ],
       "first_seen_round": 639
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.37822v1",
+      "title": "On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems",
+      "arxiv_id": "2612.37822",
+      "tokens": [
+        "biophysical",
+        "brains",
+        "coding",
+        "dynamics",
+        "neuromorphic",
+        "neuronal",
+        "predictive",
+        "theory",
+        "thousand",
+        "unifying"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40846v1",
+      "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+      "arxiv_id": "2612.40846",
+      "tokens": [
+        "beats",
+        "breadth",
+        "curation",
+        "depth",
+        "rethinking",
+        "ssl"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39544v1",
+      "title": "When Where Obscures What: Positional Shortcuts in Masked Image Modeling",
+      "arxiv_id": "2612.39544",
+      "tokens": [
+        "image",
+        "masked",
+        "modeling",
+        "obscures",
+        "positional",
+        "shortcuts"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "arxiv_id": "2612.41435",
+      "tokens": [
+        "agent",
+        "closure",
+        "idea",
+        "multi",
+        "ramulus",
+        "research",
+        "sustained"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39801v1",
+      "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+      "arxiv_id": "2612.39801",
+      "tokens": [
+        "agent",
+        "free",
+        "label",
+        "monitor",
+        "multi",
+        "online",
+        "probe",
+        "scout"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.39527v1",
+      "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+      "arxiv_id": "2612.39527",
+      "tokens": [
+        "evaluation",
+        "interaction",
+        "modelling",
+        "reasoning",
+        "trust",
+        "trust",
+        "value"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.38051v1",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "arxiv_id": "2612.38051",
+      "tokens": [
+        "agent",
+        "agents",
+        "benchmarking",
+        "mathematics",
+        "multi",
+        "multiple",
+        "physics",
+        "smarter",
+        "theoretical"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.37946v1",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "arxiv_id": "2612.37946",
+      "tokens": [
+        "against",
+        "agent",
+        "agent",
+        "control",
+        "flow",
+        "infection",
+        "information",
+        "llm",
+        "multi",
+        "prompt",
+        "single"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.41143v1",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "arxiv_id": "2612.41143",
+      "tokens": [
+        "cache",
+        "good",
+        "language",
+        "looped",
+        "poor",
+        "readers",
+        "reuse",
+        "writers"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.41054v1",
+      "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+      "arxiv_id": "2612.41054",
+      "tokens": [
+        "cache",
+        "dualgate",
+        "early",
+        "language",
+        "probing",
+        "reasoning",
+        "selective",
+        "stopping"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40980v1",
+      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+      "arxiv_id": "2612.40980",
+      "tokens": [
+        "compensation",
+        "pruning",
+        "recurrent",
+        "space",
+        "state",
+        "state",
+        "surco",
+        "survivor"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40677v1",
+      "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "arxiv_id": "2612.40677",
+      "tokens": [
+        "decode",
+        "disaggregated",
+        "speculative",
+        "torchspec",
+        "training"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40502v1",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "arxiv_id": "2612.40502",
+      "tokens": [
+        "2kb",
+        "attending",
+        "cache",
+        "cross",
+        "directly",
+        "layer",
+        "shared",
+        "token"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40458v1",
+      "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+      "arxiv_id": "2612.40458",
+      "tokens": [
+        "cache",
+        "cpu",
+        "gpu",
+        "hbm",
+        "infinite",
+        "local",
+        "remote",
+        "rivus",
+        "serving",
+        "speed"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40324v1",
+      "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+      "arxiv_id": "2612.40324",
+      "tokens": [
+        "attention",
+        "aware",
+        "clustering",
+        "estimate",
+        "induced",
+        "query",
+        "sieve",
+        "space",
+        "sparse"
+      ],
+      "first_seen_round": 640
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.40182v1",
+      "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+      "arxiv_id": "2612.40182",
+      "tokens": [
+        "burning",
+        "cache",
+        "generation",
+        "godwit",
+        "single",
+        "weights"
+      ],
+      "first_seen_round": 640
     }
   ],
-  "total_unique": 6326
+  "total_unique": 6342
 }

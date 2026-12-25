@@ -570,17 +570,16 @@
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
-    "total_new_papers": 168,
-    "total_watering": 86,
+    "total_new_papers": 176,
+    "total_watering": 87,
     "all_keywords_matched": [
-      "kv cache",
+      "key-value cache",
       "speculative decoding",
+      "kv cache",
       "flash attention",
-      "gqa",
-      "key-value cache"
+      "gqa"
     ],
     "avg_relevance_trend": [
-      1.0,
       1.0,
       1.2,
       0.0,
@@ -599,6 +598,7 @@
       1.0,
       1.14,
       0.0,
+      1.0,
       1.0
     ],
     "high_relevance_total": 6,
@@ -609,6 +609,6 @@
         "published": "2026-07-29"
       }
     ],
-    "last_updated": "2026-12-23T01:51:06.705150"
+    "last_updated": "2026-12-25T17:59:58.260198"
   }
 }

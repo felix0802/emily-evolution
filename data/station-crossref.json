@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T11:12:03.493502",
+  "timestamp": "2026-12-25T18:00:02.202277",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -18,7 +18,24 @@
         "token"
       ],
       "strength": 11,
-      "discovered_at": "2026-12-25T11:12:03.493381"
+      "discovered_at": "2026-12-25T18:00:02.202132"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "context",
+        "drafting",
+        "models",
+        "recurrent",
+        "selective",
+        "space",
+        "sparse"
+      ],
+      "strength": 9,
+      "discovered_at": "2026-12-25T18:00:02.202234"
     },
     {
       "seed_a": "Continual Learning",
@@ -35,7 +52,24 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-25T11:12:03.493481"
+      "discovered_at": "2026-12-25T18:00:02.202251"
+    },
+    {
+      "seed_a": "Mixture of Experts",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "cache",
+        "diffusion",
+        "efficient",
+        "inference",
+        "language",
+        "models",
+        "pruning",
+        "sparse"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-25T18:00:02.202262"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -51,7 +85,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-25T11:12:03.493388"
+      "discovered_at": "2026-12-25T18:00:02.202141"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -59,44 +93,15 @@
       "shared_keywords": [],
       "shared_paper_concepts": [
         "compression",
-        "exact",
         "fast",
-        "limits",
+        "language",
         "model",
-        "models"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-25T11:12:03.493396"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "context",
-        "drafting",
-        "exact",
         "models",
-        "sparse"
+        "space",
+        "state"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-25T11:12:03.493466"
-    },
-    {
-      "seed_a": "Mixture of Experts",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "cache",
-        "diffusion",
-        "efficient",
-        "inference",
-        "models",
-        "sparse"
-      ],
-      "strength": 6,
-      "discovered_at": "2026-12-25T11:12:03.493489"
+      "strength": 7,
+      "discovered_at": "2026-12-25T18:00:02.202150"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -110,7 +115,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-25T11:12:03.493392"
+      "discovered_at": "2026-12-25T18:00:02.202146"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -119,12 +124,12 @@
       "shared_paper_concepts": [
         "attention",
         "context",
-        "learning",
+        "language",
         "models",
         "sparse"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-25T11:12:03.493452"
+      "discovered_at": "2026-12-25T18:00:02.202217"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -138,20 +143,21 @@
         "training"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-25T11:12:03.493459"
+      "discovered_at": "2026-12-25T18:00:02.202225"
     },
     {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Spiking Neural Networks",
+      "seed_a": "Continual Learning",
+      "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
         "language",
         "models",
-        "spiking",
-        "with"
+        "space",
+        "study",
+        "what"
       ],
-      "strength": 4,
-      "discovered_at": "2026-12-25T11:12:03.493377"
+      "strength": 5,
+      "discovered_at": "2026-12-25T18:00:02.202256"
     }
   ],
   "total_seeds": 10

@@ -7358,6 +7358,21 @@
         ],
         "decided_at": "2026-12-25T11:12:03.460715"
       }
+    },
+    {
+      "id": "llm-llm智能体自动研究（autoir）",
+      "name": "LLM智能体自动研究（AutoIR）",
+      "adopted_at": "2026-12-25T18:00:02.170278",
+      "decision": {
+        "tech_id": "llm-llm智能体自动研究（autoir）",
+        "tech_name": "LLM智能体自动研究（AutoIR）",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-25T18:00:02.166235"
+      }
     }
   ],
   "history": [
@@ -10300,6 +10315,12 @@
       "tech_id": "llm-numericbridge-数值差异诊断与修复",
       "tech_name": "NumericBridge 数值差异诊断与修复",
       "timestamp": "2026-12-25T11:12:03.463951"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-llm智能体自动研究（autoir）",
+      "tech_name": "LLM智能体自动研究（AutoIR）",
+      "timestamp": "2026-12-25T18:00:02.170286"
     }
   ]
 }
