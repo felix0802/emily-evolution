@@ -7343,6 +7343,21 @@
         ],
         "decided_at": "2026-12-25T03:39:26.132120"
       }
+    },
+    {
+      "id": "llm-numericbridge-数值差异诊断与修复",
+      "name": "NumericBridge 数值差异诊断与修复",
+      "adopted_at": "2026-12-25T11:12:03.463947",
+      "decision": {
+        "tech_id": "llm-numericbridge-数值差异诊断与修复",
+        "tech_name": "NumericBridge 数值差异诊断与修复",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-25T11:12:03.460715"
+      }
     }
   ],
   "history": [
@@ -10279,6 +10294,12 @@
       "tech_id": "llm-视觉裁剪（visual-crop）",
       "tech_name": "视觉裁剪（Visual Crop）",
       "timestamp": "2026-12-25T03:39:26.135611"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-numericbridge-数值差异诊断与修复",
+      "tech_name": "NumericBridge 数值差异诊断与修复",
+      "timestamp": "2026-12-25T11:12:03.463951"
     }
   ]
 }

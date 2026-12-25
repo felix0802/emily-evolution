@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-17T23:13:15.332485",
-      "arxiv_papers_count": 17,
-      "arxiv_top_keywords": [
-        "graph",
-        "token",
-        "latent",
-        "decoding",
-        "multi",
-        "transformer",
-        "text",
-        "neural",
-        "tokens",
-        "speculative"
-      ],
-      "arxiv_strategies": [
-        "搜索: kv cache LLM",
-        "搜索: graph neural network recent",
-        "搜索: speculative decoding"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "text-generation",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 22,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Mixture of Experts",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-18T04:54:20.493197",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Continual Learning",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-25T11:12:03.476447",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "diffusion",
+        "video",
+        "learning",
+        "agents",
+        "world",
+        "disease",
+        "discrepancies",
+        "gpu",
+        "npu",
+        "numericbridge"
+      ],
+      "arxiv_strategies": [
+        "搜索: reinforcement learning",
+        "搜索: large language model",
+        "搜索: diffusion model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "time-series-forecasting",
+        "automatic-speech-recognition"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 16,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Mixture of Experts",
+        "papers_found": 8
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-25T03:39:26.147375",
+  "last_updated": "2026-12-25T11:12:03.476462",
   "evolution_summary": {
-    "total_adopted": 489,
+    "total_adopted": 490,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5183,7 +5183,8 @@
       "Quantized KV Cache Error Localization",
       "世界模型课程学习",
       "响应压缩",
-      "视觉裁剪（Visual Crop）"
+      "视觉裁剪（Visual Crop）",
+      "NumericBridge 数值差异诊断与修复"
     ],
     "seeds": {
       "mamba": {
@@ -5223,8 +5224,8 @@
       },
       "moe": {
         "name": "Mixture of Experts",
-        "watering": 95,
-        "papers": 174
+        "watering": 96,
+        "papers": 182
       },
       "kv-cache": {
         "name": "KV Cache Optimization",
@@ -5357,16 +5358,16 @@
       },
       "moe": {
         "name": "Mixture of Experts",
-        "new_papers": 174,
+        "new_papers": 182,
         "keywords_matched": [
-          "deepseek",
+          "moe",
           "router",
           "mixture of experts",
-          "moe",
-          "expert routing"
+          "expert routing",
+          "deepseek"
         ],
-        "high_relevance_total": 126,
-        "avg_relevance_latest": 1.8,
+        "high_relevance_total": 132,
+        "avg_relevance_latest": 1.75,
         "best_papers_count": 10
       },
       "kv-cache": {
@@ -5384,6 +5385,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-25T03:39:26.151142"
+    "last_evolution": "2026-12-25T11:12:03.480676"
   }
 }
