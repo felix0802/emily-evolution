@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1012,
+  "_rotation_idx": 1013,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -1955,40 +1955,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 197,
-    "watering_count": 106,
+    "total_papers_found": 198,
+    "watering_count": 107,
     "history": [
-      {
-        "timestamp": "2026-09-01T14:22:30.810605",
-        "papers_found": 5,
-        "duplicates": 1,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Generative multi-domain transfer learning for fault detection in data-scarce wind turbines",
-            "summary": "Normal behavior models have shown promise for reliable fault detection in wind turbines. However, these unsupervised anomaly detection models require sufficient fault-free training data to learn the normal operation behavior of turbines. Under data scarcity, for example in newly deployed wind turbin",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30323v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Forward-Deployed Full-Stack Engineering for Autonomous Cloud MLOps",
-            "summary": "Across industries, machine-learning systems support applications ranging from prediction and anomaly detection to forecasting, optimization, and scheduling, yet operationalizing these systems requires coordinating application development, model pipelines, cloud infrastructure, security, deployment, ",
-            "published": "2026-08-30",
-            "url": "http://arxiv.org/abs/2608.29615v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Event-triggered Control and Online Learning for Networked Systems under Computational Delays",
-            "summary": "Online learning-based control is a promising approach to control uncertain systems, where unknown components are identified during operation to improve control performance. However, resource-intensive online learning algorithms introduce non-negligible computational delays, especially when executed ",
-            "published": "2026-08-30",
-            "url": "http://arxiv.org/abs/2608.29576v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-03T06:35:41.820711",
         "papers_found": 3,
@@ -3021,6 +2990,23 @@
         "avg_relevance": 0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-26T17:02:06.648361",
+        "papers_found": 1,
+        "duplicates": 2,
+        "irrelevant_filtered": 7,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Square-Root Bounds for Strong Regret and Violation in Linear CMDPs without Strict Feasibility",
+            "summary": "We study online learning in linear constrained Markov decision processes when the utility target can equal the largest attainable utility. We bound strong regret and strong constraint violation, which count reward and utility shortfalls separately in each episode. With one observed trajectory per ep",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.37497v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3035,7 +3021,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-24T02:03:04.862135"
+    "last_watered": "2026-12-26T17:02:06.648357"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
