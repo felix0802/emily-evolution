@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1011,
+  "_rotation_idx": 1012,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -933,40 +933,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 187,
-    "watering_count": 106,
+    "total_papers_found": 191,
+    "watering_count": 107,
     "history": [
-      {
-        "timestamp": "2026-09-01T08:57:19.268473",
-        "papers_found": 6,
-        "duplicates": 2,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 1.33,
-        "high_relevance": 2,
-        "papers": [
-          {
-            "title": "Singular Curvature in ReLU Training:Differentiation and the Gradient-Flow Limit Need Not Commute",
-            "summary": "Gradient descent (GD) is explicit Euler for gradient flow, but a state-accurate continuous-time surrogate need not remain accurate after differentiation. At every fixed nonresonant step size, ordinary automatic differentiation exactly differentiates the executed hard-ReLU GD program. We prove that, ",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30960v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Liquid Gated Attention",
-            "summary": "Real-world time series often exhibit irregular sampling and extended temporal horizons, requiring models to capture continuous-time dynamics across arbitrary intervals without prohibitive scaling costs. Discrete-time methods collapse variable time intervals into static positional steps; solver-depen",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30695v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "Neural ODE enhanced linear mixed effect models for estimating complex association patterns of time-varying covariates with the marker trajectory",
-            "summary": "Longitudinal cohort studies produce repeated data that enable the assessment of time-varying association patterns between exposures and health outcomes. Classical linear mixed-effects models (LMMs) can accommodate a large variety of association patterns while accounting for the irregularly spaced, p",
-            "published": "2026-08-30",
-            "url": "http://arxiv.org/abs/2608.29714v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-03T01:44:52.020134",
         "papers_found": 2,
@@ -1942,6 +1911,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-26T10:41:39.210111",
+        "papers_found": 4,
+        "duplicates": 5,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.25,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+            "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.40287v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "When Value Differences Lose Precision in Continuous-Time Reinforcement Learning",
+            "summary": "In continuous-time reinforcement learning, a critic may have to estimate how fast its value changes from two observations a few milliseconds apart. At low precision, both values can round to the same number. We study two ways to avoid subtracting them. The first uses the slope of the value function ",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.40149v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision",
+            "summary": "Hybrid spiking-analog (SNN-ANN) event-camera pipelines run a spiking front-end in continuous time and invoke an analog head once per window on accumulated spikes. We formalise this handoff as a finite-dimensional linear sketch of a point process and show that the conventional choice can discard, in ",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.37888v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1951,7 +1951,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-23T20:57:45.722932"
+    "last_watered": "2026-12-26T10:41:39.210104"
   },
   "htm": {
     "name": "HTM",

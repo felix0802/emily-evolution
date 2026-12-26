@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T03:36:51.956441",
+  "timestamp": "2026-12-26T10:41:43.460075",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -17,7 +17,7 @@
         "token"
       ],
       "strength": 10,
-      "discovered_at": "2026-12-26T03:36:51.956356"
+      "discovered_at": "2026-12-26T10:41:43.459936"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -34,7 +34,7 @@
         "sparse"
       ],
       "strength": 9,
-      "discovered_at": "2026-12-26T03:36:51.956417"
+      "discovered_at": "2026-12-26T10:41:43.460038"
     },
     {
       "seed_a": "Continual Learning",
@@ -51,7 +51,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-26T03:36:51.956427"
+      "discovered_at": "2026-12-26T10:41:43.460055"
     },
     {
       "seed_a": "Mixture of Experts",
@@ -68,7 +68,7 @@
         "sparse"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-26T03:36:51.956434"
+      "discovered_at": "2026-12-26T10:41:43.460064"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -83,7 +83,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-26T03:36:51.956361"
+      "discovered_at": "2026-12-26T10:41:43.459943"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -98,7 +98,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-26T03:36:51.956366"
+      "discovered_at": "2026-12-26T10:41:43.459951"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -112,7 +112,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-26T03:36:51.956353"
+      "discovered_at": "2026-12-26T10:41:43.459931"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -126,7 +126,21 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-26T03:36:51.956363"
+      "discovered_at": "2026-12-26T10:41:43.459947"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "heterogeneous",
+        "learning",
+        "reinforcement",
+        "time",
+        "what"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-26T10:41:43.459973"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -140,21 +154,7 @@
         "sparse"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-26T03:36:51.956407"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aligned",
-        "memory",
-        "models",
-        "space",
-        "training"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-26T03:36:51.956412"
+      "discovered_at": "2026-12-26T10:41:43.460022"
     }
   ],
   "total_seeds": 10
