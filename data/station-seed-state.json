@@ -1,41 +1,10 @@
 {
-  "_rotation_idx": 1010,
+  "_rotation_idx": 1011,
   "mamba": {
     "name": "Mamba (SSM)",
-    "total_papers_found": 141,
-    "watering_count": 106,
+    "total_papers_found": 143,
+    "watering_count": 107,
     "history": [
-      {
-        "timestamp": "2026-09-01T03:08:03.883843",
-        "papers_found": 5,
-        "duplicates": 3,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 1.2,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Event-Driven Language Models with Sparse Neural Activity for Neuromorphic Hardware",
-            "summary": "Inference with transformer-based large language models (LLMs) is often limited by the memory-bound KV cache and quadratic attention cost. State-space models (SSMs) mitigate this through linear attention and fixed-size recurrent states, but their large dense linear projections remain computationally ",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30439v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "A Hybrid State-Space Approach for Census-Tract Population Estimation",
-            "summary": "Sequence models---the architecture family behind large language models and, increasingly, state-of-the-art image recognition---have redefined how machines learn from high-dimensional data. Yet population estimation from satellite imagery, a task that underpins infrastructure planning, public health,",
-            "published": "2026-08-30",
-            "url": "http://arxiv.org/abs/2608.30094v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "GraM-Diff: A Unified Graph-Mamba Diffusion Framework for EEG-Based Alzheimer's Disease Data Generation and Diagnosis",
-            "summary": "Electroencephalography (EEG) is a promising, non-invasive, and cost-effective modality for Alzheimer's disease (AD) detection, but deep learning methods are limited by small and imbalanced clinical datasets. Generative augmentation offers a solution, yet existing approaches rely on inefficient class",
-            "published": "2026-08-30",
-            "url": "http://arxiv.org/abs/2608.29755v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-02T23:39:12.815241",
         "papers_found": 0,
@@ -928,6 +897,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-26T03:36:47.337198",
+        "papers_found": 2,
+        "duplicates": 3,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.5,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction",
+            "summary": "Accurate traffic speed prediction is a fundamental requirement for Intelligent Transportation Systems to mitigate congestion, economic losses, and environmental impact. Graph-based models have demonstrated strong predictive capability; however, they often operate on full-scale traffic graphs, leadin",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.40837v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
+            "summary": "Mamba-2's State Space Duality (SSD) enables hardware-efficient chunk-wise recurrence, yet its computational efficiency does not translate proportionally into prefill latency. Despite accounting for less than 5% of FLOPs, SSD consumes nearly 20% of prefill latency, motivating us to examine temporal d",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.39043v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -936,7 +929,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-23T15:27:59.342816"
+    "last_watered": "2026-12-26T03:36:47.337180"
   },
   "liquid-networks": {
     "name": "Liquid Networks",
