@@ -7373,6 +7373,36 @@
         ],
         "decided_at": "2026-12-25T18:00:02.166235"
       }
+    },
+    {
+      "id": "llm-training-free-scene-editing",
+      "name": "Training-Free Scene Editing",
+      "adopted_at": "2026-12-26T21:09:51.602416",
+      "decision": {
+        "tech_id": "llm-training-free-scene-editing",
+        "tech_name": "Training-Free Scene Editing",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-26T21:09:51.599627"
+      }
+    },
+    {
+      "id": "llm-controlled-comparison-of-wam-a",
+      "name": "Controlled Comparison of WAM and VLA",
+      "adopted_at": "2026-12-26T21:09:51.602445",
+      "decision": {
+        "tech_id": "llm-controlled-comparison-of-wam-a",
+        "tech_name": "Controlled Comparison of WAM and VLA",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-26T21:09:51.599843"
+      }
     }
   ],
   "history": [
@@ -10321,6 +10351,18 @@
       "tech_id": "llm-llm智能体自动研究（autoir）",
       "tech_name": "LLM智能体自动研究（AutoIR）",
       "timestamp": "2026-12-25T18:00:02.170286"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-training-free-scene-editing",
+      "tech_name": "Training-Free Scene Editing",
+      "timestamp": "2026-12-26T21:09:51.602423"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-controlled-comparison-of-wam-a",
+      "tech_name": "Controlled Comparison of WAM and VLA",
+      "timestamp": "2026-12-26T21:09:51.602446"
     }
   ]
 }

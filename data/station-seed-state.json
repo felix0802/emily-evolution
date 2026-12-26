@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1013,
+  "_rotation_idx": 1014,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -3025,33 +3025,9 @@
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
-    "total_papers_found": 102,
-    "watering_count": 105,
+    "total_papers_found": 103,
+    "watering_count": 106,
     "history": [
-      {
-        "timestamp": "2026-09-01T18:55:35.118793",
-        "papers_found": 2,
-        "duplicates": 7,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 1.5,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Conjoint Audio-to-Spikes Encoding and Processing for Efficient Neuromorphic Speech Recognition",
-            "summary": "Obtaining data from neuromorphic sensors and processing it with Spiking Neural Networks is a promising solution to lower the energy cost of artificial intelligence. The current rarity of natively neuromorphic datasets promotes the development of software tools to translate input sensory data into sp",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30792v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "Low-Power End-to-End Cochlear Implant Speech Denoising with Spiking Neural Networks",
-            "summary": "Cochlear implants (CI) restore hearing for individuals with severe to profound hearing loss. However, CI users often struggle to understand speech in noisy environments. Deep neural networks (DNN) have shown promise in enhancing speech for CI users, yet their high energy demands make them non-ideal ",
-            "published": "2026-08-28",
-            "url": "http://arxiv.org/abs/2608.28493v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-03T12:18:28.295645",
         "papers_found": 1,
@@ -3904,6 +3880,23 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-26T21:09:45.457894",
+        "papers_found": 1,
+        "duplicates": 7,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
+            "summary": "Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow. A recent hardware-physics co-guided distributed design closes this bandwidth wall by deploying a compact convolutional neural n",
+            "published": "2026-12-23",
+            "url": "http://arxiv.org/abs/2612.40014v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3912,7 +3905,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-24T08:24:44.064129"
+    "last_watered": "2026-12-26T21:09:45.457890"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
