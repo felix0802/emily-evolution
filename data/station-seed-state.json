@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1015,
+  "_rotation_idx": 1016,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -4985,25 +4985,8 @@
   "few-shot": {
     "name": "Few-Shot Learning",
     "total_papers_found": 73,
-    "watering_count": 103,
+    "watering_count": 104,
     "history": [
-      {
-        "timestamp": "2026-08-29T11:51:50.543598",
-        "papers_found": 1,
-        "duplicates": 4,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Robust Neural Stimulation Response Modeling Through Meta-Learning and Pretraining",
-            "summary": "Objective: Model-based closed-loop neural stimulation holds promise for therapeutic applications ranging from Parkinson's disease to sensory restoration, but deployment has been limited by two obstacles: 1) forecasting models for predicting the consequences of stimulation fail catastrophically on a ",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2608.26649v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-31T03:46:46.019688",
         "papers_found": 0,
@@ -5724,6 +5707,15 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-27T07:55:15.824618",
+        "papers_found": 0,
+        "duplicates": 5,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -5733,7 +5725,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-24T22:17:12.600325"
+    "last_watered": "2026-12-27T07:55:15.824613"
   },
   "continual-learning": {
     "name": "Continual Learning",

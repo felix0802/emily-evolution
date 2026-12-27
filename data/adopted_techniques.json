@@ -7403,6 +7403,36 @@
         ],
         "decided_at": "2026-12-26T21:09:51.599843"
       }
+    },
+    {
+      "id": "llm-numericbridge",
+      "name": "NumericBridge",
+      "adopted_at": "2026-12-27T07:55:21.304985",
+      "decision": {
+        "tech_id": "llm-numericbridge",
+        "tech_name": "NumericBridge",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-27T07:55:21.301810"
+      }
+    },
+    {
+      "id": "llm-生成式不确定性建模",
+      "name": "生成式不确定性建模",
+      "adopted_at": "2026-12-27T07:55:21.305013",
+      "decision": {
+        "tech_id": "llm-生成式不确定性建模",
+        "tech_name": "生成式不确定性建模",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-27T07:55:21.302066"
+      }
     }
   ],
   "history": [
@@ -10363,6 +10393,18 @@
       "tech_id": "llm-controlled-comparison-of-wam-a",
       "tech_name": "Controlled Comparison of WAM and VLA",
       "timestamp": "2026-12-26T21:09:51.602446"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-numericbridge",
+      "tech_name": "NumericBridge",
+      "timestamp": "2026-12-27T07:55:21.304990"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-生成式不确定性建模",
+      "tech_name": "生成式不确定性建模",
+      "timestamp": "2026-12-27T07:55:21.305014"
     }
   ]
 }
