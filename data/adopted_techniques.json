@@ -7433,6 +7433,36 @@
         ],
         "decided_at": "2026-12-27T07:55:21.302066"
       }
+    },
+    {
+      "id": "llm-预测编码（predictive-coding）",
+      "name": "预测编码（Predictive Coding）",
+      "adopted_at": "2026-12-27T14:55:28.967690",
+      "decision": {
+        "tech_id": "llm-预测编码（predictive-coding）",
+        "tech_name": "预测编码（Predictive Coding）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-27T14:55:28.963731"
+      }
+    },
+    {
+      "id": "llm-llm-智能体自动研究（autoir）",
+      "name": "LLM 智能体自动研究（AutoIR）",
+      "adopted_at": "2026-12-27T14:55:28.967728",
+      "decision": {
+        "tech_id": "llm-llm-智能体自动研究（autoir）",
+        "tech_name": "LLM 智能体自动研究（AutoIR）",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-27T14:55:28.964040"
+      }
     }
   ],
   "history": [
@@ -10405,6 +10435,18 @@
       "tech_id": "llm-生成式不确定性建模",
       "tech_name": "生成式不确定性建模",
       "timestamp": "2026-12-27T07:55:21.305014"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-预测编码（predictive-coding）",
+      "tech_name": "预测编码（Predictive Coding）",
+      "timestamp": "2026-12-27T14:55:28.967695"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-llm-智能体自动研究（autoir）",
+      "tech_name": "LLM 智能体自动研究（AutoIR）",
+      "timestamp": "2026-12-27T14:55:28.967730"
     }
   ]
 }

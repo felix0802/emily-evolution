@@ -324,17 +324,16 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_new_papers": 216,
-    "total_watering": 85,
+    "total_new_papers": 217,
+    "total_watering": 86,
     "all_keywords_matched": [
       "elastic weight",
+      "ewc",
       "catastrophic forgetting",
-      "continual learning",
       "lifelong",
-      "ewc"
+      "continual learning"
     ],
     "avg_relevance_trend": [
-      1.67,
       0.0,
       1.33,
       1.6,
@@ -353,7 +352,8 @@
       1.0,
       1.0,
       1.0,
-      1.17
+      1.17,
+      1.0
     ],
     "high_relevance_total": 49,
     "best_papers": [
@@ -388,7 +388,7 @@
         "published": "2026-11-11"
       }
     ],
-    "last_updated": "2026-12-25T03:39:22.284728"
+    "last_updated": "2026-12-27T14:55:25.057838"
   },
   "gnn": {
     "name": "Graph Neural Networks",
