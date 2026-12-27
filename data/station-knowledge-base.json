@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-21T04:31:28.460096",
-      "arxiv_papers_count": 20,
-      "arxiv_top_keywords": [
-        "post",
-        "training",
-        "teacher",
-        "reasoning",
-        "language",
-        "hybrid",
-        "retrieval",
-        "games",
-        "play",
-        "playcraft"
-      ],
-      "arxiv_strategies": [
-        "cs.AI 最新",
-        "cs.LG 最新",
-        "cs.CL 最新"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "feature-extraction",
-        "time-series-forecasting"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 13,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Mixture of Experts",
-        "papers_found": 9
-      }
-    },
-    {
       "timestamp": "2026-11-21T13:48:22.215251",
       "arxiv_papers_count": 19,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Continual Learning",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-27T20:15:09.528028",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "learning",
+        "world",
+        "graph",
+        "neural",
+        "training",
+        "transfer",
+        "regression",
+        "language",
+        "variations",
+        "gnns"
+      ],
+      "arxiv_strategies": [
+        "搜索: graph neural network",
+        "搜索: transfer learning",
+        "搜索: world model"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "time-series-forecasting",
+        "automatic-speech-recognition"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 17,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Mixture of Experts",
+        "papers_found": 8
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-27T14:55:30.535569",
+  "last_updated": "2026-12-27T20:15:09.528045",
   "evolution_summary": {
     "total_adopted": 497,
     "adopted_list": [
@@ -5231,7 +5231,7 @@
       },
       "moe": {
         "name": "Mixture of Experts",
-        "watering": 96,
+        "watering": 97,
         "papers": 182
       },
       "kv-cache": {
@@ -5367,14 +5367,14 @@
         "name": "Mixture of Experts",
         "new_papers": 182,
         "keywords_matched": [
-          "moe",
-          "router",
-          "mixture of experts",
           "expert routing",
-          "deepseek"
+          "mixture of experts",
+          "router",
+          "deepseek",
+          "moe"
         ],
         "high_relevance_total": 132,
-        "avg_relevance_latest": 1.75,
+        "avg_relevance_latest": 0.0,
         "best_papers_count": 10
       },
       "kv-cache": {
@@ -5392,6 +5392,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-27T14:55:30.541206"
+    "last_evolution": "2026-12-27T20:15:09.532711"
   }
 }

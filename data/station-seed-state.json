@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1017,
+  "_rotation_idx": 1018,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -6814,17 +6814,8 @@
   "moe": {
     "name": "Mixture of Experts",
     "total_papers_found": 182,
-    "watering_count": 96,
+    "watering_count": 97,
     "history": [
-      {
-        "timestamp": "2026-08-25T22:13:06.791485",
-        "papers_found": 0,
-        "duplicates": 9,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-26T19:29:18.319533",
         "papers_found": 3,
@@ -7885,6 +7876,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-27T20:15:06.054559",
+        "papers_found": 0,
+        "duplicates": 8,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -7896,7 +7896,7 @@
       "switch transformer",
       "deepseek"
     ],
-    "last_watered": "2026-12-25T11:11:59.143883"
+    "last_watered": "2026-12-27T20:15:06.054553"
   },
   "kv-cache": {
     "name": "KV Cache Optimization",
