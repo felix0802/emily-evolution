@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1014,
+  "_rotation_idx": 1015,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -3909,18 +3909,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 128,
-    "watering_count": 105,
+    "total_papers_found": 129,
+    "watering_count": 106,
     "history": [
-      {
-        "timestamp": "2026-08-30T23:59:22.316337",
-        "papers_found": 0,
-        "duplicates": 8,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-01T22:08:45.944409",
         "papers_found": 3,
@@ -4960,6 +4951,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-27T01:04:52.464222",
+        "papers_found": 1,
+        "duplicates": 5,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+            "summary": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recur",
+            "published": "2026-12-22",
+            "url": "http://arxiv.org/abs/2612.39772v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4972,7 +4980,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-24T16:54:29.812454"
+    "last_watered": "2026-12-27T01:04:52.464216"
   },
   "few-shot": {
     "name": "Few-Shot Learning",
