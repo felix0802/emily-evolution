@@ -7463,6 +7463,21 @@
         ],
         "decided_at": "2026-12-27T14:55:28.964040"
       }
+    },
+    {
+      "id": "llm-跨层共享-kv-缓存压缩",
+      "name": "跨层共享 KV 缓存压缩",
+      "adopted_at": "2026-12-28T08:57:11.952379",
+      "decision": {
+        "tech_id": "llm-跨层共享-kv-缓存压缩",
+        "tech_name": "跨层共享 KV 缓存压缩",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-28T08:57:11.949628"
+      }
     }
   ],
   "history": [
@@ -10447,6 +10462,12 @@
       "tech_id": "llm-llm-智能体自动研究（autoir）",
       "tech_name": "LLM 智能体自动研究（AutoIR）",
       "timestamp": "2026-12-27T14:55:28.967730"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-跨层共享-kv-缓存压缩",
+      "tech_name": "跨层共享 KV 缓存压缩",
+      "timestamp": "2026-12-28T08:57:11.952386"
     }
   ]
 }

@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 601,
-      "timestamp": "2026-12-14T16:28:53.744140",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 602,
       "timestamp": "2026-12-15T13:31:27.263463",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 651,
+      "timestamp": "2026-12-28T08:57:05.530205",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1179,7 +1179,7 @@
         1.0,
         1.0,
         1.0,
-        1.0,
+        0.758,
         0.758,
         0.758,
         0.758,
@@ -1199,7 +1199,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.652,
         0.652,
         0.652,
@@ -1210,6 +1209,7 @@
         0.652,
         0.652,
         0.652,
+        0.806,
         0.806,
         0.806,
         0.806,
@@ -1365,11 +1365,10 @@
     },
     "gnn": {
       "name": "Graph Neural Networks",
-      "info_gain": 0.931,
+      "info_gain": 0.857,
       "novelty": 0.857,
-      "motivation_score": 0.84,
+      "motivation_score": 0.81,
       "info_gain_history": [
-        0.889,
         1.0,
         1.0,
         1.0,
@@ -1389,7 +1388,8 @@
         0.931,
         0.931,
         0.931,
-        0.931
+        0.931,
+        0.857
       ]
     }
   },
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 494,
+  "total_motivation_evaluations": 495,
   "current_prediction_error": 0.7
 }

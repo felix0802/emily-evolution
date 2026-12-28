@@ -393,18 +393,17 @@
   "gnn": {
     "name": "Graph Neural Networks",
     "total_new_papers": 188,
-    "total_watering": 81,
+    "total_watering": 82,
     "all_keywords_matched": [
-      "graph attention",
-      "node embedding",
-      "message passing",
-      "graph transformer",
-      "graph neural",
       "gnn",
-      "geometric"
+      "graph attention",
+      "graph transformer",
+      "message passing",
+      "geometric",
+      "graph neural",
+      "node embedding"
     ],
     "avg_relevance_trend": [
-      1.57,
       1.0,
       0.0,
       0.0,
@@ -423,6 +422,7 @@
       1.0,
       0.0,
       1.57,
+      0.0,
       0.0
     ],
     "high_relevance_total": 86,
@@ -478,7 +478,7 @@
         "published": "2026-08-21"
       }
     ],
-    "last_updated": "2026-12-25T22:30:27.593065"
+    "last_updated": "2026-12-28T08:57:05.516688"
   },
   "moe": {
     "name": "Mixture of Experts",
