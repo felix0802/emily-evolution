@@ -126,15 +126,14 @@
   "mamba": {
     "name": "Mamba (SSM)",
     "total_new_papers": 138,
-    "total_watering": 87,
+    "total_watering": 88,
     "all_keywords_matched": [
-      "state space",
-      "selective scan",
       "ssm",
-      "mamba"
+      "state space",
+      "mamba",
+      "selective scan"
     ],
     "avg_relevance_trend": [
-      1.25,
       1.17,
       0.0,
       1.4,
@@ -153,7 +152,8 @@
       1.33,
       0.0,
       1.0,
-      1.5
+      1.5,
+      0.0
     ],
     "high_relevance_total": 55,
     "best_papers": [
@@ -188,7 +188,7 @@
         "published": "2026-11-16"
       }
     ],
-    "last_updated": "2026-12-26T03:36:47.312722"
+    "last_updated": "2026-12-28T20:25:44.461965"
   },
   "liquid-networks": {
     "name": "Liquid Networks",

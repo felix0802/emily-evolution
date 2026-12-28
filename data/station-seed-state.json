@@ -1,19 +1,10 @@
 {
-  "_rotation_idx": 1020,
+  "_rotation_idx": 1021,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
-    "watering_count": 107,
+    "watering_count": 108,
     "history": [
-      {
-        "timestamp": "2026-09-02T23:39:12.815241",
-        "papers_found": 0,
-        "duplicates": 7,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-04T12:19:16.394115",
         "papers_found": 0,
@@ -921,6 +912,15 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-28T20:25:44.462636",
+        "papers_found": 0,
+        "duplicates": 5,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -929,7 +929,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-26T03:36:47.337180"
+    "last_watered": "2026-12-28T20:25:44.462631"
   },
   "liquid-networks": {
     "name": "Liquid Networks",
