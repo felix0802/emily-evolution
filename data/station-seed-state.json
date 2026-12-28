@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1018,
+  "_rotation_idx": 1019,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -7901,17 +7901,8 @@
   "kv-cache": {
     "name": "KV Cache Optimization",
     "total_papers_found": 176,
-    "watering_count": 97,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-26T00:33:03.842646",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-08-26T22:33:14.433279",
         "papers_found": 2,
@@ -8929,6 +8920,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-28T01:46:26.360041",
+        "papers_found": 0,
+        "duplicates": 9,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -8940,7 +8940,7 @@
       "flash attention",
       "speculative decoding"
     ],
-    "last_watered": "2026-12-25T17:59:58.260813"
+    "last_watered": "2026-12-28T01:46:26.360037"
   },
   "gnn": {
     "name": "Graph Neural Networks",
