@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1021,
+  "_rotation_idx": 1022,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -933,33 +933,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 191,
-    "watering_count": 107,
+    "total_papers_found": 192,
+    "watering_count": 108,
     "history": [
-      {
-        "timestamp": "2026-09-03T01:44:52.020134",
-        "papers_found": 2,
-        "duplicates": 5,
-        "irrelevant_filtered": 3,
-        "avg_relevance": 1.5,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "The Multiple Timescales of Gradient Descent on the Edge of Stability: A Perturbative Derivation of the Central Flow",
-            "summary": "The central flow of Cohen et al. (2025) is an empirically accurate continuous-time model of gradient descent at the edge of stability in deep learning, However, its derivation is heuristic. We propose a perturbative regime in which the central flow is the limit of gradient descent: we assume that th",
-            "published": "2026-09-01",
-            "url": "http://arxiv.org/abs/2609.01034v1",
-            "seed_match_score": 2
-          },
-          {
-            "title": "GenONet: A Generative operator Network for High-Resolution Precipitation Nowcasting",
-            "summary": "High-resolution precipitation nowcasting is critical for reducing the impacts of severe weather but remains difficult because of rapid storm evolution. Deep learning models have shown great promise for this task, but their predictive skill often deteriorates over longer forecast horizons. This leads",
-            "published": "2026-09-01",
-            "url": "http://arxiv.org/abs/2609.00544v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-04T17:13:11.105283",
         "papers_found": 1,
@@ -1942,6 +1918,23 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-29T04:03:06.814849",
+        "papers_found": 1,
+        "duplicates": 8,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 2.0,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Simulation-Free Variational Inference for Latent Continuous-Time Markov Chains",
+            "summary": "Latent continuous-time Markov chains (CTMCs) are a widely-used model class in systems biology, epidemiology, and spatial statistics, but learning them from noisy observations requires inference over unobserved continuous-time dynamics and can become prohibitively expensive in large state spaces. We ",
+            "published": "2026-12-24",
+            "url": "http://arxiv.org/abs/2612.41583v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1951,7 +1944,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-26T10:41:39.210104"
+    "last_watered": "2026-12-29T04:03:06.814843"
   },
   "htm": {
     "name": "HTM",
