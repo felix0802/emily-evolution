@@ -7478,6 +7478,21 @@
         ],
         "decided_at": "2026-12-28T08:57:11.949628"
       }
+    },
+    {
+      "id": "llm-检查点逆向分析（checkpoint-unscramblin",
+      "name": "检查点逆向分析（Checkpoint Unscrambling）",
+      "adopted_at": "2026-12-29T21:57:45.848468",
+      "decision": {
+        "tech_id": "llm-检查点逆向分析（checkpoint-unscramblin",
+        "tech_name": "检查点逆向分析（Checkpoint Unscrambling）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-29T21:57:45.845489"
+      }
     }
   ],
   "history": [
@@ -10468,6 +10483,12 @@
       "tech_id": "llm-跨层共享-kv-缓存压缩",
       "tech_name": "跨层共享 KV 缓存压缩",
       "timestamp": "2026-12-28T08:57:11.952386"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-检查点逆向分析（checkpoint-unscramblin",
+      "tech_name": "检查点逆向分析（Checkpoint Unscrambling）",
+      "timestamp": "2026-12-29T21:57:45.848474"
     }
   ]
 }

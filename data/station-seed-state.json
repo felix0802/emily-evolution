@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1023,
+  "_rotation_idx": 1024,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -3019,25 +3019,8 @@
   "spiking-nn": {
     "name": "Spiking Neural Networks",
     "total_papers_found": 103,
-    "watering_count": 106,
+    "watering_count": 107,
     "history": [
-      {
-        "timestamp": "2026-09-03T12:18:28.295645",
-        "papers_found": 1,
-        "duplicates": 8,
-        "irrelevant_filtered": 1,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Benchmarking spiking neural networks across sensing modalities on edge devices",
-            "summary": "Edge computing systems need to support diverse sensing workloads under tight energy and memory constraints, thereby motivating deployment-aware model selection. Spiking neural networks (SNNs) are a promising alternative to conventional artificial neural networks (ANNs), yet systematic evidence for w",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2609.00026v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-04T22:02:40.755537",
         "papers_found": 0,
@@ -3890,6 +3873,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-29T21:57:42.909341",
+        "papers_found": 0,
+        "duplicates": 8,
+        "irrelevant_filtered": 2,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -3898,7 +3890,7 @@
       "neuromorphic",
       "spike-timing"
     ],
-    "last_watered": "2026-12-26T21:09:45.457890"
+    "last_watered": "2026-12-29T21:57:42.909337"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

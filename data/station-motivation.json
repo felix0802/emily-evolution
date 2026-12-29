@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 605,
-      "timestamp": "2026-12-17T01:11:26.829932",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 606,
       "timestamp": "2026-12-17T07:52:06.578903",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 655,
+      "timestamp": "2026-12-29T21:57:42.922852",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1175,7 +1175,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.758,
         0.758,
         0.758,
@@ -1186,16 +1185,16 @@
         0.758,
         0.758,
         0.758,
+        0.957,
         0.957
       ]
     },
     "spiking-nn": {
       "name": "Spiking Neural Networks",
-      "info_gain": 0.806,
+      "info_gain": 0.391,
       "novelty": 0.75,
-      "motivation_score": 0.757,
+      "motivation_score": 0.592,
       "info_gain_history": [
-        1.0,
         0.652,
         0.652,
         0.652,
@@ -1215,7 +1214,8 @@
         0.806,
         0.806,
         0.806,
-        0.806
+        0.806,
+        0.391
       ]
     },
     "non-transformer": {
@@ -1375,7 +1375,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.931,
         0.931,
         0.931,
@@ -1386,6 +1385,7 @@
         0.931,
         0.931,
         0.931,
+        0.857,
         0.857,
         0.857,
         0.857,
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 498,
+  "total_motivation_evaluations": 499,
   "current_prediction_error": 0.7
 }
