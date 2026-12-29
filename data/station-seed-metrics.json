@@ -245,20 +245,19 @@
   },
   "htm": {
     "name": "HTM",
-    "total_new_papers": 193,
-    "total_watering": 95,
+    "total_new_papers": 197,
+    "total_watering": 96,
     "all_keywords_matched": [
+      "online learning",
       "sequence memory",
+      "anomaly detection",
       "cortical",
       "hierarchical temporal",
-      "online learning",
       "sparse distributed",
-      "predictive coding",
-      "anomaly detection"
+      "predictive coding"
     ],
     "avg_relevance_trend": [
       1.0,
-      1.0,
       0.0,
       1.0,
       1.0,
@@ -269,6 +268,7 @@
       1.0,
       1.0,
       0.0,
+      1.0,
       1.0,
       1.0,
       1.0,
@@ -280,7 +280,7 @@
     ],
     "high_relevance_total": 3,
     "best_papers": [],
-    "last_updated": "2026-12-26T17:02:06.647926"
+    "last_updated": "2026-12-29T14:06:20.084026"
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",

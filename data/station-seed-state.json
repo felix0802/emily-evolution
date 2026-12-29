@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1022,
+  "_rotation_idx": 1023,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -1948,40 +1948,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 198,
-    "watering_count": 107,
+    "total_papers_found": 202,
+    "watering_count": 108,
     "history": [
-      {
-        "timestamp": "2026-09-03T06:35:41.820711",
-        "papers_found": 3,
-        "duplicates": 0,
-        "irrelevant_filtered": 7,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "RINSE: Robust Target-Time Normality Estimation for Zero-Shot Graph Anomaly Detection",
-            "summary": "Zero-shot graph anomaly detection seeks to deploy a detector trained on source graphs to unseen, unlabeled targets, yet domain shift can make source-derived notions of normality unreliable. We introduce RINSE (Robust Iterative Normality Self-Estimation), a gradient-free target-time framework that ke",
-            "published": "2026-09-02",
-            "url": "http://arxiv.org/abs/2609.02497v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "SSAKG 2.0: An Open-Source Package for Structural Associative Sequence Memory and Context-Based Retrieval",
-            "summary": "This article presents SSAKG 2.0, an open-source software package for constructing and operating Structural Sequential Associative Knowledge Graphs (SSAKGs). An SSAKG represents objects as graph vertices and ordered sequences as structural patterns of graph connections. The resulting sparse graph is ",
-            "published": "2026-09-01",
-            "url": "http://arxiv.org/abs/2609.01849v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "A Study of Hidden-State Optimization Order in Predictive Coding Networks",
-            "summary": "Local learning methods offer an alternative to end-to-end backpropagation, but their unstructured local objectives can produce weak feature learning in deep networks. We study whether the order of hidden-state optimization can address this limitation. We propose a boundary-first inference schedule t",
-            "published": "2026-09-01",
-            "url": "http://arxiv.org/abs/2609.00686v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-04T19:58:25.660741",
         "papers_found": 0,
@@ -3000,6 +2969,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-29T14:06:20.084594",
+        "papers_found": 4,
+        "duplicates": 0,
+        "irrelevant_filtered": 6,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+            "summary": "LLM agents execute interdependent steps, allowing local errors to propagate through subsequent actions. Runtime detectors must identify such errors from the observed trajectory prefix. Changing tasks, tools, and policies can introduce new failure patterns, while feedback on detection errors arrives ",
+            "published": "2026-12-28",
+            "url": "http://arxiv.org/abs/2612.44287v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+            "summary": "Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limit",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.43697v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation",
+            "summary": "With the widespread application of autoencoders in anomaly detection, providing reliable explanations for detected anomalies has become increasingly important for enhancing the credibility and practical utility of anomaly detection results. Most existing explanation methods rely on the learned param",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.43683v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3014,7 +3014,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-26T17:02:06.648357"
+    "last_watered": "2026-12-29T14:06:20.084590"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T04:03:10.802855",
+  "timestamp": "2026-12-29T14:06:24.710116",
   "connections": [
     {
       "seed_a": "Mixture of Experts",
@@ -16,7 +16,7 @@
         "sparse"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-29T04:03:10.802846"
+      "discovered_at": "2026-12-29T14:06:24.710109"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -31,7 +31,7 @@
         "state"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-29T04:03:10.802753"
+      "discovered_at": "2026-12-29T14:06:24.710035"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -47,7 +47,7 @@
         "state"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-29T04:03:10.802828"
+      "discovered_at": "2026-12-29T14:06:24.710094"
     },
     {
       "seed_a": "Continual Learning",
@@ -63,7 +63,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-29T04:03:10.802839"
+      "discovered_at": "2026-12-29T14:06:24.710103"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -78,7 +78,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-29T04:03:10.802765"
+      "discovered_at": "2026-12-29T14:06:24.710044"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -92,7 +92,7 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T04:03:10.802738"
+      "discovered_at": "2026-12-29T14:06:24.710024"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -106,7 +106,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T04:03:10.802759"
+      "discovered_at": "2026-12-29T14:06:24.710039"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -120,7 +120,21 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T04:03:10.802762"
+      "discovered_at": "2026-12-29T14:06:24.710042"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "mitigating",
+        "parameter",
+        "with",
+        "without"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-29T14:06:24.710071"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -134,20 +148,7 @@
         "models"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T04:03:10.802818"
-    },
-    {
-      "seed_a": "Spiking Neural Networks",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "distributed",
-        "efficient",
-        "language",
-        "models"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-29T04:03:10.802815"
+      "discovered_at": "2026-12-29T14:06:24.710086"
     }
   ],
   "total_seeds": 10
