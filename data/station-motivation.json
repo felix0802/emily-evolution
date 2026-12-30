@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 608,
-      "timestamp": "2026-12-17T20:05:40.346364",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 609,
       "timestamp": "2026-12-18T01:05:21.192311",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 658,
+      "timestamp": "2026-12-30T18:48:35.746969",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "mamba",
+          0.91
+        ],
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1172,7 +1172,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.758,
         0.758,
         0.758,
@@ -1183,6 +1182,7 @@
         0.758,
         0.758,
         0.758,
+        0.957,
         0.957,
         0.957,
         0.957,
@@ -1202,7 +1202,6 @@
         0.652,
         0.652,
         0.652,
-        0.652,
         0.806,
         0.806,
         0.806,
@@ -1213,6 +1212,7 @@
         0.806,
         0.806,
         0.806,
+        0.391,
         0.391,
         0.391,
         0.391
@@ -1272,7 +1272,7 @@
         1.0,
         1.0,
         1.0,
-        1.0,
+        0.628,
         0.628
       ]
     },
@@ -1372,7 +1372,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.931,
         0.931,
         0.931,
@@ -1383,6 +1382,7 @@
         0.931,
         0.931,
         0.931,
+        0.857,
         0.857,
         0.857,
         0.857,
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 501,
+  "total_motivation_evaluations": 502,
   "current_prediction_error": 0.7
 }

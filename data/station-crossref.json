@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T11:23:56.521833",
+  "timestamp": "2026-12-30T18:48:39.403271",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T11:23:56.521699"
+      "discovered_at": "2026-12-30T18:48:39.403176"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,7 +32,7 @@
         "through"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T11:23:56.521798"
+      "discovered_at": "2026-12-30T18:48:39.403246"
     },
     {
       "seed_a": "Mixture of Experts",
@@ -49,23 +49,7 @@
         "sparse"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T11:23:56.521823"
-    },
-    {
-      "seed_a": "Continual Learning",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "allocation",
-        "aware",
-        "expert",
-        "geometry",
-        "language",
-        "models",
-        "with"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-30T11:23:56.521814"
+      "discovered_at": "2026-12-30T18:48:39.403264"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -80,7 +64,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-30T11:23:56.521713"
+      "discovered_at": "2026-12-30T18:48:39.403187"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -94,21 +78,7 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-30T11:23:56.521681"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "free",
-        "language",
-        "learning",
-        "models",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-30T11:23:56.521706"
+      "discovered_at": "2026-12-30T18:48:39.403162"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -122,21 +92,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-30T11:23:56.521710"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "mitigating",
-        "parameter",
-        "with",
-        "without"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-30T11:23:56.521758"
+      "discovered_at": "2026-12-30T18:48:39.403183"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -150,7 +106,46 @@
         "models"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-30T11:23:56.521783"
+      "discovered_at": "2026-12-30T18:48:39.403235"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "modeling",
+        "state",
+        "stochastic"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-30T18:48:39.403197"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "dynamic",
+        "graph",
+        "linear"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-30T18:48:39.403214"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "mitigating",
+        "with",
+        "without"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-30T18:48:39.403218"
     }
   ],
   "total_seeds": 10

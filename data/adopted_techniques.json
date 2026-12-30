@@ -7538,6 +7538,21 @@
         ],
         "decided_at": "2026-12-30T11:23:56.482317"
       }
+    },
+    {
+      "id": "llm-神经网络编程（neural-network-programm",
+      "name": "神经网络编程（Neural Network Programming）",
+      "adopted_at": "2026-12-30T18:48:39.378374",
+      "decision": {
+        "tech_id": "llm-神经网络编程（neural-network-programm",
+        "tech_name": "神经网络编程（Neural Network Programming）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-30T18:48:39.375326"
+      }
     }
   ],
   "history": [
@@ -10552,6 +10567,12 @@
       "tech_id": "llm-协方差图渲染与信息分离探测",
       "tech_name": "协方差图渲染与信息分离探测",
       "timestamp": "2026-12-30T11:23:56.486247"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-神经网络编程（neural-network-programm",
+      "tech_name": "神经网络编程（Neural Network Programming）",
+      "timestamp": "2026-12-30T18:48:39.378382"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1026,
+  "_rotation_idx": 1027,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -5722,26 +5722,9 @@
   },
   "continual-learning": {
     "name": "Continual Learning",
-    "total_papers_found": 222,
-    "watering_count": 102,
+    "total_papers_found": 225,
+    "watering_count": 103,
     "history": [
-      {
-        "timestamp": "2026-08-29T15:50:02.268908",
-        "papers_found": 1,
-        "duplicates": 5,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 2.0,
-        "high_relevance": 1,
-        "papers": [
-          {
-            "title": "Unifying Detection and Adaptation in Task-Free Continual Learning",
-            "summary": "To mitigate catastrophic forgetting in downstream continual learning (CL) for large language models (LLMs), existing methods typically constrain parameter updates or introduce task-specific adaptation modules. However, these methods often rely on explicit task boundaries during training, limiting th",
-            "published": "2026-08-27",
-            "url": "http://arxiv.org/abs/2608.27070v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-31T10:10:55.675906",
         "papers_found": 4,
@@ -6793,6 +6776,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-30T18:48:35.733287",
+        "papers_found": 3,
+        "duplicates": 3,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Overlooked Tangential Dilemma in Continual Learning: Stability--Plasticity Dilemma in Projection and Regularization Methods",
+            "summary": "Continual learning aims to balance the dilemma between stability, retaining the knowledge learnt through previous tasks, and plasticity, performing well on new tasks. However, while existing continual learning methods primarily rely on projection or regularization, their inherent limitations have no",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.43795v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Drift, Computation, and Prediction: Toward an Optimization Foundation for Continual Learning",
+            "summary": "Continual learning must choose which observations to retain and how much optimization to perform as their distribution changes. We study both choices in noisy regression with a drifting coefficient and an idealized optimizer: exact ball-proximal calls, whose radius is a step size times the gradient ",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.43520v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks",
+            "summary": "Continual learning has emerged as a critical research direction, enabling models to adapt to new tasks without forgetting previously acquired knowledge. While notable progress has been made, existing studies typically assume both a homogeneous modality configuration and a uniform prediction interfac",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.43227v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -6802,7 +6816,7 @@
       "ewc",
       "elastic weight"
     ],
-    "last_watered": "2026-12-27T14:55:25.058513"
+    "last_watered": "2026-12-30T18:48:35.733283"
   },
   "moe": {
     "name": "Mixture of Experts",
