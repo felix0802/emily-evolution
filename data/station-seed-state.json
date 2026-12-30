@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1024,
+  "_rotation_idx": 1025,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -3894,40 +3894,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 129,
-    "watering_count": 106,
+    "total_papers_found": 133,
+    "watering_count": 107,
     "history": [
-      {
-        "timestamp": "2026-09-01T22:08:45.944409",
-        "papers_found": 3,
-        "duplicates": 5,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "DASC: Decay-Aware State Compression for Hybrid Linear-Attention Serving",
-            "summary": "Hybrid linear-attention architectures have recently scaled to large open-weight models, offering quality competitive with full attention while substantially reducing key/value (KV) cache growth. However, their in-place recurrent-state updates complicate cache management: prefix reuse requires state ",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30386v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Tail-Replay: Escaping the Curse of Linear Attention in Prefix Caching for Hybrid LLMs",
-            "summary": "Hybrid large language models interleave full-attention layers with linear-attention layers to reduce the cost of long-context inference. This structure complicates prefix caching: full-attention key-value caches are token-addressable, whereas linear-attention layers maintain recurrent states that ca",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2608.30310v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Sliding-window beats linear attention",
-            "summary": "Due to the nature of quadratic attention, Large Language Models (LLMs) consume a lot of memory and energy. Every new token costs more than the previous one. For each additional token, the keys and values must be stored in memory indefinitely, which is unsustainable.   Several alternatives have been ",
-            "published": "2026-08-28",
-            "url": "http://arxiv.org/abs/2608.28444v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-03T17:21:12.779221",
         "papers_found": 1,
@@ -4953,6 +4922,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-30T02:21:33.959827",
+        "papers_found": 4,
+        "duplicates": 1,
+        "irrelevant_filtered": 5,
+        "avg_relevance": 1.5,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
+            "summary": "Selective state space models (SSMs) rely on ordered scans, whereas combinatorial complexes, a general framework encompassing graphs, hypergraphs, simplicial complexes, and cellular complexes, have no canonical ordering of their cells. Imposing a linearization, as in existing Graph Mamba approaches, ",
+            "published": "2026-12-28",
+            "url": "http://arxiv.org/abs/2612.44429v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States",
+            "summary": "Continuous-time dynamic graphs (CTDGs) represent interactions as timestamped events, as in social, e-learning, and decentralized finance (DeFi) networks. Existing models trade sequence cost against memory capacity: Transformer encoders become expensive on long histories unless events are merged into",
+            "published": "2026-12-28",
+            "url": "http://arxiv.org/abs/2612.44320v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Do RWKV Models Pivot Through English? A Calibrated and Causal Study",
+            "summary": "Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is unclear if this phenomenon also applies to linear RNNs. We test RWKV-6 (1.6B, 3B), RWKV-7 (1",
+            "published": "2026-12-26",
+            "url": "http://arxiv.org/abs/2612.43057v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -4965,7 +4965,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-27T01:04:52.464216"
+    "last_watered": "2026-12-30T02:21:33.959820"
   },
   "few-shot": {
     "name": "Few-Shot Learning",

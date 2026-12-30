@@ -1,6 +1,39 @@
 {
-  "timestamp": "2026-12-29T21:57:45.873349",
+  "timestamp": "2026-12-30T02:21:41.945261",
   "connections": [
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [
+        "mamba",
+        "state space"
+      ],
+      "shared_paper_concepts": [
+        "learning",
+        "models",
+        "space",
+        "state"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-30T02:21:41.945135"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "drafting",
+        "models",
+        "recurrent",
+        "space",
+        "state",
+        "study",
+        "through"
+      ],
+      "strength": 8,
+      "discovered_at": "2026-12-30T02:21:41.945230"
+    },
     {
       "seed_a": "Mixture of Experts",
       "seed_b": "KV Cache Optimization",
@@ -16,38 +49,7 @@
         "sparse"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-29T21:57:45.873341"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [
-        "mamba",
-        "state space"
-      ],
-      "shared_paper_concepts": [
-        "models",
-        "space",
-        "state"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-29T21:57:45.873258"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "drafting",
-        "models",
-        "recurrent",
-        "space",
-        "sparse",
-        "state"
-      ],
-      "strength": 7,
-      "discovered_at": "2026-12-29T21:57:45.873324"
+      "discovered_at": "2026-12-30T02:21:41.945252"
     },
     {
       "seed_a": "Continual Learning",
@@ -63,7 +65,7 @@
         "with"
       ],
       "strength": 7,
-      "discovered_at": "2026-12-29T21:57:45.873334"
+      "discovered_at": "2026-12-30T02:21:41.945243"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -78,7 +80,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-29T21:57:45.873269"
+      "discovered_at": "2026-12-30T02:21:41.945149"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -92,7 +94,7 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T21:57:45.873243"
+      "discovered_at": "2026-12-30T02:21:41.945118"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -106,7 +108,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T21:57:45.873263"
+      "discovered_at": "2026-12-30T02:21:41.945142"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -120,7 +122,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T21:57:45.873266"
+      "discovered_at": "2026-12-30T02:21:41.945145"
     },
     {
       "seed_a": "HTM",
@@ -134,7 +136,7 @@
         "without"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T21:57:45.873299"
+      "discovered_at": "2026-12-30T02:21:41.945192"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -148,7 +150,7 @@
         "models"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-29T21:57:45.873315"
+      "discovered_at": "2026-12-30T02:21:41.945215"
     }
   ],
   "total_seeds": 10

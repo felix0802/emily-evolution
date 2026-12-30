@@ -7493,6 +7493,36 @@
         ],
         "decided_at": "2026-12-29T21:57:45.845489"
       }
+    },
+    {
+      "id": "llm-ep2d信道预测",
+      "name": "EP2D信道预测",
+      "adopted_at": "2026-12-30T02:21:39.282719",
+      "decision": {
+        "tech_id": "llm-ep2d信道预测",
+        "tech_name": "EP2D信道预测",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-30T02:21:39.278847"
+      }
+    },
+    {
+      "id": "llm-预测编码",
+      "name": "预测编码",
+      "adopted_at": "2026-12-30T02:21:39.282757",
+      "decision": {
+        "tech_id": "llm-预测编码",
+        "tech_name": "预测编码",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-30T02:21:39.279099"
+      }
     }
   ],
   "history": [
@@ -10489,6 +10519,18 @@
       "tech_id": "llm-检查点逆向分析（checkpoint-unscramblin",
       "tech_name": "检查点逆向分析（Checkpoint Unscrambling）",
       "timestamp": "2026-12-29T21:57:45.848474"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-ep2d信道预测",
+      "tech_name": "EP2D信道预测",
+      "timestamp": "2026-12-30T02:21:39.282724"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-预测编码",
+      "tech_name": "预测编码",
+      "timestamp": "2026-12-30T02:21:39.282759"
     }
   ]
 }
