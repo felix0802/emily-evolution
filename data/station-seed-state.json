@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1025,
+  "_rotation_idx": 1026,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -4969,18 +4969,9 @@
   },
   "few-shot": {
     "name": "Few-Shot Learning",
-    "total_papers_found": 73,
-    "watering_count": 104,
+    "total_papers_found": 74,
+    "watering_count": 105,
     "history": [
-      {
-        "timestamp": "2026-08-31T03:46:46.019688",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-02T01:40:02.541808",
         "papers_found": 0,
@@ -5701,6 +5692,23 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-30T11:23:52.475766",
+        "papers_found": 1,
+        "duplicates": 3,
+        "irrelevant_filtered": 6,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "Predicting Individual Decision-Making Via In-Context Learning",
+            "summary": "Human decision-making encompasses a wide spectrum--from routine choices to high-stakes decision--often modeled as risky gambles with probabilistic payoffs. Empirical studies show that individuals' choices frequently diverge from the objective optimum, highlighting the importance of modeling subjecti",
+            "published": "2026-12-28",
+            "url": "http://arxiv.org/abs/2612.44201v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5710,7 +5718,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-27T07:55:15.824613"
+    "last_watered": "2026-12-30T11:23:52.475760"
   },
   "continual-learning": {
     "name": "Continual Learning",
