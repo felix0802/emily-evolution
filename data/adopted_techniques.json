@@ -7583,6 +7583,21 @@
         ],
         "decided_at": "2026-12-31T00:43:09.782465"
       }
+    },
+    {
+      "id": "llm-差分隐私推理优化",
+      "name": "差分隐私推理优化",
+      "adopted_at": "2026-12-31T17:35:11.316989",
+      "decision": {
+        "tech_id": "llm-差分隐私推理优化",
+        "tech_name": "差分隐私推理优化",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-31T17:35:11.314216"
+      }
     }
   ],
   "history": [
@@ -10615,6 +10630,12 @@
       "tech_id": "llm-风险控制的-kv-缓存预算选择（brace-kv）",
       "tech_name": "风险控制的 KV 缓存预算选择（BRACE-KV）",
       "timestamp": "2026-12-31T00:43:09.785416"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-差分隐私推理优化",
+      "tech_name": "差分隐私推理优化",
+      "timestamp": "2026-12-31T17:35:11.316993"
     }
   ]
 }

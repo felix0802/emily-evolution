@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-25T10:37:27.092219",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "world",
-        "graph",
-        "learning",
-        "transfer",
-        "efficient",
-        "source",
-        "agent",
-        "action",
-        "actions",
-        "aaas"
-      ],
-      "arxiv_strategies": [
-        "搜索: graph neural network",
-        "搜索: transfer learning",
-        "搜索: world model"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "time-series-forecasting",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 28,
-        "adopted": 0,
-        "decisions": 0
-      },
-      "seed_watering": {
-        "seed_name": "Mamba (SSM)",
-        "papers_found": 5
-      }
-    },
-    {
       "timestamp": "2026-11-25T20:46:05.458336",
       "arxiv_papers_count": 16,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "KV Cache Optimization",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-31T17:35:11.328280",
+      "arxiv_papers_count": 21,
+      "arxiv_top_keywords": [
+        "task",
+        "learning",
+        "calibration",
+        "language",
+        "body",
+        "whole",
+        "anthrovla",
+        "human",
+        "threat",
+        "programming"
+      ],
+      "arxiv_strategies": [
+        "cs.AI 最新",
+        "cs.LG 最新",
+        "cs.CL 最新"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 14,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Graph Neural Networks",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-31T08:43:05.492127",
+  "last_updated": "2026-12-31T17:35:11.328294",
   "evolution_summary": {
-    "total_adopted": 505,
+    "total_adopted": 506,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5199,7 +5199,8 @@
       "协方差图渲染与信息分离探测",
       "神经网络编程（Neural Network Programming）",
       "解耦近端/远端 KV 草稿（Bifocal）",
-      "风险控制的 KV 缓存预算选择（BRACE-KV）"
+      "风险控制的 KV 缓存预算选择（BRACE-KV）",
+      "差分隐私推理优化"
     ],
     "seeds": {
       "mamba": {
@@ -5249,8 +5250,8 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "watering": 97,
-        "papers": 188
+        "watering": 98,
+        "papers": 193
       }
     },
     "seed_metrics": {
@@ -5357,18 +5358,18 @@
       },
       "gnn": {
         "name": "Graph Neural Networks",
-        "new_papers": 188,
+        "new_papers": 193,
         "keywords_matched": [
-          "gnn",
-          "graph attention",
-          "graph transformer",
-          "message passing",
           "geometric",
           "graph neural",
+          "graph transformer",
+          "graph attention",
+          "gnn",
+          "message passing",
           "node embedding"
         ],
-        "high_relevance_total": 86,
-        "avg_relevance_latest": 0.0,
+        "high_relevance_total": 87,
+        "avg_relevance_latest": 1.2,
         "best_papers_count": 10
       },
       "moe": {
@@ -5400,6 +5401,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-31T08:43:05.496701"
+    "last_evolution": "2026-12-31T17:35:11.332215"
   }
 }

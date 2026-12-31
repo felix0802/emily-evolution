@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T08:43:05.512351",
+  "timestamp": "2026-12-31T17:35:11.343927",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-31T08:43:05.512229"
+      "discovered_at": "2026-12-31T17:35:11.343822"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -30,7 +30,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-31T08:43:05.512242"
+      "discovered_at": "2026-12-31T17:35:11.343833"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -44,7 +44,7 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T08:43:05.512209"
+      "discovered_at": "2026-12-31T17:35:11.343808"
     },
     {
       "seed_a": "Liquid Networks",
@@ -58,7 +58,21 @@
         "value"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T08:43:05.512270"
+      "discovered_at": "2026-12-31T17:35:11.343855"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Graph Neural Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "context",
+        "diffusion",
+        "graph",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-31T17:35:11.343875"
     },
     {
       "seed_a": "Liquid Networks",
@@ -71,7 +85,7 @@
         "stochastic"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512256"
+      "discovered_at": "2026-12-31T17:35:11.343844"
     },
     {
       "seed_a": "HTM",
@@ -84,7 +98,7 @@
         "linear"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512279"
+      "discovered_at": "2026-12-31T17:35:11.343861"
     },
     {
       "seed_a": "HTM",
@@ -97,7 +111,7 @@
         "without"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512285"
+      "discovered_at": "2026-12-31T17:35:11.343866"
     },
     {
       "seed_a": "HTM",
@@ -110,7 +124,7 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512288"
+      "discovered_at": "2026-12-31T17:35:11.343869"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -123,20 +137,7 @@
         "models"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512317"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "models",
-        "recurrent",
-        "space",
-        "state"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-31T08:43:05.512320"
+      "discovered_at": "2026-12-31T17:35:11.343895"
     }
   ],
   "total_seeds": 10

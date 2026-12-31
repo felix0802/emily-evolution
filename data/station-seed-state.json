@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1029,
+  "_rotation_idx": 1030,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 143,
@@ -8944,40 +8944,9 @@
   },
   "gnn": {
     "name": "Graph Neural Networks",
-    "total_papers_found": 188,
-    "watering_count": 97,
+    "total_papers_found": 193,
+    "watering_count": 98,
     "history": [
-      {
-        "timestamp": "2026-08-25T06:23:20.759414",
-        "papers_found": 6,
-        "duplicates": 0,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 1.5,
-        "high_relevance": 2,
-        "papers": [
-          {
-            "title": "Hierarchy-Aware Semantic Losses for Knowledge Graph Link Prediction",
-            "summary": "Knowledge graphs are often accompanied by ontological class hierarchies that encode valuable semantic information, yet many link prediction methods either ignore such hierarchies or incorporate them indirectly through additional graph edges. Recent work introduced hierarchy-aware graph neural networ",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.22981v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "Beyond Observed Auxiliary Relations: Environment-Conditioned Modeling for Multi-Behavior Recommendation",
-            "summary": "Multi-behavior recommendation (MBR) leverages auxiliary behavioral signals, such as clicks and add-to-cart, to enhance target behavior prediction like purchases. While recent graph neural network-based approaches have achieved strong performance by systematically propagating auxiliary behavior signa",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.22920v1",
-            "seed_match_score": 1
-          },
-          {
-            "title": "ReCoG: Reciprocal Co-Evolution for Multimodal Graph Learning",
-            "summary": "Multimodal graph learning requires jointly training over graph structure and heterogeneous node attributes, yet existing methods largely decouple these processes: prior multimodal graph neural networks (GNNs) focus on aligning modalities in a shared embedding space while operating on fixed or weakly",
-            "published": "2026-08-24",
-            "url": "http://arxiv.org/abs/2608.22786v1",
-            "seed_match_score": 2
-          }
-        ]
-      },
       {
         "timestamp": "2026-08-26T02:55:15.951186",
         "papers_found": 3,
@@ -9857,6 +9826,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-31T17:35:07.705649",
+        "papers_found": 5,
+        "duplicates": 2,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.2,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+            "summary": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph networks. Unlike these m",
+            "published": "2026-12-30",
+            "url": "http://arxiv.org/abs/2612.48782v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation",
+            "summary": "Graph condensation aims to generate a compact synthetic graph from a large-scale original graph, thereby reducing the computational and storage costs of training graph neural networks. Existing efficient graph condensation methods typically compress graph information by aligning the class-wise featu",
+            "published": "2026-12-30",
+            "url": "http://arxiv.org/abs/2612.48082v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Graph Neural Diffusion as the Prior for In-Context Node Classification",
+            "summary": "Prior-fitted networks (PFNs) are pretrained on synthetic tasks sampled from a prior and make predictions on a new dataset in a single forward pass. Recently, PFN-based node classifiers have emerged as competitive models that classify the nodes of a new graph without training on it. For such models, ",
+            "published": "2026-12-30",
+            "url": "http://arxiv.org/abs/2612.47843v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -9868,6 +9868,6 @@
       "node embedding",
       "graph transformer"
     ],
-    "last_watered": "2026-12-28T08:57:05.517210"
+    "last_watered": "2026-12-31T17:35:07.705645"
   }
 }
