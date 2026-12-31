@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-25T00:12:48.170265",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "self",
-        "agent",
-        "neural",
-        "supervised",
-        "cross",
-        "domain",
-        "propagation",
-        "multi",
-        "prunenas",
-        "pruning"
-      ],
-      "arxiv_strategies": [
-        "搜索: neural architecture",
-        "搜索: self-supervised learning",
-        "搜索: multi-agent system"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "time-series-forecasting",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 15,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "KV Cache Optimization",
-        "papers_found": 6
-      }
-    },
-    {
       "timestamp": "2026-11-25T10:37:27.092219",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Mixture of Experts",
         "papers_found": 6
       }
+    },
+    {
+      "timestamp": "2026-12-31T08:43:05.492108",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "distillation",
+        "fixed",
+        "attention",
+        "cache",
+        "molecular",
+        "geometric",
+        "symmetry",
+        "equivariant",
+        "neural",
+        "graph"
+      ],
+      "arxiv_strategies": [
+        "搜索: multi-query attention",
+        "搜索: geometric deep learning",
+        "搜索: knowledge distillation"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 20,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "KV Cache Optimization",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-31T00:43:12.040785",
+  "last_updated": "2026-12-31T08:43:05.492127",
   "evolution_summary": {
     "total_adopted": 505,
     "adopted_list": [
@@ -5244,8 +5244,8 @@
       },
       "kv-cache": {
         "name": "KV Cache Optimization",
-        "watering": 98,
-        "papers": 176
+        "watering": 99,
+        "papers": 183
       },
       "gnn": {
         "name": "Graph Neural Networks",
@@ -5387,19 +5387,19 @@
       },
       "kv-cache": {
         "name": "KV Cache Optimization",
-        "new_papers": 176,
+        "new_papers": 183,
         "keywords_matched": [
-          "flash attention",
           "kv cache",
-          "speculative decoding",
           "key-value cache",
+          "speculative decoding",
+          "flash attention",
           "gqa"
         ],
-        "high_relevance_total": 6,
-        "avg_relevance_latest": 0.0,
+        "high_relevance_total": 7,
+        "avg_relevance_latest": 1.14,
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-31T00:43:12.044871"
+    "last_evolution": "2026-12-31T08:43:05.496701"
   }
 }

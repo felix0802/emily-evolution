@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T00:43:12.056776",
+  "timestamp": "2026-12-31T08:43:05.512351",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,48 +15,14 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-31T00:43:12.056674"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "drafting",
-        "models",
-        "recurrent",
-        "space",
-        "state",
-        "study",
-        "through"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-31T00:43:12.056750"
-    },
-    {
-      "seed_a": "Mixture of Experts",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "cache",
-        "diffusion",
-        "hybrid",
-        "language",
-        "model",
-        "models",
-        "sparse"
-      ],
-      "strength": 8,
-      "discovered_at": "2026-12-31T00:43:12.056768"
+      "discovered_at": "2026-12-31T08:43:05.512229"
     },
     {
       "seed_a": "Mamba (SSM)",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "compression",
+        "free",
         "language",
         "models",
         "selective",
@@ -64,7 +30,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-31T00:43:12.056686"
+      "discovered_at": "2026-12-31T08:43:05.512242"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -78,21 +44,21 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T00:43:12.056659"
+      "discovered_at": "2026-12-31T08:43:05.512209"
     },
     {
-      "seed_a": "Spiking Neural Networks",
+      "seed_a": "Liquid Networks",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "attention",
-        "context",
-        "efficient",
-        "language",
-        "models"
+        "continuous",
+        "free",
+        "inference",
+        "state",
+        "value"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T00:43:12.056738"
+      "discovered_at": "2026-12-31T08:43:05.512270"
     },
     {
       "seed_a": "Liquid Networks",
@@ -105,7 +71,7 @@
         "stochastic"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T00:43:12.056697"
+      "discovered_at": "2026-12-31T08:43:05.512256"
     },
     {
       "seed_a": "HTM",
@@ -118,7 +84,7 @@
         "linear"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T00:43:12.056715"
+      "discovered_at": "2026-12-31T08:43:05.512279"
     },
     {
       "seed_a": "HTM",
@@ -131,7 +97,7 @@
         "without"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T00:43:12.056719"
+      "discovered_at": "2026-12-31T08:43:05.512285"
     },
     {
       "seed_a": "HTM",
@@ -144,7 +110,33 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T00:43:12.056722"
+      "discovered_at": "2026-12-31T08:43:05.512288"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "aware",
+        "linear",
+        "models"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-31T08:43:05.512317"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "models",
+        "recurrent",
+        "space",
+        "state"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-31T08:43:05.512320"
     }
   ],
   "total_seeds": 10

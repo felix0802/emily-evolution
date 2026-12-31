@@ -103772,7 +103772,180 @@
         "yulan"
       ],
       "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47585v1",
+      "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+      "arxiv_id": "2612.47585",
+      "tokens": [
+        "adapting",
+        "expert",
+        "moes",
+        "outputs",
+        "pruned",
+        "recovering"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.45204v1",
+      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+      "arxiv_id": "2612.45204",
+      "tokens": [
+        "biases",
+        "computed",
+        "inductive",
+        "low",
+        "neural",
+        "order",
+        "predictors",
+        "training"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.41916v1",
+      "title": "Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction",
+      "arxiv_id": "2612.41916",
+      "tokens": [
+        "distillation",
+        "helps",
+        "heterogeneous",
+        "learn",
+        "molecular",
+        "prediction",
+        "prioritized",
+        "property",
+        "task",
+        "teachers"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49068v1",
+      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+      "arxiv_id": "2612.49068",
+      "tokens": [
+        "block",
+        "continuous",
+        "cross",
+        "decoding",
+        "diffusion",
+        "language",
+        "lossless",
+        "self",
+        "spec",
+        "speculative"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49014v1",
+      "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+      "arxiv_id": "2612.49014",
+      "tokens": [
+        "bits",
+        "cache",
+        "coding",
+        "enough",
+        "free",
+        "key",
+        "training",
+        "transform",
+        "value"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48743v1",
+      "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+      "arxiv_id": "2612.48743",
+      "tokens": [
+        "decoding",
+        "engine",
+        "fast",
+        "gguf",
+        "gguflash",
+        "inference",
+        "llms",
+        "lossless",
+        "quantized",
+        "speculative"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48579v1",
+      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+      "arxiv_id": "2612.48579",
+      "tokens": [
+        "hybrid",
+        "inference",
+        "iterative",
+        "low",
+        "mamba",
+        "mambamolt",
+        "memory",
+        "rank",
+        "recurrent",
+        "state",
+        "svd",
+        "truncation",
+        "update"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48432v1",
+      "title": "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
+      "arxiv_id": "2612.48432",
+      "tokens": [
+        "aware",
+        "cache",
+        "compression",
+        "forecasting",
+        "free",
+        "physcache",
+        "physics",
+        "spatiotemporal",
+        "training"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48034v1",
+      "title": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+      "arxiv_id": "2612.48034",
+      "tokens": [
+        "attention",
+        "aware",
+        "cache",
+        "decode",
+        "int4",
+        "selection",
+        "split",
+        "wave",
+        "wavefit"
+      ],
+      "first_seen_round": 660
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47797v1",
+      "title": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+      "arxiv_id": "2612.47797",
+      "tokens": [
+        "agents",
+        "attention",
+        "aware",
+        "browsa",
+        "cache",
+        "packing",
+        "semantic",
+        "sparse",
+        "web"
+      ],
+      "first_seen_round": 660
     }
   ],
-  "total_unique": 6509
+  "total_unique": 6519
 }
