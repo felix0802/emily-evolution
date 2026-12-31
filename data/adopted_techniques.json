@@ -7553,6 +7553,36 @@
         ],
         "decided_at": "2026-12-30T18:48:39.375326"
       }
+    },
+    {
+      "id": "llm-解耦近端/远端-kv-草稿（bifocal）",
+      "name": "解耦近端/远端 KV 草稿（Bifocal）",
+      "adopted_at": "2026-12-31T00:43:09.785386",
+      "decision": {
+        "tech_id": "llm-解耦近端/远端-kv-草稿（bifocal）",
+        "tech_name": "解耦近端/远端 KV 草稿（Bifocal）",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-31T00:43:09.782206"
+      }
+    },
+    {
+      "id": "llm-风险控制的-kv-缓存预算选择（brace-kv）",
+      "name": "风险控制的 KV 缓存预算选择（BRACE-KV）",
+      "adopted_at": "2026-12-31T00:43:09.785415",
+      "decision": {
+        "tech_id": "llm-风险控制的-kv-缓存预算选择（brace-kv）",
+        "tech_name": "风险控制的 KV 缓存预算选择（BRACE-KV）",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-31T00:43:09.782465"
+      }
     }
   ],
   "history": [
@@ -10573,6 +10603,18 @@
       "tech_id": "llm-神经网络编程（neural-network-programm",
       "tech_name": "神经网络编程（Neural Network Programming）",
       "timestamp": "2026-12-30T18:48:39.378382"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-解耦近端/远端-kv-草稿（bifocal）",
+      "tech_name": "解耦近端/远端 KV 草稿（Bifocal）",
+      "timestamp": "2026-12-31T00:43:09.785391"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-风险控制的-kv-缓存预算选择（brace-kv）",
+      "tech_name": "风险控制的 KV 缓存预算选择（BRACE-KV）",
+      "timestamp": "2026-12-31T00:43:09.785416"
     }
   ]
 }

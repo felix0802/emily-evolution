@@ -103611,7 +103611,168 @@
         "tasks"
       ],
       "first_seen_round": 658
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47059v1",
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "arxiv_id": "2612.47059",
+      "tokens": [
+        "bifocal",
+        "context",
+        "decoding",
+        "decoupled",
+        "drafting",
+        "far",
+        "long",
+        "near",
+        "private",
+        "shared",
+        "speculative"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47041v1",
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "arxiv_id": "2612.47041",
+      "tokens": [
+        "5090",
+        "95b",
+        "context",
+        "language",
+        "rtx",
+        "running",
+        "single",
+        "zerolattice"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.45943v1",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "arxiv_id": "2612.45943",
+      "tokens": [
+        "autonomous",
+        "hybrid",
+        "language",
+        "memgist",
+        "memory"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.45573v1",
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "arxiv_id": "2612.45573",
+      "tokens": [
+        "brace",
+        "budget",
+        "cache",
+        "compression",
+        "controlled",
+        "risk",
+        "selection"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.45999v1",
+      "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+      "arxiv_id": "2612.45999",
+      "tokens": [
+        "bit",
+        "cache",
+        "codebooks",
+        "key",
+        "quantization",
+        "selection",
+        "specific",
+        "value"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.46042v1",
+      "title": "FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding",
+      "arxiv_id": "2612.46042",
+      "tokens": [
+        "accepted",
+        "bit",
+        "decoding",
+        "flashlight",
+        "low",
+        "prefixes",
+        "preserving",
+        "speculative"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.45079v1",
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "arxiv_id": "2612.45079",
+      "tokens": [
+        "context",
+        "decoding",
+        "lend",
+        "long",
+        "needs",
+        "reader",
+        "speculative",
+        "ultra"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.42290v1",
+      "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+      "arxiv_id": "2612.42290",
+      "tokens": [
+        "context",
+        "decoding",
+        "dspine2",
+        "hybrid",
+        "layer",
+        "linear",
+        "propagation",
+        "scaling",
+        "sparse",
+        "speculative",
+        "wise"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.41996v1",
+      "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+      "arxiv_id": "2612.41996",
+      "tokens": [
+        "decoding",
+        "edge",
+        "generalist",
+        "looped",
+        "revisiting",
+        "speculative",
+        "transformers"
+      ],
+      "first_seen_round": 659
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.43935v1",
+      "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
+      "arxiv_id": "2612.43935",
+      "tokens": [
+        "attention",
+        "hybrid",
+        "hybrid",
+        "language",
+        "linear",
+        "moe",
+        "sparse",
+        "yulan"
+      ],
+      "first_seen_round": 659
     }
   ],
-  "total_unique": 6499
+  "total_unique": 6509
 }

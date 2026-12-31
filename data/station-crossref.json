@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T18:48:39.403271",
+  "timestamp": "2026-12-31T00:43:12.056776",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T18:48:39.403176"
+      "discovered_at": "2026-12-31T00:43:12.056674"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -32,24 +32,24 @@
         "through"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T18:48:39.403246"
+      "discovered_at": "2026-12-31T00:43:12.056750"
     },
     {
       "seed_a": "Mixture of Experts",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
+        "attention",
         "cache",
         "diffusion",
-        "efficient",
-        "inference",
+        "hybrid",
         "language",
+        "model",
         "models",
-        "pruning",
         "sparse"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-30T18:48:39.403264"
+      "discovered_at": "2026-12-31T00:43:12.056768"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -64,7 +64,7 @@
         "state"
       ],
       "strength": 6,
-      "discovered_at": "2026-12-30T18:48:39.403187"
+      "discovered_at": "2026-12-31T00:43:12.056686"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -78,21 +78,7 @@
         "vision"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-30T18:48:39.403162"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "language",
-        "models",
-        "preserving",
-        "token",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-30T18:48:39.403183"
+      "discovered_at": "2026-12-31T00:43:12.056659"
     },
     {
       "seed_a": "Spiking Neural Networks",
@@ -106,7 +92,7 @@
         "models"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-30T18:48:39.403235"
+      "discovered_at": "2026-12-31T00:43:12.056738"
     },
     {
       "seed_a": "Liquid Networks",
@@ -119,7 +105,7 @@
         "stochastic"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-30T18:48:39.403197"
+      "discovered_at": "2026-12-31T00:43:12.056697"
     },
     {
       "seed_a": "HTM",
@@ -132,7 +118,7 @@
         "linear"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-30T18:48:39.403214"
+      "discovered_at": "2026-12-31T00:43:12.056715"
     },
     {
       "seed_a": "HTM",
@@ -145,7 +131,20 @@
         "without"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-30T18:48:39.403218"
+      "discovered_at": "2026-12-31T00:43:12.056719"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "diffusion",
+        "linear",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2026-12-31T00:43:12.056722"
     }
   ],
   "total_seeds": 10
