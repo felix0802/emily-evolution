@@ -1,19 +1,10 @@
 {
-  "_rotation_idx": 1030,
+  "_rotation_idx": 1031,
   "mamba": {
     "name": "Mamba (SSM)",
-    "total_papers_found": 143,
-    "watering_count": 108,
+    "total_papers_found": 147,
+    "watering_count": 109,
     "history": [
-      {
-        "timestamp": "2026-09-04T12:19:16.394115",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-05T21:45:36.843154",
         "papers_found": 0,
@@ -921,6 +912,37 @@
         "avg_relevance": 0.0,
         "high_relevance": 0,
         "papers": []
+      },
+      {
+        "timestamp": "2026-12-31T22:54:35.801972",
+        "papers_found": 4,
+        "duplicates": 2,
+        "irrelevant_filtered": 4,
+        "avg_relevance": 1.25,
+        "high_relevance": 1,
+        "papers": [
+          {
+            "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+            "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a com",
+            "published": "2026-12-29",
+            "url": "http://arxiv.org/abs/2612.47039v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+            "summary": "We study state tracking where tokens name group elements and targets depend on their running product. We prove that some continuous stack of $d$ linear-recurrent layers with given block sizes decides a finite group if and only if it has a subgroup chain of length $d$ whose successive coset actions a",
+            "published": "2026-12-29",
+            "url": "http://arxiv.org/abs/2612.47027v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+            "summary": "Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each ad",
+            "published": "2026-12-27",
+            "url": "http://arxiv.org/abs/2612.45397v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -929,7 +951,7 @@
       "ssm",
       "selective scan"
     ],
-    "last_watered": "2026-12-28T20:25:44.462631"
+    "last_watered": "2026-12-31T22:54:35.801966"
   },
   "liquid-networks": {
     "name": "Liquid Networks",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T17:35:11.343927",
+  "timestamp": "2026-12-31T22:54:40.088958",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,36 +15,35 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-31T17:35:11.343822"
+      "discovered_at": "2026-12-31T22:54:40.088824"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "choice",
+        "learning",
+        "optimizer",
+        "prediction",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2026-12-31T22:54:40.088831"
     },
     {
       "seed_a": "Mamba (SSM)",
       "seed_b": "KV Cache Optimization",
       "shared_keywords": [],
       "shared_paper_concepts": [
-        "free",
         "language",
         "models",
         "selective",
         "space",
         "state"
       ],
-      "strength": 6,
-      "discovered_at": "2026-12-31T17:35:11.343833"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Liquid Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "driven",
-        "free",
-        "learning",
-        "state",
-        "vision"
-      ],
       "strength": 5,
-      "discovered_at": "2026-12-31T17:35:11.343808"
+      "discovered_at": "2026-12-31T22:54:40.088839"
     },
     {
       "seed_a": "Liquid Networks",
@@ -58,7 +57,7 @@
         "value"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T17:35:11.343855"
+      "discovered_at": "2026-12-31T22:54:40.088867"
     },
     {
       "seed_a": "HTM",
@@ -72,7 +71,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T17:35:11.343875"
+      "discovered_at": "2026-12-31T22:54:40.088892"
     },
     {
       "seed_a": "Liquid Networks",
@@ -85,7 +84,7 @@
         "stochastic"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T17:35:11.343844"
+      "discovered_at": "2026-12-31T22:54:40.088853"
     },
     {
       "seed_a": "HTM",
@@ -98,7 +97,7 @@
         "linear"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T17:35:11.343861"
+      "discovered_at": "2026-12-31T22:54:40.088875"
     },
     {
       "seed_a": "HTM",
@@ -111,7 +110,7 @@
         "without"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T17:35:11.343866"
+      "discovered_at": "2026-12-31T22:54:40.088881"
     },
     {
       "seed_a": "HTM",
@@ -124,7 +123,7 @@
         "with"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T17:35:11.343869"
+      "discovered_at": "2026-12-31T22:54:40.088885"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -137,7 +136,7 @@
         "models"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T17:35:11.343895"
+      "discovered_at": "2026-12-31T22:54:40.088917"
     }
   ],
   "total_seeds": 10

@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 612,
-      "timestamp": "2026-12-18T20:12:00.369531",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 613,
       "timestamp": "2026-12-19T00:56:55.269042",
       "prediction_error": 0.7,
@@ -1099,14 +1077,36 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 662,
+      "timestamp": "2026-12-31T22:54:35.820718",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ],
+        [
+          "continual-learning",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
     "mamba": {
       "name": "Mamba (SSM)",
-      "info_gain": 1.0,
+      "info_gain": 0.867,
       "novelty": 1.0,
-      "motivation_score": 0.91,
+      "motivation_score": 0.857,
       "info_gain_history": [
         1.0,
         1.0,
@@ -1128,7 +1128,7 @@
         1.0,
         1.0,
         1.0,
-        1.0
+        0.867
       ]
     },
     "liquid-networks": {
@@ -1168,7 +1168,6 @@
       "info_gain_history": [
         1.0,
         1.0,
-        1.0,
         0.758,
         0.758,
         0.758,
@@ -1179,6 +1178,7 @@
         0.758,
         0.758,
         0.758,
+        0.957,
         0.957,
         0.957,
         0.957,
@@ -1198,7 +1198,6 @@
         0.652,
         0.652,
         0.652,
-        0.652,
         0.806,
         0.806,
         0.806,
@@ -1209,6 +1208,7 @@
         0.806,
         0.806,
         0.806,
+        0.391,
         0.391,
         0.391,
         0.391,
@@ -1268,7 +1268,7 @@
         1.0,
         1.0,
         1.0,
-        1.0,
+        0.628,
         0.628,
         0.628,
         0.628,
@@ -1378,7 +1378,6 @@
         0.931,
         0.931,
         0.931,
-        0.931,
         0.857,
         0.857,
         0.857,
@@ -1389,6 +1388,7 @@
         0.857,
         0.857,
         0.857,
+        1.0,
         1.0
       ]
     }
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 505,
+  "total_motivation_evaluations": 506,
   "current_prediction_error": 0.7
 }

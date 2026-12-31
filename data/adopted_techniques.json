@@ -7598,6 +7598,21 @@
         ],
         "decided_at": "2026-12-31T17:35:11.314216"
       }
+    },
+    {
+      "id": "llm-tri-miprf",
+      "name": "Tri-MipRF",
+      "adopted_at": "2026-12-31T22:54:40.054598",
+      "decision": {
+        "tech_id": "llm-tri-miprf",
+        "tech_name": "Tri-MipRF",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2026-12-31T22:54:40.050706"
+      }
     }
   ],
   "history": [
@@ -10636,6 +10651,12 @@
       "tech_id": "llm-差分隐私推理优化",
       "tech_name": "差分隐私推理优化",
       "timestamp": "2026-12-31T17:35:11.316993"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-tri-miprf",
+      "tech_name": "Tri-MipRF",
+      "timestamp": "2026-12-31T22:54:40.054603"
     }
   ]
 }

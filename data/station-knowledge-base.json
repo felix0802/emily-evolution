@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-25T20:46:05.458336",
-      "arxiv_papers_count": 16,
-      "arxiv_top_keywords": [
-        "series",
-        "anomaly",
-        "detection",
-        "time",
-        "latent",
-        "experts",
-        "class",
-        "visual",
-        "moe",
-        "autoencoder"
-      ],
-      "arxiv_strategies": [
-        "搜索: time series forecasting",
-        "搜索: anomaly detection",
-        "搜索: mixture of experts"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "text-ranking",
-        "time-series-forecasting",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 18,
-        "adopted": 1,
-        "decisions": 1
-      },
-      "seed_watering": {
-        "seed_name": "Liquid Networks",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-26T03:49:29.291932",
       "arxiv_papers_count": 17,
       "arxiv_top_keywords": [
@@ -4688,12 +4641,59 @@
         "seed_name": "Graph Neural Networks",
         "papers_found": 7
       }
+    },
+    {
+      "timestamp": "2026-12-31T22:54:40.068686",
+      "arxiv_papers_count": 21,
+      "arxiv_top_keywords": [
+        "image",
+        "task",
+        "calibration",
+        "generation",
+        "agent",
+        "learning",
+        "body",
+        "whole",
+        "anthrovla",
+        "human"
+      ],
+      "arxiv_strategies": [
+        "cs.CV 最新",
+        "cs.AI+cs.LG 混合",
+        "cs.CL+cs.CV 混合"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 15,
+        "adopted": 1,
+        "decisions": 1
+      },
+      "seed_watering": {
+        "seed_name": "Mamba (SSM)",
+        "papers_found": 6
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2026-12-31T17:35:11.328294",
+  "last_updated": "2026-12-31T22:54:40.068702",
   "evolution_summary": {
-    "total_adopted": 506,
+    "total_adopted": 507,
     "adopted_list": [
       "Knowledge Distillation",
       "World Models / Model-Based RL",
@@ -5200,13 +5200,14 @@
       "神经网络编程（Neural Network Programming）",
       "解耦近端/远端 KV 草稿（Bifocal）",
       "风险控制的 KV 缓存预算选择（BRACE-KV）",
-      "差分隐私推理优化"
+      "差分隐私推理优化",
+      "Tri-MipRF"
     ],
     "seeds": {
       "mamba": {
         "name": "Mamba (SSM)",
-        "watering": 108,
-        "papers": 143
+        "watering": 109,
+        "papers": 147
       },
       "liquid-networks": {
         "name": "Liquid Networks",
@@ -5284,15 +5285,15 @@
       },
       "mamba": {
         "name": "Mamba (SSM)",
-        "new_papers": 138,
+        "new_papers": 142,
         "keywords_matched": [
           "ssm",
           "state space",
           "mamba",
           "selective scan"
         ],
-        "high_relevance_total": 55,
-        "avg_relevance_latest": 0.0,
+        "high_relevance_total": 56,
+        "avg_relevance_latest": 1.25,
         "best_papers_count": 6
       },
       "liquid-networks": {
@@ -5401,6 +5402,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2026-12-31T17:35:11.332215"
+    "last_evolution": "2026-12-31T22:54:40.073868"
   }
 }
