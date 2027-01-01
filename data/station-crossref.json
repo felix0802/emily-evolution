@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T04:20:37.447493",
+  "timestamp": "2027-01-01T14:05:38.136854",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,7 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2027-01-01T04:20:37.447350"
+      "discovered_at": "2027-01-01T14:05:38.136751"
     },
     {
       "seed_a": "Liquid Networks",
@@ -32,7 +32,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2027-01-01T04:20:37.447391"
+      "discovered_at": "2027-01-01T14:05:38.136781"
     },
     {
       "seed_a": "Liquid Networks",
@@ -48,7 +48,7 @@
         "value"
       ],
       "strength": 7,
-      "discovered_at": "2027-01-01T04:20:37.447395"
+      "discovered_at": "2027-01-01T14:05:38.136784"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -62,7 +62,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T04:20:37.447326"
+      "discovered_at": "2027-01-01T14:05:38.136736"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -76,7 +76,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T04:20:37.447357"
+      "discovered_at": "2027-01-01T14:05:38.136756"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -90,7 +90,35 @@
         "state"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T04:20:37.447365"
+      "discovered_at": "2027-01-01T14:05:38.136762"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "diffusion",
+        "temporal",
+        "time",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2027-01-01T14:05:38.136768"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "diffusion",
+        "linear",
+        "model",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2027-01-01T14:05:38.136799"
     },
     {
       "seed_a": "HTM",
@@ -104,20 +132,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T04:20:37.447423"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "diffusion",
-        "temporal",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2027-01-01T04:20:37.447372"
+      "discovered_at": "2027-01-01T14:05:38.136805"
     },
     {
       "seed_a": "Liquid Networks",
@@ -130,20 +145,7 @@
         "models"
       ],
       "strength": 4,
-      "discovered_at": "2027-01-01T04:20:37.447380"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "learning",
-        "reinforcement",
-        "toward",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2027-01-01T04:20:37.447386"
+      "discovered_at": "2027-01-01T14:05:38.136773"
     }
   ],
   "total_seeds": 10

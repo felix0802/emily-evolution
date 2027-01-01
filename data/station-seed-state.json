@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1032,
+  "_rotation_idx": 1033,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 147,
@@ -1984,18 +1984,9 @@
   },
   "htm": {
     "name": "HTM",
-    "total_papers_found": 202,
-    "watering_count": 108,
+    "total_papers_found": 204,
+    "watering_count": 109,
     "history": [
-      {
-        "timestamp": "2026-09-04T19:58:25.660741",
-        "papers_found": 0,
-        "duplicates": 6,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-06T01:34:15.012990",
         "papers_found": 0,
@@ -3036,6 +3027,30 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2027-01-01T14:05:32.963460",
+        "papers_found": 2,
+        "duplicates": 0,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.0,
+        "high_relevance": 0,
+        "papers": [
+          {
+            "title": "MHWA: Multi-timescale Hierarchical World-Action Model",
+            "summary": "Autoregressive world models have emerged as a powerful paradigm for sample efficient decision making, yet their open loop rollouts often exhibit increasing drift that leads to error accumulation even within a relatively small planning horizon. Hierarchical temporal abstraction is a natural candidate",
+            "published": "2026-10-10",
+            "url": "http://arxiv.org/abs/2610.14727v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Recovering Lost Details: Multi-Scale Frequency Compensation for Long-Term Time Series Forecasting",
+            "summary": "Long-term time series forecasting has made significant progress by leveraging multi-scale information to capture hierarchical temporal patterns and model long-range dependencies. However, temporal downsampling in existing multi-scale methods inevitably smooths detailed temporal fluctuations, and thi",
+            "published": "2026-09-21",
+            "url": "http://arxiv.org/abs/2609.24229v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -3050,7 +3065,7 @@
       "anomaly detection",
       "continuous learning"
     ],
-    "last_watered": "2026-12-29T14:06:20.084590"
+    "last_watered": "2027-01-01T14:05:32.963455"
   },
   "spiking-nn": {
     "name": "Spiking Neural Networks",
