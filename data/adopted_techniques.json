@@ -7643,6 +7643,51 @@
         ],
         "decided_at": "2027-01-01T04:20:35.048968"
       }
+    },
+    {
+      "id": "llm-weisfeiler-leman-算法",
+      "name": "Weisfeiler-Leman 算法",
+      "adopted_at": "2027-01-01T21:52:28.132688",
+      "decision": {
+        "tech_id": "llm-weisfeiler-leman-算法",
+        "tech_name": "Weisfeiler-Leman 算法",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-01T21:52:28.130223"
+      }
+    },
+    {
+      "id": "llm-拓扑消息传递",
+      "name": "拓扑消息传递",
+      "adopted_at": "2027-01-01T21:52:28.132708",
+      "decision": {
+        "tech_id": "llm-拓扑消息传递",
+        "tech_name": "拓扑消息传递",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-01T21:52:28.130470"
+      }
+    },
+    {
+      "id": "llm-图神经扩散",
+      "name": "图神经扩散",
+      "adopted_at": "2027-01-01T21:52:28.132723",
+      "decision": {
+        "tech_id": "llm-图神经扩散",
+        "tech_name": "图神经扩散",
+        "action": "adopt",
+        "confidence": 0.75,
+        "reason": [
+          "预置技术(0.8)"
+        ],
+        "decided_at": "2027-01-01T21:52:28.130560"
+      }
     }
   ],
   "history": [
@@ -10699,6 +10744,24 @@
       "tech_id": "llm-几何鲁棒冲突感知决策",
       "tech_name": "几何鲁棒冲突感知决策",
       "timestamp": "2027-01-01T04:20:35.052784"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-weisfeiler-leman-算法",
+      "tech_name": "Weisfeiler-Leman 算法",
+      "timestamp": "2027-01-01T21:52:28.132690"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-拓扑消息传递",
+      "tech_name": "拓扑消息传递",
+      "timestamp": "2027-01-01T21:52:28.132709"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-图神经扩散",
+      "tech_name": "图神经扩散",
+      "timestamp": "2027-01-01T21:52:28.132724"
     }
   ]
 }
