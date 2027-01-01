@@ -7613,6 +7613,36 @@
         ],
         "decided_at": "2026-12-31T22:54:40.050706"
       }
+    },
+    {
+      "id": "llm-反事实增强路径推理",
+      "name": "反事实增强路径推理",
+      "adopted_at": "2027-01-01T04:20:35.052724",
+      "decision": {
+        "tech_id": "llm-反事实增强路径推理",
+        "tech_name": "反事实增强路径推理",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-01T04:20:35.048703"
+      }
+    },
+    {
+      "id": "llm-几何鲁棒冲突感知决策",
+      "name": "几何鲁棒冲突感知决策",
+      "adopted_at": "2027-01-01T04:20:35.052780",
+      "decision": {
+        "tech_id": "llm-几何鲁棒冲突感知决策",
+        "tech_name": "几何鲁棒冲突感知决策",
+        "action": "adopt",
+        "confidence": 0.85,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-01T04:20:35.048968"
+      }
     }
   ],
   "history": [
@@ -10657,6 +10687,18 @@
       "tech_id": "llm-tri-miprf",
       "tech_name": "Tri-MipRF",
       "timestamp": "2026-12-31T22:54:40.054603"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-反事实增强路径推理",
+      "tech_name": "反事实增强路径推理",
+      "timestamp": "2027-01-01T04:20:35.052731"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-几何鲁棒冲突感知决策",
+      "tech_name": "几何鲁棒冲突感知决策",
+      "timestamp": "2027-01-01T04:20:35.052784"
     }
   ]
 }

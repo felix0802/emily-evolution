@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1031,
+  "_rotation_idx": 1032,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 147,
@@ -955,26 +955,9 @@
   },
   "liquid-networks": {
     "name": "Liquid Networks",
-    "total_papers_found": 192,
-    "watering_count": 108,
+    "total_papers_found": 195,
+    "watering_count": 109,
     "history": [
-      {
-        "timestamp": "2026-09-04T17:13:11.105283",
-        "papers_found": 1,
-        "duplicates": 7,
-        "irrelevant_filtered": 2,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "Prospective Coding Improves Learning in Deep Continuous-Time Recurrent Networks",
-            "summary": "Temporal integration gives continuous-time recurrent networks memory, but in deep stacks it also delays bottom-up signals and attenuates top-down errors. We develop Recursive Quadrature Filters (RQFs), biologically motivated complex-valued temporal filters that are a special case of diagonal state-s",
-            "published": "2026-09-03",
-            "url": "http://arxiv.org/abs/2609.04134v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-05T23:25:58.324337",
         "papers_found": 0,
@@ -1957,6 +1940,37 @@
             "seed_match_score": 2
           }
         ]
+      },
+      {
+        "timestamp": "2027-01-01T04:20:30.633724",
+        "papers_found": 3,
+        "duplicates": 6,
+        "irrelevant_filtered": 1,
+        "avg_relevance": 1.67,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+            "summary": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences kno",
+            "published": "2026-12-31",
+            "url": "http://arxiv.org/abs/2612.49772v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+            "summary": "Constitutive neural networks can fit stress-strain curves, yet most existing models remain fixed-step black-box maps in which thermodynamic consistency relies on penalty terms and retraining is required when the time grid or initial state changes. A continuous-time recurrent constitutive neural oper",
+            "published": "2026-12-31",
+            "url": "http://arxiv.org/abs/2612.49561v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+            "summary": "Continuous diffusion language models must simultaneously evolve a continuous latent state and predict discrete tokens from bidirectional context. We introduce DecoDLM, a continuous diffusion language model that decouples the representations for these two roles and coordinates joint supervision acros",
+            "published": "2026-12-30",
+            "url": "http://arxiv.org/abs/2612.47820v1",
+            "seed_match_score": 1
+          }
+        ]
       }
     ],
     "keywords": [
@@ -1966,7 +1980,7 @@
       "ode",
       "continuous-time"
     ],
-    "last_watered": "2026-12-29T04:03:06.814843"
+    "last_watered": "2027-01-01T04:20:30.633717"
   },
   "htm": {
     "name": "HTM",

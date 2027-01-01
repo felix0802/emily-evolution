@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T22:54:40.088958",
+  "timestamp": "2027-01-01T04:20:37.447493",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -15,7 +15,54 @@
         "state"
       ],
       "strength": 8,
-      "discovered_at": "2026-12-31T22:54:40.088824"
+      "discovered_at": "2027-01-01T04:20:37.447350"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "diffusion",
+        "dissipation",
+        "language",
+        "models",
+        "optimal",
+        "precision",
+        "transport",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2027-01-01T04:20:37.447391"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "continuous",
+        "diffusion",
+        "free",
+        "inference",
+        "language",
+        "models",
+        "value"
+      ],
+      "strength": 7,
+      "discovered_at": "2027-01-01T04:20:37.447395"
+    },
+    {
+      "seed_a": "Mamba (SSM)",
+      "seed_b": "Liquid Networks",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "language",
+        "learning",
+        "models",
+        "time",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2027-01-01T04:20:37.447326"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -29,7 +76,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T22:54:40.088831"
+      "discovered_at": "2027-01-01T04:20:37.447357"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -43,21 +90,7 @@
         "state"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T22:54:40.088839"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "KV Cache Optimization",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "continuous",
-        "free",
-        "inference",
-        "state",
-        "value"
-      ],
-      "strength": 5,
-      "discovered_at": "2026-12-31T22:54:40.088867"
+      "discovered_at": "2027-01-01T04:20:37.447365"
     },
     {
       "seed_a": "HTM",
@@ -71,7 +104,20 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2026-12-31T22:54:40.088892"
+      "discovered_at": "2027-01-01T04:20:37.447423"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "diffusion",
+        "temporal",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2027-01-01T04:20:37.447372"
     },
     {
       "seed_a": "Liquid Networks",
@@ -79,64 +125,25 @@
       "shared_keywords": [],
       "shared_paper_concepts": [
         "learning",
+        "memory",
         "modeling",
-        "state",
-        "stochastic"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-31T22:54:40.088853"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "dynamic",
-        "graph",
-        "linear"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-31T22:54:40.088875"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "mitigating",
-        "with",
-        "without"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-31T22:54:40.088881"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "diffusion",
-        "linear",
-        "with"
-      ],
-      "strength": 4,
-      "discovered_at": "2026-12-31T22:54:40.088885"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "attention",
-        "aware",
-        "linear",
         "models"
       ],
       "strength": 4,
-      "discovered_at": "2026-12-31T22:54:40.088917"
+      "discovered_at": "2027-01-01T04:20:37.447380"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "learning",
+        "reinforcement",
+        "toward",
+        "with"
+      ],
+      "strength": 4,
+      "discovered_at": "2027-01-01T04:20:37.447386"
     }
   ],
   "total_seeds": 10
