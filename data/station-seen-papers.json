@@ -105405,7 +105405,142 @@
         "training"
       ],
       "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.51096v1",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "arxiv_id": "2612.51096",
+      "tokens": [
+        "composition",
+        "compression",
+        "controlled",
+        "grpo",
+        "latent",
+        "loop",
+        "scaffolding",
+        "squeezing",
+        "token",
+        "transformer",
+        "variable"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50760v1",
+      "title": "Encoding Is Not Control: Which System-Prompt Rules Do Hybrid LLMs Read from Their Recurrent State?",
+      "arxiv_id": "2612.50760",
+      "tokens": [
+        "control",
+        "encoding",
+        "hybrid",
+        "llms",
+        "prompt",
+        "read",
+        "recurrent",
+        "rules",
+        "state"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50015v1",
+      "title": "Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?",
+      "arxiv_id": "2612.50015",
+      "tokens": [
+        "cache",
+        "calibration",
+        "channel",
+        "key",
+        "matter",
+        "mixed",
+        "precision",
+        "quantization",
+        "selection",
+        "static"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50003v1",
+      "title": "OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization",
+      "arxiv_id": "2612.50003",
+      "tokens": [
+        "allocation",
+        "aware",
+        "aware",
+        "cache",
+        "mixed",
+        "oars",
+        "output",
+        "precision",
+        "quantization",
+        "query",
+        "ranking",
+        "static"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50820v1",
+      "title": "LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers",
+      "arxiv_id": "2612.50820",
+      "tokens": [
+        "coupling",
+        "cross",
+        "decoding",
+        "depth",
+        "loopdive",
+        "looped",
+        "speculative",
+        "transformers"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49813v1",
+      "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+      "arxiv_id": "2612.49813",
+      "tokens": [
+        "adaptation",
+        "adapters",
+        "backpropagation",
+        "distillation",
+        "free",
+        "language",
+        "self",
+        "tikhonov"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49495v1",
+      "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "arxiv_id": "2612.49495",
+      "tokens": [
+        "flow",
+        "language",
+        "learned",
+        "map",
+        "state",
+        "step",
+        "verified",
+        "writing"
+      ],
+      "first_seen_round": 667
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47666v1",
+      "title": "Block Recurrent Full-Bandwidth Transformer",
+      "arxiv_id": "2612.47666",
+      "tokens": [
+        "bandwidth",
+        "block",
+        "full",
+        "recurrent",
+        "transformer"
+      ],
+      "first_seen_round": 667
     }
   ],
-  "total_unique": 6610
+  "total_unique": 6618
 }

@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1035,
+  "_rotation_idx": 1036,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 147,
@@ -5043,17 +5043,8 @@
   "few-shot": {
     "name": "Few-Shot Learning",
     "total_papers_found": 74,
-    "watering_count": 105,
+    "watering_count": 106,
     "history": [
-      {
-        "timestamp": "2026-09-02T01:40:02.541808",
-        "papers_found": 0,
-        "duplicates": 5,
-        "irrelevant_filtered": 5,
-        "avg_relevance": 0.0,
-        "high_relevance": 0,
-        "papers": []
-      },
       {
         "timestamp": "2026-09-03T20:13:27.002232",
         "papers_found": 0,
@@ -5782,6 +5773,15 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2027-01-02T10:57:00.558746",
+        "papers_found": 0,
+        "duplicates": 3,
+        "irrelevant_filtered": 7,
+        "avg_relevance": 0.0,
+        "high_relevance": 0,
+        "papers": []
       }
     ],
     "keywords": [
@@ -5791,7 +5791,7 @@
       "prototypical",
       "in-context"
     ],
-    "last_watered": "2026-12-30T11:23:52.475760"
+    "last_watered": "2027-01-02T10:57:00.558736"
   },
   "continual-learning": {
     "name": "Continual Learning",

@@ -1,28 +1,6 @@
 {
   "rounds": [
     {
-      "round": 617,
-      "timestamp": "2026-12-19T20:47:19.153555",
-      "prediction_error": 0.7,
-      "seeds_active": 10,
-      "seeds_dormant": 0,
-      "new_seeds_added": 0,
-      "top_motivated": [
-        [
-          "mamba",
-          0.91
-        ],
-        [
-          "liquid-networks",
-          0.91
-        ],
-        [
-          "htm",
-          0.91
-        ]
-      ]
-    },
-    {
       "round": 618,
       "timestamp": "2026-12-20T00:13:14.120736",
       "prediction_error": 0.7,
@@ -1099,6 +1077,28 @@
           0.91
         ]
       ]
+    },
+    {
+      "round": 667,
+      "timestamp": "2027-01-02T10:57:00.574881",
+      "prediction_error": 0.7,
+      "seeds_active": 10,
+      "seeds_dormant": 0,
+      "new_seeds_added": 0,
+      "top_motivated": [
+        [
+          "liquid-networks",
+          0.91
+        ],
+        [
+          "non-transformer",
+          0.91
+        ],
+        [
+          "continual-learning",
+          0.91
+        ]
+      ]
     }
   ],
   "seed_scores": {
@@ -1123,7 +1123,7 @@
         1.0,
         1.0,
         1.0,
-        1.0,
+        0.867,
         0.867,
         0.867,
         0.867,
@@ -1173,7 +1173,6 @@
         0.758,
         0.758,
         0.758,
-        0.758,
         0.957,
         0.957,
         0.957,
@@ -1184,6 +1183,7 @@
         0.957,
         0.957,
         0.957,
+        0.938,
         0.938,
         0.938,
         0.938
@@ -1203,7 +1203,6 @@
         0.806,
         0.806,
         0.806,
-        0.806,
         0.391,
         0.391,
         0.391,
@@ -1214,6 +1213,7 @@
         0.391,
         0.391,
         0.391,
+        0.386,
         0.386,
         0.386
       ]
@@ -1249,9 +1249,9 @@
     },
     "few-shot": {
       "name": "Few-Shot Learning",
-      "info_gain": 0.628,
+      "info_gain": 0.409,
       "novelty": 1.0,
-      "motivation_score": 0.761,
+      "motivation_score": 0.674,
       "info_gain_history": [
         1.0,
         1.0,
@@ -1263,7 +1263,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.628,
         0.628,
         0.628,
@@ -1273,7 +1272,8 @@
         0.628,
         0.628,
         0.628,
-        0.628
+        0.628,
+        0.409
       ]
     },
     "continual-learning": {
@@ -1373,7 +1373,6 @@
         0.931,
         0.931,
         0.931,
-        0.931,
         0.857,
         0.857,
         0.857,
@@ -1384,6 +1383,7 @@
         0.857,
         0.857,
         0.857,
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -1406,6 +1406,6 @@
     "spiking-nn",
     "non-transformer"
   ],
-  "total_motivation_evaluations": 510,
+  "total_motivation_evaluations": 511,
   "current_prediction_error": 0.7
 }

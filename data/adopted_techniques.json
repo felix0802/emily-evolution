@@ -7688,6 +7688,51 @@
         ],
         "decided_at": "2027-01-01T21:52:28.130560"
       }
+    },
+    {
+      "id": "llm-混合线性注意力与循环状态",
+      "name": "混合线性注意力与循环状态",
+      "adopted_at": "2027-01-02T10:57:07.598012",
+      "decision": {
+        "tech_id": "llm-混合线性注意力与循环状态",
+        "tech_name": "混合线性注意力与循环状态",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-02T10:57:07.594961"
+      }
+    },
+    {
+      "id": "llm-混合精度-kv-缓存量化",
+      "name": "混合精度 KV 缓存量化",
+      "adopted_at": "2027-01-02T10:57:07.598035",
+      "decision": {
+        "tech_id": "llm-混合精度-kv-缓存量化",
+        "tech_name": "混合精度 KV 缓存量化",
+        "action": "adopt",
+        "confidence": 0.9,
+        "reason": [
+          "LLM建议采用"
+        ],
+        "decided_at": "2027-01-02T10:57:07.595237"
+      }
+    },
+    {
+      "id": "llm-输出感知排序与查询感知静态分配",
+      "name": "输出感知排序与查询感知静态分配",
+      "adopted_at": "2027-01-02T10:57:07.598073",
+      "decision": {
+        "tech_id": "llm-输出感知排序与查询感知静态分配",
+        "tech_name": "输出感知排序与查询感知静态分配",
+        "action": "adopt",
+        "confidence": 0.8,
+        "reason": [
+          "预置技术(0.8)"
+        ],
+        "decided_at": "2027-01-02T10:57:07.595316"
+      }
     }
   ],
   "history": [
@@ -10762,6 +10807,24 @@
       "tech_id": "llm-图神经扩散",
       "tech_name": "图神经扩散",
       "timestamp": "2027-01-01T21:52:28.132724"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-混合线性注意力与循环状态",
+      "tech_name": "混合线性注意力与循环状态",
+      "timestamp": "2027-01-02T10:57:07.598015"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-混合精度-kv-缓存量化",
+      "tech_name": "混合精度 KV 缓存量化",
+      "timestamp": "2027-01-02T10:57:07.598037"
+    },
+    {
+      "event": "adopted",
+      "tech_id": "llm-输出感知排序与查询感知静态分配",
+      "tech_name": "输出感知排序与查询感知静态分配",
+      "timestamp": "2027-01-02T10:57:07.598075"
     }
   ]
 }
