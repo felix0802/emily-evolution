@@ -1,53 +1,6 @@
 {
   "sessions": [
     {
-      "timestamp": "2026-11-27T23:47:57.073514",
-      "arxiv_papers_count": 18,
-      "arxiv_top_keywords": [
-        "agent",
-        "multi",
-        "self",
-        "supervised",
-        "level",
-        "architecture",
-        "latent",
-        "communication",
-        "input",
-        "gating"
-      ],
-      "arxiv_strategies": [
-        "搜索: neural architecture",
-        "搜索: self-supervised learning",
-        "搜索: multi-agent system"
-      ],
-      "huggingface_models": 10,
-      "huggingface_tasks": [
-        "sentence-similarity",
-        "automatic-speech-recognition",
-        "time-series-forecasting",
-        "text-ranking",
-        "feature-extraction"
-      ],
-      "ml_datasets": [
-        "Iris",
-        "Wine",
-        "Breast Cancer",
-        "Diabetes"
-      ],
-      "ml_total_tests": 22,
-      "github_trending_repos": 8,
-      "paperswithcode_papers": 8,
-      "evolution": {
-        "discovered": 20,
-        "adopted": 2,
-        "decisions": 2
-      },
-      "seed_watering": {
-        "seed_name": "Mixture of Experts",
-        "papers_found": 8
-      }
-    },
-    {
       "timestamp": "2026-11-28T05:13:37.574601",
       "arxiv_papers_count": 18,
       "arxiv_top_keywords": [
@@ -4688,10 +4641,57 @@
         "seed_name": "Few-Shot Learning",
         "papers_found": 3
       }
+    },
+    {
+      "timestamp": "2027-01-02T17:37:59.543448",
+      "arxiv_papers_count": 18,
+      "arxiv_top_keywords": [
+        "distillation",
+        "fixed",
+        "attention",
+        "cache",
+        "molecular",
+        "geometric",
+        "symmetry",
+        "equivariant",
+        "neural",
+        "graph"
+      ],
+      "arxiv_strategies": [
+        "搜索: multi-query attention",
+        "搜索: geometric deep learning",
+        "搜索: knowledge distillation"
+      ],
+      "huggingface_models": 10,
+      "huggingface_tasks": [
+        "sentence-similarity",
+        "image-text-to-text",
+        "unknown",
+        "text-generation",
+        "time-series-forecasting"
+      ],
+      "ml_datasets": [
+        "Iris",
+        "Wine",
+        "Breast Cancer",
+        "Diabetes"
+      ],
+      "ml_total_tests": 22,
+      "github_trending_repos": 8,
+      "paperswithcode_papers": 8,
+      "evolution": {
+        "discovered": 21,
+        "adopted": 0,
+        "decisions": 0
+      },
+      "seed_watering": {
+        "seed_name": "Continual Learning",
+        "papers_found": 7
+      }
     }
   ],
   "total_sessions": 101,
-  "last_updated": "2027-01-02T10:57:11.871434",
+  "last_updated": "2027-01-02T17:37:59.543462",
   "evolution_summary": {
     "total_adopted": 515,
     "adopted_list": [
@@ -5244,8 +5244,8 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "watering": 103,
-        "papers": 225
+        "watering": 104,
+        "papers": 229
       },
       "moe": {
         "name": "Mixture of Experts",
@@ -5353,13 +5353,13 @@
       },
       "continual-learning": {
         "name": "Continual Learning",
-        "new_papers": 220,
+        "new_papers": 224,
         "keywords_matched": [
-          "continual learning",
+          "catastrophic forgetting",
+          "ewc",
           "lifelong",
           "elastic weight",
-          "ewc",
-          "catastrophic forgetting"
+          "continual learning"
         ],
         "high_relevance_total": 49,
         "avg_relevance_latest": 1.0,
@@ -5410,6 +5410,6 @@
         "best_papers_count": 1
       }
     },
-    "last_evolution": "2027-01-02T10:57:11.874854"
+    "last_evolution": "2027-01-02T17:37:59.548312"
   }
 }

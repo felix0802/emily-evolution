@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T10:57:11.927775",
+  "timestamp": "2027-01-02T17:37:59.563497",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -17,7 +17,7 @@
         "with"
       ],
       "strength": 10,
-      "discovered_at": "2027-01-02T10:57:11.927669"
+      "discovered_at": "2027-01-02T17:37:59.563371"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -34,7 +34,7 @@
         "space"
       ],
       "strength": 10,
-      "discovered_at": "2027-01-02T10:57:11.927746"
+      "discovered_at": "2027-01-02T17:37:59.563463"
     },
     {
       "seed_a": "Liquid Networks",
@@ -51,7 +51,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2027-01-02T10:57:11.927703"
+      "discovered_at": "2027-01-02T17:37:59.563412"
     },
     {
       "seed_a": "Non-Transformer Arch",
@@ -68,7 +68,7 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2027-01-02T10:57:11.927742"
+      "discovered_at": "2027-01-02T17:37:59.563458"
     },
     {
       "seed_a": "Liquid Networks",
@@ -84,7 +84,7 @@
         "value"
       ],
       "strength": 7,
-      "discovered_at": "2027-01-02T10:57:11.927707"
+      "discovered_at": "2027-01-02T17:37:59.563416"
     },
     {
       "seed_a": "HTM",
@@ -99,22 +99,7 @@
         "with"
       ],
       "strength": 6,
-      "discovered_at": "2027-01-02T10:57:11.927713"
-    },
-    {
-      "seed_a": "Non-Transformer Arch",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "cross",
-        "learning",
-        "study",
-        "training",
-        "with"
-      ],
-      "strength": 6,
-      "discovered_at": "2027-01-02T10:57:11.927739"
+      "discovered_at": "2027-01-02T17:37:59.563425"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -128,21 +113,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-02T10:57:11.927645"
-    },
-    {
-      "seed_a": "Mamba (SSM)",
-      "seed_b": "Continual Learning",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "choice",
-        "learning",
-        "optimizer",
-        "prediction",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2027-01-02T10:57:11.927676"
+      "discovered_at": "2027-01-02T17:37:59.563356"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -156,7 +127,35 @@
         "state"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-02T10:57:11.927682"
+      "discovered_at": "2027-01-02T17:37:59.563386"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "HTM",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "based",
+        "diffusion",
+        "temporal",
+        "time",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2027-01-02T17:37:59.563394"
+    },
+    {
+      "seed_a": "Liquid Networks",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "free",
+        "learning",
+        "modeling",
+        "models",
+        "with"
+      ],
+      "strength": 5,
+      "discovered_at": "2027-01-02T17:37:59.563401"
     }
   ],
   "total_seeds": 10
