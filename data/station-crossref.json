@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T21:52:29.764714",
+  "timestamp": "2027-01-02T02:18:25.918733",
   "connections": [
     {
       "seed_a": "Mamba (SSM)",
@@ -10,12 +10,31 @@
       ],
       "shared_paper_concepts": [
         "learning",
+        "mamba",
         "models",
         "space",
-        "state"
+        "state",
+        "with"
       ],
-      "strength": 8,
-      "discovered_at": "2027-01-01T21:52:29.764630"
+      "strength": 10,
+      "discovered_at": "2027-01-02T02:18:25.918616"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "KV Cache Optimization",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "cache",
+        "cross",
+        "early",
+        "free",
+        "llms",
+        "models",
+        "recurrent",
+        "space"
+      ],
+      "strength": 10,
+      "discovered_at": "2027-01-02T02:18:25.918703"
     },
     {
       "seed_a": "Liquid Networks",
@@ -32,7 +51,24 @@
         "with"
       ],
       "strength": 8,
-      "discovered_at": "2027-01-01T21:52:29.764657"
+      "discovered_at": "2027-01-02T02:18:25.918650"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Mixture of Experts",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "attention",
+        "aware",
+        "cache",
+        "hybrid",
+        "linear",
+        "model",
+        "models",
+        "with"
+      ],
+      "strength": 8,
+      "discovered_at": "2027-01-02T02:18:25.918700"
     },
     {
       "seed_a": "Liquid Networks",
@@ -48,7 +84,37 @@
         "value"
       ],
       "strength": 7,
-      "discovered_at": "2027-01-01T21:52:29.764660"
+      "discovered_at": "2027-01-02T02:18:25.918653"
+    },
+    {
+      "seed_a": "HTM",
+      "seed_b": "Non-Transformer Arch",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "dynamic",
+        "graph",
+        "linear",
+        "model",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2027-01-02T02:18:25.918660"
+    },
+    {
+      "seed_a": "Non-Transformer Arch",
+      "seed_b": "Continual Learning",
+      "shared_keywords": [],
+      "shared_paper_concepts": [
+        "aware",
+        "cross",
+        "learning",
+        "study",
+        "training",
+        "with"
+      ],
+      "strength": 6,
+      "discovered_at": "2027-01-02T02:18:25.918696"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -62,7 +128,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764618"
+      "discovered_at": "2027-01-02T02:18:25.918603"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -76,7 +142,7 @@
         "with"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764635"
+      "discovered_at": "2027-01-02T02:18:25.918622"
     },
     {
       "seed_a": "Mamba (SSM)",
@@ -90,62 +156,7 @@
         "state"
       ],
       "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764640"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "HTM",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "based",
-        "diffusion",
-        "temporal",
-        "time",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764645"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Mixture of Experts",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "diffusion",
-        "linear",
-        "model",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764671"
-    },
-    {
-      "seed_a": "HTM",
-      "seed_b": "Graph Neural Networks",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "aware",
-        "context",
-        "diffusion",
-        "graph",
-        "with"
-      ],
-      "strength": 5,
-      "discovered_at": "2027-01-01T21:52:29.764676"
-    },
-    {
-      "seed_a": "Liquid Networks",
-      "seed_b": "Non-Transformer Arch",
-      "shared_keywords": [],
-      "shared_paper_concepts": [
-        "learning",
-        "memory",
-        "modeling",
-        "models"
-      ],
-      "strength": 4,
-      "discovered_at": "2027-01-01T21:52:29.764650"
+      "discovered_at": "2027-01-02T02:18:25.918628"
     }
   ],
   "total_seeds": 10

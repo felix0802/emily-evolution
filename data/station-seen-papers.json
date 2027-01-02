@@ -105076,7 +105076,336 @@
         "spiking"
       ],
       "first_seen_round": 665
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50713v1",
+      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+      "arxiv_id": "2612.50713",
+      "tokens": [
+        "foundation",
+        "general",
+        "phase",
+        "picker",
+        "picking",
+        "purpose",
+        "seismic",
+        "series",
+        "time",
+        "timesfm"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50395v1",
+      "title": "More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models",
+      "arxiv_id": "2612.50395",
+      "tokens": [
+        "bias",
+        "diffusion",
+        "help",
+        "overcoming",
+        "sampling",
+        "series",
+        "steps",
+        "time"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50264v1",
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "arxiv_id": "2612.50264",
+      "tokens": [
+        "backtest",
+        "distill",
+        "evaluating",
+        "foundation",
+        "seen",
+        "series",
+        "time",
+        "years"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50186v1",
+      "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
+      "arxiv_id": "2612.50186",
+      "tokens": [
+        "beating",
+        "code",
+        "common",
+        "forecasters",
+        "forecasting",
+        "heuristic",
+        "neural",
+        "sense",
+        "series",
+        "time"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50098v1",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "arxiv_id": "2612.50098",
+      "tokens": [
+        "accuracy",
+        "balancing",
+        "efficiency",
+        "foundation",
+        "selection",
+        "series",
+        "time"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49998v1",
+      "title": "FuExoMLP: Lightweight state-conditioned mapping of future covariates for time series forecasting",
+      "arxiv_id": "2612.49998",
+      "tokens": [
+        "conditioned",
+        "covariates",
+        "forecasting",
+        "fuexomlp",
+        "future",
+        "lightweight",
+        "mapping",
+        "series",
+        "state",
+        "time"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50087v1",
+      "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+      "arxiv_id": "2612.50087",
+      "tokens": [
+        "anomaly",
+        "detection",
+        "generation",
+        "grounding",
+        "iad",
+        "industrial",
+        "multimodal",
+        "unified",
+        "uniflow"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49941v1",
+      "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+      "arxiv_id": "2612.49941",
+      "tokens": [
+        "anomaly",
+        "defects",
+        "detection",
+        "especially",
+        "matters",
+        "size"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48890v1",
+      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+      "arxiv_id": "2612.48890",
+      "tokens": [
+        "collider",
+        "dissecting",
+        "hep",
+        "jepa2",
+        "latent",
+        "physics",
+        "prediction",
+        "self",
+        "supervised"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.48106v1",
+      "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "arxiv_id": "2612.48106",
+      "tokens": [
+        "anomaly",
+        "certified",
+        "detection",
+        "margin",
+        "robust",
+        "svdd"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.51103v1",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "arxiv_id": "2612.51103",
+      "tokens": [
+        "actually",
+        "continual",
+        "corrections",
+        "easy",
+        "forgetting",
+        "memory",
+        "part",
+        "requires",
+        "shared"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50965v1",
+      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+      "arxiv_id": "2612.50965",
+      "tokens": [
+        "activation",
+        "adaptive",
+        "attention",
+        "bidirectional",
+        "compression",
+        "disaggregated",
+        "ffn",
+        "moe",
+        "serving",
+        "tangra"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50342v1",
+      "title": "MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs",
+      "arxiv_id": "2612.50342",
+      "tokens": [
+        "bit",
+        "blackwell",
+        "bp211",
+        "decomposition",
+        "memory",
+        "moes",
+        "mxfp4",
+        "overhead",
+        "per",
+        "plane",
+        "precision",
+        "progressive",
+        "request",
+        "scaling",
+        "unified",
+        "zero"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50278v1",
+      "title": "Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts",
+      "arxiv_id": "2612.50278",
+      "tokens": [
+        "accumulation",
+        "exact",
+        "experts",
+        "gradient",
+        "mixture",
+        "per",
+        "token",
+        "vectors"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50232v1",
+      "title": "Cache Complete Cone Prefill for Local-Attention Decoders",
+      "arxiv_id": "2612.50232",
+      "tokens": [
+        "attention",
+        "cache",
+        "complete",
+        "cone",
+        "decoders",
+        "local",
+        "prefill"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50210v1",
+      "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+      "arxiv_id": "2612.50210",
+      "tokens": [
+        "breast",
+        "cancer",
+        "learn",
+        "multi",
+        "multitask",
+        "omics",
+        "oncology",
+        "precision",
+        "privileged",
+        "selectivity",
+        "shortcuts",
+        "teach"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50570v1",
+      "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
+      "arxiv_id": "2612.50570",
+      "tokens": [
+        "alignment",
+        "brain",
+        "cross",
+        "dynamic",
+        "eeg",
+        "mamba",
+        "representation",
+        "space",
+        "spatiotemporal",
+        "state",
+        "state",
+        "subject"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50393v1",
+      "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+      "arxiv_id": "2612.50393",
+      "tokens": [
+        "attention",
+        "cache",
+        "early",
+        "exit",
+        "hybrid",
+        "linear",
+        "llms",
+        "prefill",
+        "rewrite",
+        "share",
+        "state"
+      ],
+      "first_seen_round": 666
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49810v1",
+      "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "arxiv_id": "2612.49810",
+      "tokens": [
+        "control",
+        "depth",
+        "finite",
+        "free",
+        "mamba",
+        "simple",
+        "step",
+        "tangent",
+        "training"
+      ],
+      "first_seen_round": 666
     }
   ],
-  "total_unique": 6591
+  "total_unique": 6610
 }

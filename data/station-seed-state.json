@@ -1,5 +1,5 @@
 {
-  "_rotation_idx": 1034,
+  "_rotation_idx": 1035,
   "mamba": {
     "name": "Mamba (SSM)",
     "total_papers_found": 147,
@@ -3953,26 +3953,9 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_papers_found": 133,
-    "watering_count": 107,
+    "total_papers_found": 136,
+    "watering_count": 108,
     "history": [
-      {
-        "timestamp": "2026-09-03T17:21:12.779221",
-        "papers_found": 1,
-        "duplicates": 5,
-        "irrelevant_filtered": 4,
-        "avg_relevance": 1.0,
-        "high_relevance": 0,
-        "papers": [
-          {
-            "title": "How Temporal Correlations Shape Memory in Linear Recurrent Neural Networks",
-            "summary": "The linear recurrent neural network (LRNN) is a simple model for studying how much memory a network builds up as it trains. For uncorrelated inputs, earlier work found that training itself settles the network between keeping the past and reacting only to the present. Real sequences are correlated, a",
-            "published": "2026-08-31",
-            "url": "http://arxiv.org/abs/2609.00420v1",
-            "seed_match_score": 1
-          }
-        ]
-      },
       {
         "timestamp": "2026-09-05T01:40:14.380331",
         "papers_found": 1,
@@ -5012,6 +4995,37 @@
             "seed_match_score": 1
           }
         ]
+      },
+      {
+        "timestamp": "2027-01-02T02:18:17.947871",
+        "papers_found": 3,
+        "duplicates": 4,
+        "irrelevant_filtered": 3,
+        "avg_relevance": 1.67,
+        "high_relevance": 2,
+        "papers": [
+          {
+            "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
+            "summary": "Cross-subject EEG decoding remains a fundamental challenge due to substantial inter-subject variability in brain activity, which hinders the development of subject-independent EEG models. Despite progress in extracting cross-subject invariant features, existing studies neglect the shared neural resp",
+            "published": "2026-12-31",
+            "url": "http://arxiv.org/abs/2612.50570v1",
+            "seed_match_score": 2
+          },
+          {
+            "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+            "summary": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers. Cross-layer cache sharing enables early-exit prefill at an intermediate layer, but existing design",
+            "published": "2026-12-31",
+            "url": "http://arxiv.org/abs/2612.50393v1",
+            "seed_match_score": 1
+          },
+          {
+            "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+            "summary": "Selective state-space models such as Mamba process long sequences efficiently, but how their token representations evolve across a finite number of layers, and how this evolution can be controlled at extended context lengths, remain largely open questions. We investigate token representation dynamic",
+            "published": "2026-12-31",
+            "url": "http://arxiv.org/abs/2612.49810v1",
+            "seed_match_score": 2
+          }
+        ]
       }
     ],
     "keywords": [
@@ -5024,7 +5038,7 @@
       "sub-quadratic",
       "mamba"
     ],
-    "last_watered": "2026-12-30T02:21:33.959820"
+    "last_watered": "2027-01-02T02:18:17.947866"
   },
   "few-shot": {
     "name": "Few-Shot Learning",

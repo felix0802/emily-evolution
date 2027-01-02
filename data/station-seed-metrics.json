@@ -284,20 +284,19 @@
   },
   "non-transformer": {
     "name": "Non-Transformer Arch",
-    "total_new_papers": 133,
-    "total_watering": 95,
+    "total_new_papers": 136,
+    "total_watering": 96,
     "all_keywords_matched": [
-      "sub-quadratic",
-      "rwkv",
-      "linear attention",
       "mamba",
-      "state space",
+      "sub-quadratic",
+      "linear attention",
+      "rwkv",
       "efficient transformer",
+      "gated linear",
       "linear recurrent",
-      "gated linear"
+      "state space"
     ],
     "avg_relevance_trend": [
-      1.0,
       1.33,
       1.2,
       1.0,
@@ -316,11 +315,12 @@
       1.0,
       1.0,
       1.0,
-      1.5
+      1.5,
+      1.67
     ],
-    "high_relevance_total": 21,
+    "high_relevance_total": 23,
     "best_papers": [],
-    "last_updated": "2026-12-30T02:21:33.959132"
+    "last_updated": "2027-01-02T02:18:17.947350"
   },
   "continual-learning": {
     "name": "Continual Learning",
